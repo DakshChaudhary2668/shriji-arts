@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env*
+!.env.example
+tmp/
+test-results/
+*.tsbuildinfo
+.DS_Store
+.agents/skills/
+.hallmark/shots/
+.hallmark/hero-review/

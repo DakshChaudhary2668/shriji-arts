@@ -1,0 +1,33 @@
+import { Suspense } from "react";
+import { OrderConfirmation } from "@/components/order";
+import { ProductCarousel } from "@/components/carousel";
+import { ProductCard } from "@/components/products";
+import { products } from "@/data/catalogue";
+import { pageMetadata } from "@/lib/seo";
+export const metadata = pageMetadata(
+  "Demo Order Confirmation",
+  "Your Shriji Art preview order confirmation.",
+  "/order/success",
+  true,
+);
+export default function Success() {
+  return (
+    <>
+      <Suspense fallback={<div className="skeleton-loader" />}>
+        <OrderConfirmation />
+      </Suspense>
+      <ProductCarousel
+        layout="above"
+        title={
+          <>
+            You May <em>Also Like</em>
+          </>
+        }
+      >
+        {products.slice(4, 10).map((p) => (
+          <ProductCard key={p.id} product={p} compact />
+        ))}
+      </ProductCarousel>
+    </>
+  );
+}

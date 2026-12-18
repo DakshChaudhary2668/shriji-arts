@@ -1,0 +1,342 @@
+import { chromium } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import assert from "node:assert/strict";
+import fs from "node:fs/promises";
+const base = process.env.TEST_BASE_URL || "http://127.0.0.1:3000";
+const browser = await chromium.launch({
+  headless: true,
+  executablePath:
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+});
+const context = await browser.newContext({
+  viewport: { width: 1440, height: 900 },
+  baseURL: base,
+  reducedMotion: "reduce",
+});
+await context.addInitScript(() => {
+  try {
+    localStorage.setItem("shriji-consent", "denied");
+  } catch {}
+});
+const page = await context.newPage();
+const errors = [];
+page.on("pageerror", (e) => errors.push(e.message));
+page.on("console", (message) => {
+  if (message.type() === "error") errors.push(message.text());
+});
+await fs.mkdir("test-results/screens", { recursive: true });
+const results = {
+  routes: [],
+  flows: [],
+  overflow: [],
+  accessibility: [],
+  errors,
+};
+async function go(path) {
+  const response = await page.goto(path, { waitUntil: "networkidle" });
+  assert.ok(response?.status() < 400, `${path} returned ${response?.status()}`);
+  await page.evaluate(() => document.fonts.ready);
+}
+async function shot(name) {
+  await page.screenshot({
+    path: `test-results/screens/${name}.png`,
+    fullPage: true,
+  });
+}
+try {
+  const catalogue = JSON.parse(
+    await fs.readFile("src/data/catalogue.json", "utf8"),
+  );
+  const routes = [
+    "/",
+    "/shop",
+    "/collections/spiritual",
+    "/collections/home-decor",
+    "/collections/gifting",
+    "/collections/car-dashboard",
+    "/collections/hanuman",
+    "/cart",
+    "/checkout",
+    "/order/success",
+    "/account",
+    "/account/orders",
+    "/account/orders/DEMO-MISSING",
+    "/account/addresses",
+    "/account/profile",
+    "/about",
+    "/search",
+    "/wishlist",
+    "/login",
+    "/register",
+    "/forgot-password",
+    "/contact",
+    "/faq",
+    "/track-order",
+    "/shipping-policy",
+    "/returns-policy",
+    "/privacy-policy",
+    "/terms",
+    "/404",
+    "/sitemap.xml",
+    "/robots.txt",
+    ...catalogue.map((p) => `/products/${p.slug}`),
+  ];
+  for (let i = 0; i < routes.length; i += 5) {
+    await Promise.all(
+      routes.slice(i, i + 5).map(async (path) => {
+        const r = await context.request.get(path);
+        assert.equal(
+          r.status(),
+          path === "/404" ? 404 : 200,
+          `${path}: ${r.status()}`,
+        );
+        results.routes.push({ path, status: r.status() });
+      }),
+    );
+  }
+  assert.equal(
+    (await context.request.get("/this-page-does-not-exist")).status(),
+    404,
+  );
+  await go("/");
+  await shot("home-desktop");
+  for (const width of [1920, 1440, 1280, 1024, 768, 390, 360]) {
+    await page.setViewportSize({ width, height: width < 700 ? 844 : 900 });
+    await page.reload({ waitUntil: "networkidle" });
+    const metrics = await page.evaluate(() => ({
+      width: innerWidth,
+      scroll: document.documentElement.scrollWidth,
+    }));
+    assert.ok(
+      metrics.scroll <= width,
+      `home overflows at ${width}: ${metrics.scroll}`,
+    );
+    results.overflow.push({ route: "/", ...metrics });
+    if (width === 390) await shot("home-mobile");
+  }
+  await page.getByRole("button", { name: "Open navigation" }).click();
+  await page
+    .getByRole("navigation", { name: "Mobile navigation" })
+    .getByRole("link", { name: "Spiritual", exact: true })
+    .click();
+  await page.waitForURL("**/collections/spiritual");
+  results.flows.push("Mobile navigation and drawer focus");
+  await page
+    .getByRole("button", { name: "Filter products", exact: true })
+    .click();
+  const filter = page.getByRole("dialog", { name: "Filter products" });
+  await filter.getByLabel("Maximum price in ₹", { exact: true }).fill("500");
+  await filter.getByRole("button", { name: "Apply filters" }).click();
+  await page.waitForURL(/max=500/);
+  assert.ok((await page.locator(".product-card").count()) > 0);
+  results.flows.push("Mobile filter drawer and URL synchronisation");
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await go("/shop?sort=price-asc");
+  await shot("collection-desktop");
+  await go(
+    "/products/rising-horse-showpiece-golden-horse-statue-for-home-office",
+  );
+  await shot("product-desktop");
+  await page
+    .getByRole("button", { name: "Open fullscreen product image" })
+    .click();
+  assert.equal(await page.getByRole("dialog").isVisible(), true);
+  await page.keyboard.press("Escape");
+  await page
+    .getByRole("button", { name: "Save Rising Horse to wishlist" })
+    .click();
+  await page
+    .getByRole("button", { name: "Add Rising Horse to cart" })
+    .first()
+    .click();
+  await page.getByRole("dialog", { name: "Your bag (1)" }).waitFor();
+  await page.keyboard.press("Escape");
+  await go("/cart");
+  await page.getByRole("button", { name: "Increase quantity" }).click();
+  await page.reload({ waitUntil: "networkidle" });
+  assert.equal(
+    await page.locator(".quantity-selector output").innerText(),
+    "2",
+  );
+  assert.ok((await page.locator(".grand-total").innerText()).includes("998"));
+  await shot("cart-desktop");
+  results.flows.push(
+    "Gallery, wishlist, add to cart, quantity calculation and refresh persistence",
+  );
+  await page.locator(".coupon-disclosure > summary").click();
+  await page.locator("#coupon").fill("PREVIEW");
+  await page.getByRole("button", { name: "Apply", exact: true }).click();
+  assert.ok(
+    (await page.locator(".coupon [role=status]").innerText()).includes(
+      "No coupon offers",
+    ),
+  );
+  await go("/checkout");
+  await shot("checkout-desktop");
+  await page.getByRole("button", { name: "Proceed to Payment" }).click();
+  await page.locator("#error-name").waitFor();
+  assert.ok((await page.locator("#error-name").innerText()).length > 0);
+  const values = {
+    name: "Demo Shopper",
+    phone: "9876543210",
+    email: "demo@example.com",
+    pincode: "201301",
+    city: "Noida",
+    address: "Example address for a demo",
+  };
+  for (const [key, value] of Object.entries(values))
+    await page.locator(`#checkout-${key}`).fill(value);
+  await page.locator("#checkout-state").selectOption("Uttar Pradesh");
+  await page.getByRole("button", { name: "Proceed to Payment" }).click();
+  await page.getByRole("button", { name: "Review Order", exact: true }).click();
+  await page.getByRole("button", { name: "Place Demo Order" }).click();
+  await page.waitForURL(/order\/success\?reference=DEMO-/);
+  await page
+    .getByRole("heading", { name: "Thank You for Your Order!" })
+    .waitFor();
+  await shot("confirmation-desktop");
+  results.flows.push(
+    "Validated three-step guest checkout and explicit demo confirmation",
+  );
+  const reference = new URL(page.url()).searchParams.get("reference");
+  await go(`/track-order?reference=${reference}`);
+  assert.ok(
+    (await page.locator(".tracking-result").innerText()).includes(
+      "No real shipment",
+    ),
+  );
+  await go(`/account/orders/${reference}`);
+  assert.ok(
+    (await page.locator(".account-content").innerText()).includes(
+      "No payment or shipment",
+    ),
+  );
+  await go("/account");
+  await shot("account-desktop");
+  results.flows.push("Local order history, order details and demo tracking");
+  await go("/account/profile");
+  await page.getByLabel("Full Name").fill("Demo Shopper");
+  await page
+    .getByLabel("Email Address", { exact: true })
+    .fill("demo@example.com");
+  await page.getByRole("button", { name: "Save Details" }).click();
+  await page.reload({ waitUntil: "networkidle" });
+  assert.equal(await page.getByLabel("Full Name").inputValue(), "Demo Shopper");
+  results.flows.push("Local profile editing and persistence");
+  await go("/account/addresses");
+  await page.getByRole("button", { name: "Add Address" }).click();
+  const address = page.locator(".address-form");
+  for (const [key, value] of Object.entries({
+    ...values,
+    state: "Uttar Pradesh",
+  })) {
+    if (key !== "email") await address.locator(`[name=${key}]`).fill(value);
+  }
+  await address.getByRole("button", { name: "Save Address" }).click();
+  await page.locator(".address-list article").waitFor();
+  await page.getByRole("button", { name: "Edit", exact: true }).click();
+  await page.locator(".address-form [name=city]").fill("Delhi");
+  await page.getByRole("button", { name: "Save Address", exact: true }).click();
+  assert.ok(
+    (await page.locator(".address-list").innerText()).includes("Delhi"),
+  );
+  await page
+    .getByRole("button", { name: "Remove address for Demo Shopper" })
+    .click();
+  assert.equal(await page.locator(".address-list article").count(), 0);
+  results.flows.push("Validated address add, edit and remove");
+  await go("/wishlist");
+  assert.equal(await page.locator(".product-card").count(), 1);
+  await page.reload({ waitUntil: "networkidle" });
+  assert.equal(await page.locator(".product-card").count(), 1);
+  results.flows.push("Wishlist refresh persistence");
+  await go("/search?q=horse");
+  assert.ok((await page.locator(".product-card").count()) > 0);
+  results.flows.push("Server-rendered search results");
+  for (const path of [
+    "/",
+    "/shop",
+    "/products/rising-horse-showpiece-golden-horse-statue-for-home-office",
+    "/cart",
+    "/checkout",
+    "/account",
+    "/about",
+    "/login",
+    "/contact",
+  ]) {
+    await go(path);
+    const axe = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+      .analyze();
+    results.accessibility.push({
+      route: path,
+      violations: axe.violations.map((v) => ({
+        id: v.id,
+        impact: v.impact,
+        description: v.description,
+        nodes: v.nodes.map((n) => ({
+          target: n.target,
+          summary: n.failureSummary,
+        })),
+      })),
+    });
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.reload({ waitUntil: "networkidle" });
+    const metrics = await page.evaluate(() => ({
+      width: innerWidth,
+      scroll: document.documentElement.scrollWidth,
+    }));
+    assert.ok(metrics.scroll <= 390, `${path} mobile overflow`);
+    results.overflow.push({ route: path, ...metrics });
+    if (
+      [
+        "/shop",
+        "/products/rising-horse-showpiece-golden-horse-statue-for-home-office",
+        "/account",
+        "/about",
+      ].includes(path)
+    )
+      await shot(
+        path === "/"
+          ? "home-mobile"
+          : path.startsWith("/products")
+            ? "product-mobile"
+            : `${path.slice(1)}-mobile`,
+      );
+    await page.setViewportSize({ width: 1440, height: 900 });
+  }
+  assert.equal(errors.length, 0, errors.join("\n"));
+  results.status = "completed";
+  await fs.writeFile(
+    "test-results/browser-report.json",
+    JSON.stringify(results, null, 2),
+  );
+  console.log(
+    JSON.stringify(
+      {
+        status: results.status,
+        routes: results.routes.length,
+        flows: results.flows,
+        overflowChecks: results.overflow.length,
+        axeViolations: results.accessibility.map((a) => ({
+          route: a.route,
+          count: a.violations.length,
+        })),
+        errors,
+      },
+      null,
+      2,
+    ),
+  );
+} catch (e) {
+  results.status = "failed";
+  results.failure = String(e);
+  await page.screenshot({ path: "test-results/failure.png", fullPage: true });
+  await fs.writeFile(
+    "test-results/browser-report.json",
+    JSON.stringify(results, null, 2),
+  );
+  throw e;
+} finally {
+  await browser.close();
+}
