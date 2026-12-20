@@ -1,20 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowLeft,
-  ArrowRight,
-  Grid2X2,
-  Feather,
-  Flower2,
-  Flame,
-  Mountain,
-  Sun,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { catalogueService } from "@/lib/api/catalogue";
 import { getCollection, collections } from "@/data/catalogue";
 import { cataloguePage, subcategoryHref } from "@/lib/commerce";
 import { FilterSidebar, SortSelect } from "./filters";
 import { ProductGrid } from "./products";
+import { CategoryTabImage, type SpiritualCategory } from "./category-tab-image";
 import { Breadcrumbs, EmptyState, TrustStrip } from "./ui";
 export type SearchValues = Record<string, string | string[] | undefined>;
 export async function CataloguePage({
@@ -100,14 +92,11 @@ export async function CataloguePage({
               className={!params.sub ? "selected" : ""}
               aria-current={!params.sub ? "page" : undefined}
             >
-              <Grid2X2 size={26} />
+              <CategoryTabImage category="all" />
               All {collection?.name}
             </Link>
             {["Krishna", "Ganesh", "Hanuman", "Shiva", "Buddha", "Lakshmi"].map(
-              (s, i) => {
-                const Icon = [Feather, Flower2, Flame, Mountain, Sun, Flower2][
-                  i
-                ];
+              (s) => {
                 return (
                   <Link
                     key={s}
@@ -115,7 +104,9 @@ export async function CataloguePage({
                     className={params.sub === s ? "selected" : ""}
                     aria-current={params.sub === s ? "page" : undefined}
                   >
-                    <Icon size={26} />
+                    <CategoryTabImage
+                      category={s.toLowerCase() as SpiritualCategory}
+                    />
                     {s}
                   </Link>
                 );

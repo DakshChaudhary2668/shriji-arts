@@ -8,7 +8,7 @@
 - `public/images/products/{catalogue-id}-{angle}.webp`: actual catalogue photos, up to four angles for featured products and two for others, resized to a maximum 1400px edge. No generated product photos or unrelated stock images.
 - `public/fonts/`: local WOFF2 subsets, source Google Fonts, with OFL licences. Next Font preloads the used faces.
 
-## Missing original editorial assets
+## Historical concept-crop sources (retired from the rendered site)
 The PDF has one flattened screen image per page. Separate high-resolution photography was not supplied. The following local placeholders isolate only text-free artwork; no page screenshot, navigation, button, product card or baked-in label is used as website layout.
 
 | Local asset | Isolated source | Intended replacement |
@@ -25,7 +25,7 @@ The PDF has one flattened screen image per page. Separate high-resolution photog
 | `editorial/ganesh.webp` | Page 8 Ganesh artwork | Editorial Ganesh photo, 1400 × 1000 or larger |
 | `editorial/newsletter.webp` | Page 1 lotus lamp footer artwork | Wide shallow lotus lamp image, 1400 × 400 or larger |
 
-These concept crops are temporary and soft at large desktop sizes. Replace them with original approved photographs before launch. Concept sculpture artwork is illustrative, not a product specification. The most valuable missing asset is the original full-resolution Krishna hero.
+These historical crops have been replaced in the rendered site by the generated exports described below. Original approved photographs remain the best route to exact visual fidelity. Concept sculpture artwork is illustrative, not a product specification. The most valuable missing asset is the original full-resolution Krishna hero.
 
 ## Missing factual content
 Approved legal policies, complete shipping rules/fees, return terms, product-specific care instructions, remaining dimensions/materials, genuine reviews, actual variant catalogue, real account data and live delivery estimates remain unavailable. All imported products are simple products: a single Standard edition is shown. Do not fabricate multiple sizes or variant prices. Five products have explicit source dimensions; other dimensions/materials are labelled unconfirmed.
@@ -37,3 +37,13 @@ Approved legal policies, complete shipping rules/fees, return terms, product-spe
 - The About screen's mandala decoration remains unavailable as a separate approved asset and is not redrawn.
 
 Card and gallery images now use complete-item fitting because the actual catalogue includes portrait photos. Replacing those photos with approved wider originals would improve visual similarity without cutting off merchandise.
+
+## Current regenerated editorial artwork
+The user authorized regeneration of all non-product imagery. Ten built-in image-generation masters now supply all fifteen editorial/category/decorative slots as versioned local WebP files. See `generated-assets.json` for native/export dimensions and crop geometry, `generated-image-prompts.json` for the complete prompt set, and `output/generated-images/` for source PNGs. The source references are the eight approved PDF screens. No new software or third-party skill package was installed.
+
+These are illustrative brand scenes, not product specifications or photographs of purchasable inventory. Product images and original Hindi-logo PNG files are byte-identical to the committed baseline (65 files checked in `test-results/preserved-assets.json`). The user authorized separate typography for the English wordmark; `BrandLogo` frames the original emblem without recoloring or regenerating its pixels.
+
+All exports use native pixels without upscaling. Browser captures verify native pixels against painted CSS size; this does not guarantee 2× retina coverage on every large display. High-resolution original campaign artwork, complete verified product information, the separate approved mandala and approved policies remain unavailable.
+
+## Spiritual Collection tab images
+The user replaced the custom SVG direction with generated images. Seven transparent category assets are documented in [category-tab-review.md](category-tab-review.md), with complete prompts in category-tab-image-prompts.json and native/export geometry in category-tab-assets.json. Their original PNGs are under output/generated-images/category-tabs; optimized WebP files are under public/images/category-tabs. These are illustrative navigation art and never replace inventory photography.

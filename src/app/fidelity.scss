@@ -349,11 +349,15 @@ h3 {
   justify-content: center;
   gap: 12px;
 }
-.deity-tabs svg {
-  color: var(--color-gold-ink);
+.deity-tabs a {
+  flex: 1 0 auto;
+  min-width: max-content;
 }
-.deity-tabs .selected svg {
-  color: var(--color-paper);
+.deity-tabs .category-tab-image {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex: none;
 }
 .catalogue-layout {
   grid-template-columns: 220px minmax(0, 1fr);
@@ -1460,9 +1464,6 @@ h3 {
   .deity-tabs a {
     min-width: 120px;
     gap: 8px;
-  }
-  .deity-tabs svg {
-    width: 23px;
   }
   .catalogue-layout {
     display: block;

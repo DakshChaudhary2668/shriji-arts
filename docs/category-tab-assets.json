@@ -1,0 +1,184 @@
+[
+  {
+    "category": "all",
+    "source": "output/generated-images/category-tabs/all.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      9,
+      1240,
+      1254
+    ],
+    "asset": "public/images/category-tabs/all-v1.webp",
+    "exported": [
+      160,
+      160
+    ],
+    "display": [
+      40,
+      40
+    ],
+    "alpha": true,
+    "bytes": 9742,
+    "status": "Generated illustrative category art, not a product photograph"
+  },
+  {
+    "category": "krishna",
+    "source": "output/generated-images/category-tabs/krishna.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "crop": [
+      33,
+      9,
+      1253,
+      1254
+    ],
+    "asset": "public/images/category-tabs/krishna-v1.webp",
+    "exported": [
+      160,
+      160
+    ],
+    "display": [
+      40,
+      40
+    ],
+    "alpha": true,
+    "bytes": 12288,
+    "status": "Generated illustrative category art, not a product photograph"
+  },
+  {
+    "category": "ganesh",
+    "source": "output/generated-images/category-tabs/ganesh.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      28,
+      1234,
+      1254
+    ],
+    "asset": "public/images/category-tabs/ganesh-v1.webp",
+    "exported": [
+      160,
+      160
+    ],
+    "display": [
+      40,
+      40
+    ],
+    "alpha": true,
+    "bytes": 10216,
+    "status": "Generated illustrative category art, not a product photograph"
+  },
+  {
+    "category": "hanuman",
+    "source": "output/generated-images/category-tabs/hanuman.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      1224,
+      1254
+    ],
+    "asset": "public/images/category-tabs/hanuman-v1.webp",
+    "exported": [
+      160,
+      160
+    ],
+    "display": [
+      40,
+      40
+    ],
+    "alpha": true,
+    "bytes": 9502,
+    "status": "Generated illustrative category art, not a product photograph"
+  },
+  {
+    "category": "shiva",
+    "source": "output/generated-images/category-tabs/shiva.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      20,
+      1236,
+      1254
+    ],
+    "asset": "public/images/category-tabs/shiva-v1.webp",
+    "exported": [
+      160,
+      160
+    ],
+    "display": [
+      40,
+      40
+    ],
+    "alpha": true,
+    "bytes": 10156,
+    "status": "Generated illustrative category art, not a product photograph"
+  },
+  {
+    "category": "buddha",
+    "source": "output/generated-images/category-tabs/buddha.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      19,
+      1240,
+      1254
+    ],
+    "asset": "public/images/category-tabs/buddha-v1.webp",
+    "exported": [
+      160,
+      160
+    ],
+    "display": [
+      40,
+      40
+    ],
+    "alpha": true,
+    "bytes": 9558,
+    "status": "Generated illustrative category art, not a product photograph"
+  },
+  {
+    "category": "lakshmi",
+    "source": "output/generated-images/category-tabs/lakshmi.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "crop": [
+      49,
+      14,
+      1234,
+      1243
+    ],
+    "asset": "public/images/category-tabs/lakshmi-v1.webp",
+    "exported": [
+      160,
+      160
+    ],
+    "display": [
+      40,
+      40
+    ],
+    "alpha": true,
+    "bytes": 12008,
+    "status": "Generated illustrative category art, not a product photograph"
+  }
+]
