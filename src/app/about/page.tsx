@@ -13,7 +13,7 @@ export default function About() {
       <section className="about-hero">
         <div className="about-hero-art">
           <Image
-            src="/images/hero/about-krishna.webp"
+            src="/images/hero/about-krishna-v2.webp"
             alt="Krishna sculpture holding a flute"
             fill
             sizes="65vw"
@@ -40,7 +40,7 @@ export default function About() {
       <section className="about-story container">
         <div className="about-story-image">
           <Image
-            src="/images/editorial/ganesh.webp"
+            src="/images/editorial/ganesh-v3.webp"
             fill
             sizes="(max-width: 700px) 100vw, 50vw"
             alt="Ganesh sculpture, flowers and a diya in warm light"
@@ -115,7 +115,7 @@ export default function About() {
       <section className="about-promise container">
         <div>
           <Image
-            src="/images/hero/hanuman.webp"
+            src="/images/hero/hanuman-v2.webp"
             fill
             sizes="45vw"
             alt="Hanuman sculpture and temple landscape"

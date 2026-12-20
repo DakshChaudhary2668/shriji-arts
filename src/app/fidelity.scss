@@ -542,8 +542,9 @@ h3 {
 
 // Cart and checkout use individual text-free decorative crops, never a page screenshot.
 .commerce-scene {
-  background: var(--color-paper-2) url("/images/editorial/commerce-floor.webp")
-    center bottom/100% auto no-repeat;
+  background: var(--color-paper-2)
+    url("/images/editorial/commerce-floor-v3.webp") center bottom/100% auto
+    no-repeat;
   padding-bottom: 65px;
   position: relative;
   isolation: isolate;
@@ -555,7 +556,7 @@ h3 {
   top: 0;
   width: 145px;
   height: 180px;
-  background: url("/images/editorial/commerce-leaves.webp") top right/contain
+  background: url("/images/editorial/commerce-leaves-v2.webp") top right/contain
     no-repeat;
   z-index: -1;
   pointer-events: none;
@@ -2032,7 +2033,7 @@ h3 {
   }
   .hero-art img {
     object-fit: cover;
-    object-position: 65% 20%;
+    object-position: 100% 20%;
   }
   .hero-copy h1 {
     margin-top: 0;
@@ -2123,7 +2124,191 @@ h3 {
 .hero-scene--transition {
   animation: hero-scene-enter 0.75s var(--ease-out);
 }
+
+// Original Hindi emblem pixels are framed without alteration; the wordmark is separately typeset by request.
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  color: inherit;
+  white-space: nowrap;
+}
+.brand-emblem {
+  width: 66px;
+  aspect-ratio: 404 / 332;
+  position: relative;
+  overflow: hidden;
+  flex: none;
+}
+.brand-emblem img {
+  position: absolute;
+  left: 0;
+  top: -21.0843%;
+  width: 346.535%;
+  height: 149.699%;
+  max-width: none;
+  max-height: none;
+}
+.brand-wordmark {
+  font-family: var(--font-display);
+  font-size: 37px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+.brand-wordmark sup {
+  font-family: var(--font-body);
+  font-size: 10px;
+  letter-spacing: 0;
+  vertical-align: top;
+  margin-left: 3px;
+}
+.brand {
+  width: 250px;
+}
+.announcement .container {
+  font-size: 13px;
+}
+.collection-hero-art {
+  background-position: center 20%;
+}
+.collection-hero-art img {
+  object-position: center 20%;
+}
+.about-promise img {
+  object-position: 84% center;
+}
+.hero-foliage {
+  position: absolute;
+  inset: 60px auto 35px 0;
+  width: min(8vw, 120px);
+  z-index: -1;
+  pointer-events: none;
+  background: url("/images/hero/foliage-v2.webp") left center / cover no-repeat;
+  mask-image: radial-gradient(
+    ellipse at left center,
+    var(--color-ink) 30%,
+    var(--color-clear) 75%
+  );
+}
+@media (min-width: 701px) {
+  .hero {
+    height: 640px;
+  }
+  .hero-art {
+    inset: 70px 0 0;
+    max-width: 1600px;
+    margin-left: auto;
+    mask-image: linear-gradient(
+      to bottom,
+      var(--color-clear),
+      var(--color-ink) 9%
+    );
+  }
+  .hero-art img {
+    object-fit: contain;
+    object-position: right bottom;
+  }
+  .hero-container {
+    padding-top: 72px;
+    padding-bottom: 55px;
+  }
+  .hero-scrim {
+    background: linear-gradient(
+      90deg,
+      var(--color-hero) 12%,
+      color-mix(in srgb, var(--color-hero) 85%, var(--color-clear)) 32%,
+      var(--color-clear) 60%
+    );
+  }
+  .purpose .craft-benefits {
+    max-width: 370px;
+  }
+  .purpose .craft-benefits > span {
+    padding-inline: 12px;
+  }
+  .confirmation-layout {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.6fr) minmax(0, 1.1fr);
+  }
+}
+@media (min-width: 1600px) {
+  .hero {
+    height: 700px;
+  }
+}
+@media (max-width: 1200px) and (min-width: 701px) {
+  .brand {
+    width: 215px;
+  }
+  .brand-emblem {
+    width: 56px;
+  }
+  .brand-wordmark {
+    font-size: 32px;
+  }
+  .confirmation-layout {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .brand {
+    width: 170px;
+  }
+  .brand-lockup {
+    gap: 7px;
+  }
+  .brand-emblem {
+    width: 44px;
+  }
+  .brand-wordmark {
+    font-size: 28px;
+  }
+  .brand-wordmark sup {
+    font-size: 8px;
+  }
+  .announcement .container {
+    font-size: 11px;
+  }
+  .hero-foliage {
+    display: none;
+  }
+  .about-hero-art {
+    inset: 0 -35px 0 0;
+  }
+  .about-hero-art img {
+    object-position: 85% center;
+  }
+}
+.site-footer .brand-emblem {
+  width: 57px;
+}
+.site-footer .brand-wordmark {
+  font-size: 32px;
+}
+.site-footer .brand-emblem img {
+  width: 346.535%;
+}
+.payment-options,
+.checkout-review,
+.gallery-main > img {
+  animation: content-enter 0.25s var(--ease-out);
+}
+@keyframes content-enter {
+  from {
+    opacity: 0.85;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 @media (prefers-reduced-motion: reduce) {
+  .payment-options,
+  .checkout-review,
+  .gallery-main > img {
+    animation: none;
+  }
   .hero-scene--transition {
     animation: none;
   }

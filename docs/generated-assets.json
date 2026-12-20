@@ -1,0 +1,272 @@
+[
+  {
+    "asset": "public/images/hero/krishna-v2.webp",
+    "master": "krishna-wide",
+    "native": [
+      1860,
+      846
+    ],
+    "crop": null,
+    "exported": [
+      1860,
+      846
+    ],
+    "bytes": 236608,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/hero/about-krishna-v2.webp",
+    "master": "krishna-wide",
+    "native": [
+      1860,
+      846
+    ],
+    "crop": null,
+    "exported": [
+      1860,
+      846
+    ],
+    "bytes": 236608,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/hero/ganesh-v2.webp",
+    "master": "ganesh",
+    "native": [
+      1536,
+      1024
+    ],
+    "crop": null,
+    "exported": [
+      1536,
+      1024
+    ],
+    "bytes": 326532,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/hero/hanuman-v2.webp",
+    "master": "hanuman-landscape",
+    "native": [
+      2172,
+      724
+    ],
+    "crop": null,
+    "exported": [
+      2172,
+      724
+    ],
+    "bytes": 214780,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/hero/foliage-v2.webp",
+    "master": "krishna-wide",
+    "native": [
+      1860,
+      846
+    ],
+    "crop": [
+      0,
+      0,
+      240,
+      800
+    ],
+    "exported": [
+      240,
+      800
+    ],
+    "bytes": 5716,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/collections/spiritual-v3.webp",
+    "master": "ganesh-category",
+    "native": [
+      1122,
+      1402
+    ],
+    "crop": null,
+    "exported": [
+      1122,
+      1402
+    ],
+    "bytes": 443134,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/collections/home-decor-v2.webp",
+    "master": "lotus",
+    "native": [
+      1536,
+      1024
+    ],
+    "crop": [
+      450,
+      80,
+      1200,
+      1024
+    ],
+    "exported": [
+      750,
+      944
+    ],
+    "bytes": 124334,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/collections/gifting-v2.webp",
+    "master": "gift",
+    "native": [
+      1122,
+      1402
+    ],
+    "crop": [
+      150,
+      400,
+      1000,
+      1320
+    ],
+    "exported": [
+      850,
+      920
+    ],
+    "bytes": 193484,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/collections/car-dashboard-v2.webp",
+    "master": "shiva",
+    "native": [
+      1122,
+      1402
+    ],
+    "crop": [
+      230,
+      330,
+      1050,
+      1320
+    ],
+    "exported": [
+      820,
+      990
+    ],
+    "bytes": 213276,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/editorial/hanuman-v2.webp",
+    "master": "hanuman-close",
+    "native": [
+      1672,
+      941
+    ],
+    "crop": null,
+    "exported": [
+      1672,
+      941
+    ],
+    "bytes": 447322,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/editorial/ganesh-v3.webp",
+    "master": "ganesh",
+    "native": [
+      1536,
+      1024
+    ],
+    "crop": [
+      450,
+      0,
+      1536,
+      1024
+    ],
+    "exported": [
+      1086,
+      1024
+    ],
+    "bytes": 277056,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/editorial/newsletter-v2.webp",
+    "master": "lotus",
+    "native": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      320,
+      1536,
+      1024
+    ],
+    "exported": [
+      1536,
+      704
+    ],
+    "bytes": 200728,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/editorial/confirmation-krishna-v2.webp",
+    "master": "krishna",
+    "native": [
+      1586,
+      992
+    ],
+    "crop": [
+      700,
+      0,
+      1550,
+      992
+    ],
+    "exported": [
+      850,
+      992
+    ],
+    "bytes": 200486,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/editorial/commerce-floor-v3.webp",
+    "master": "commerce-floor",
+    "native": [
+      2172,
+      724
+    ],
+    "crop": [
+      0,
+      600,
+      2172,
+      724
+    ],
+    "exported": [
+      2172,
+      124
+    ],
+    "bytes": 88510,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  },
+  {
+    "asset": "public/images/editorial/commerce-leaves-v2.webp",
+    "master": "commerce-floor",
+    "native": [
+      2172,
+      724
+    ],
+    "crop": [
+      1650,
+      0,
+      2172,
+      420
+    ],
+    "exported": [
+      522,
+      420
+    ],
+    "bytes": 11650,
+    "status": "AI-generated illustrative editorial art; not catalogue photography"
+  }
+]

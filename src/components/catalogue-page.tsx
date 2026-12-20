@@ -51,8 +51,8 @@ export async function CataloguePage({
           <Image
             src={
               slug === "hanuman"
-                ? "/images/hero/hanuman.webp"
-                : "/images/hero/ganesh.webp"
+                ? "/images/hero/hanuman-v2.webp"
+                : "/images/hero/ganesh-v2.webp"
             }
             fill
             sizes="65vw"
@@ -105,7 +105,9 @@ export async function CataloguePage({
             </Link>
             {["Krishna", "Ganesh", "Hanuman", "Shiva", "Buddha", "Lakshmi"].map(
               (s, i) => {
-                const Icon = [Feather, Flower2, Flame, Mountain, Sun, Flower2][i];
+                const Icon = [Feather, Flower2, Flame, Mountain, Sun, Flower2][
+                  i
+                ];
                 return (
                   <Link
                     key={s}

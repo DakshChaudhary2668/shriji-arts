@@ -212,7 +212,7 @@ export function AccountDashboard() {
       <div className="account-shortcuts">
         <section className="account-promo">
           <Image
-            src="/images/hero/ganesh.webp"
+            src="/images/hero/ganesh-v2.webp"
             alt="Ganesh sculpture in warm light"
             fill
             sizes="45vw"

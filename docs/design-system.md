@@ -30,3 +30,6 @@ Stageshow's spacing, hierarchy, icon and causal-feedback guidance informed contr
 
 ## Correction pass: homepage spacing and interaction
 `src/app/fidelity.scss` records the approved-design refinements and the user's later request for a less congested homepage. It enlarges functional typography, restores compact inner-page proportions and adds breathing room between homepage sections. Photos retain the real catalogue and complete-item framing. Native scroll stays in control; GSAP is limited to desktop editorial transforms with cleanup and reduced-motion support. Full direct comparisons are indexed in `test-results/visual-qa/index.html`.
+
+## Authorized wordmark and regenerated art
+The Hindi emblem remains the exact original source PNG, framed with CSS. The English wordmark is separately set in the existing editorial serif, as the user authorized. Non-product art uses versioned generated WebP exports listed in generated-assets.json; catalogue photography remains unchanged. Selected editorial GSAP entrances are scoped per page and respect live reduced-motion changes; native scrolling remains in use.

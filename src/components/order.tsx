@@ -86,7 +86,7 @@ export function OrderConfirmation() {
       <div className="confirmation-layout container">
         <div className="confirmation-image">
           <Image
-            src="/images/editorial/confirmation-krishna.webp"
+            src="/images/editorial/confirmation-krishna-v2.webp"
             fill
             sizes="30vw"
             alt="Krishna sculpture in golden light"

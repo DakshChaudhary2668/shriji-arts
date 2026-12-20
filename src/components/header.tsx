@@ -11,16 +11,17 @@ import {
   ChevronDown,
   Flower2,
   Truck,
-  ShieldCheck,
   ArrowRight,
   Heart,
   Trash2,
+  Headphones,
 } from "lucide-react";
 import { useCommerce } from "@/stores/commerce";
 import { useUi } from "@/stores/ui";
 import { collections, products } from "@/data/catalogue";
 import { formatMoney, resolveLines, subtotalOf } from "@/lib/commerce";
 import { Dialog } from "./dialog";
+import { BrandLogo } from "./brand-logo";
 export function Header() {
   const path = usePathname();
   const home = path === "/";
@@ -60,16 +61,13 @@ export function Header() {
       <div className={`announcement ${home ? "announcement--light" : ""}`}>
         <div className="container">
           <span>
-            <Flower2 size={18} aria-hidden="true" /> Art for your everyday
-            rituals
+            <Flower2 size={18} aria-hidden="true" /> Authentic handcrafted art
           </span>
           <Link href="/shipping-policy">
-            <Truck size={18} aria-hidden="true" /> Free shipping on orders over
-            ₹499
+            <Truck size={18} aria-hidden="true" /> Shipping & delivery
           </Link>
           <span>
-            <ShieldCheck size={18} aria-hidden="true" /> Thoughtful pieces.
-            Meaningful spaces.
+            <Headphones size={18} aria-hidden="true" /> Personal assistance
           </span>
         </div>
       </div>
@@ -86,17 +84,7 @@ export function Header() {
             <Menu size={25} />
           </button>
           <Link href="/" aria-label="Shriji Art home" className="brand">
-            <Image
-              src={
-                home && !scrolled
-                  ? "/images/brand/logo-light.png"
-                  : "/images/brand/logo.png"
-              }
-              width={250}
-              height={86}
-              alt="Shriji Art"
-              priority
-            />
+            <BrandLogo />
           </Link>
           <nav
             aria-label="Main navigation"

@@ -15,7 +15,7 @@ export function pageMetadata(
       title: `${title} | Shriji Art`,
       description,
       url: path,
-      images: [{ url: "/images/hero/about-krishna.webp", alt: "Shriji Art" }],
+      images: [{ url: "/images/hero/about-krishna-v2.webp", alt: "Shriji Art" }],
     },
     robots: noindex ? { index: false, follow: false } : undefined,
   };

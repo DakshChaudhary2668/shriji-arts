@@ -1,0 +1,52 @@
+[
+  {
+    "id": "ganesh",
+    "ref": 8,
+    "prompt": "A single exceptionally sharp high-resolution landscape editorial photograph of an antique gold seated Ganesh sculpture, closely matching the Ganesh story photograph in the approved reference. Full crown, head, trunk, hands and seated base visible, enough margin for a vertical arched crop and a shallow banner crop. Ganesh centered slightly right on an ivory stone pedestal; white frangipani blossoms and a small traditional diya near the foreground right; natural warm sunlight, olive foliage and soft stone arch in the background. Intricate crisp gold relief, detailed eyes and trunk, realistic sculpture, refined Indian home decor campaign. Native landscape image roughly 3:2, highest available resolution, aim 2400px wide. No text, no logo, no website UI. Match the reference's warmth, framing and sculptural character. This is illustrative editorial art, not a catalogue product photo."
+  },
+  {
+    "id": "hanuman-close",
+    "ref": 1,
+    "prompt": "One high-resolution cinematic editorial photograph closely matching ONLY the Crafted with Purpose Hanuman close-up in the approved Shriji Art reference. Landscape about 1.8:1. Antique gold Hanuman sculpture, chest and shoulders close-up, serene face looking toward the right and slightly upward, highly detailed crown, elaborate circular carved halo behind left shoulder; chest and mace ornament visible. Sculpture fills lower two thirds with safe margin above crown, dark olive foliage behind, natural warm sunlight, textured ivory stone wall and a few green leaves at far right. Rich gold highlights, perfectly crisp sculpture relief and facial details, restrained background depth of field. No text, no letters, no website, no logo. Maintain approved pose and composition, highest native resolution ideally 2400px wide. Illustrative brand editorial art only."
+  },
+  {
+    "id": "hanuman-landscape",
+    "ref": 1,
+    "prompt": "One wide panoramic cinematic editorial artwork photograph matching ONLY the Hanuman Ji Collection landscape banner in the approved reference. Aspect ratio about 3:1, highest native resolution ideally 3072x1024. A complete antique gold Hanuman sculpture in a kneeling powerful devotional pose holding his traditional mace on a rocky ridge, positioned center-right, complete crown and base in frame. A distant Indian hilltop temple and saffron flag far right in warm sunrise haze. Dark olive leafy branches frame the far left; left third is dark quiet negative space for HTML copy. Warm ivory mist, muted sand landscape and luminous gold sculpture, exquisite sharp sculptural carving and detailed stone, gentle natural atmospheric distance. No text or logos, no website UI, no artificial bloom, no unrelated objects. Match the approved banner composition without new storytelling elements. Illustrative editorial art, not merchandise photography."
+  },
+  {
+    "id": "lotus",
+    "ref": 1,
+    "prompt": "Create one optically sharp premium editorial photograph matching the lotus diya used in the Home Decor arched collection and newsletter artwork of the approved reference. Highest native resolution, landscape 3:2. A single antique-gold lotus-shaped brass lamp with an elegant small natural flame, centered in lower middle on a warm stone ledge. Delicate white frangipani flowers and green leaves at the lower left, dim rich olive foliage behind and warm beige stone wall with natural afternoon light. Entire lamp and base visible with generous margins for both a vertical arch crop and a shallow landscape banner crop. Rich sculptural gold petal texture, tack sharp lamp and foreground flowers, realistic gold, restrained shallow depth in background only. No labels, no letters, no logos, no website. This is illustrative editorial decor, not a catalogue product photograph. Follow the approved object, color and lighting without introducing unrelated props."
+  },
+  {
+    "id": "gift",
+    "ref": 1,
+    "prompt": "Create one exceptionally crisp portrait editorial photograph for the Gifting arched collection in the approved Shriji Art reference. Match only the gift box image, not any UI. Portrait 4:5 highest native resolution. One refined ivory wrapped rectangular gift box with a subtle embossed Indian floral pattern, understated antique-gold satin ribbon and elegant bow, resting on warm stone. Box centered and complete, soft dark olive foliage in background and warm natural sunlight, balanced ivory, sand and gold palette. Plenty of room above and around bow for an arch crop. No text, letters, labels, logo, watermark, no product sculpture. Capture fine paper embossing and ribbon texture in sharp focus, high-end still-life photography. Preserve the approved composition and quiet mood."
+  },
+  {
+    "id": "shiva",
+    "ref": 1,
+    "prompt": "Create one very sharp portrait editorial photograph closely matching the Shiva bust in the Car Dashboard arched collection of the supplied reference. Portrait 4:5, maximum native resolution. An antique gold Shiva head-and-shoulders sculpture, serene symmetrical face with closed eyes and third-eye mark, traditional high hair and crescent moon, delicately carved necklaces and small pedestal base. Entire bust is visible, centered in lower two thirds with generous crown and base margins for an arched crop. It sits on a refined dark car dashboard, windshield beyond with softly blurred olive-green landscape and warm morning natural light. Crisp facial carving and detailed gold patina, premium restrained Indian spiritual decor campaign. No letters, no words, no branding, no UI, no added deity or unrelated props. Illustrative editorial category art, not a real catalogue product image."
+  },
+  {
+    "id": "commerce-floor",
+    "ref": 4,
+    "prompt": "One high-resolution panoramic decorative still-life photograph matching ONLY the lower stone, flowers and diya border of the approved cart and checkout reference. Wide 4:1 aspect, maximum native resolution ideally 3072x768. Low warm rough stone ledge running horizontally across the bottom third. White frangipani blossoms and a few natural green leaves at far left, one small antique brass diya with a natural flame at far right, middle kept empty ivory stone wall with subtle warm natural light. A few soft green leaves enter at upper outer corners. Restrained ivory, warm sand, gold and deep olive. Foreground flowers, stone texture and brass lamp crisply detailed, no diffuse image softness. NO text, labels, cards, forms, borders, website UI, symbols or logo. Only decorative environmental photograph, precisely the approved mood and placement."
+  },
+  {
+    "id": "krishna",
+    "ref": 1,
+    "prompt": "Create ONE high-resolution cinematic editorial photograph asset for the existing Shriji Art storefront, closely matching ONLY the Krishna HERO PHOTOGRAPH in the supplied approved website reference. Output a landscape image at the highest available native resolution, ideally 2400x1500 or larger, about 1.6:1. This is artwork only, NOT a website mockup. No text, no lettering, no buttons, no logos, no watermark. Preserve reference subject and composition: beautifully detailed antique gold Krishna sculpture playing a flute, serene face and peacock-feather crown fully in frame, upper body and flute diagonal extending toward left, placed in the right two thirds; warm stone arch and softly dappled afternoon light behind, deep olive-brown shadows on the left with quiet negative space for HTML copy. White frangipani blossoms on the stone foreground across the bottom, soft foliage at the far outer edges. Warm natural light, ivory/gold/olive palette, rich lifelike material detail, optically sharp sculpture with restrained background depth of field, no blur on the sculpture or flowers. Leave 8% safe space above crown and below blossoms so responsive crops do not amputate them. Match the approved art direction, do not add objects or change the sculptural pose. This is illustrative brand/editorial artwork, not catalogue product photography. Save the generated asset for use in this project."
+  },
+  {
+    "id": "krishna-wide",
+    "ref": 1,
+    "prompt": "Generate ONE exceptionally sharp panoramic editorial photograph as an exact composition match for the homepage hero photograph in the approved Shriji Art website reference. VERY WIDE landscape 2.2:1, highest native resolution ideally 2640x1200. No text, letters, logos, controls or UI. Antique-gold Krishna sculpture playing a flute on the RIGHT side: face centered at 72% of canvas width, entire ornate crown and peacock feather below the top 12% safe margin, flute extends diagonally to 43% of canvas width, shoulders end near the right edge. White frangipani flowers and a rough stone ledge along bottom 10%, leaving a little margin below blossoms. Dark olive natural foliage at BOTH extreme sides, including softly visible left foreground leaves. Warm stone arch curves above and behind Krishna, dappled natural golden light, antique gold sculptural relief and face extremely crisp. The entire left 38% stays quiet and dark olive brown for separately rendered HTML text. Exactly preserve approved subject, pose, photographic warmth, hierarchy and hero proportions. Do not create a new scene or add storytelling elements. Illustrative campaign art only, not catalogue product photography."
+  },
+  {
+    "id": "ganesh-category",
+    "ref": 1,
+    "prompt": "Generate ONE high-resolution portrait editorial photograph matching the FIRST Spiritual arched collection card in the approved reference closely. Portrait 4:5, highest native resolution. Close-up antique gold Ganesh sculpture in a three-quarter view facing toward the RIGHT, magnificent broad sculpted ear filling the left, richly detailed crown at the top, serene eye, trunk sweeping down the right. Crop is head and upper chest only, NOT an entire seated statue. Crown should have 8% breathing room at the top for an arch; head fills most of the frame just like the approved first category card. Dark deep olive-brown warm background with subtle bokeh and natural golden side lighting. Exquisite sharply focused eye, jewelry, crown and gold patina. No text, lettering, logos, UI, border or additional sculptures. Preserve the approved category's intimate devotional framing and warm realistic photography, not a new concept. Illustrative editorial art only."
+  }
+]

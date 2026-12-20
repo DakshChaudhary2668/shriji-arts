@@ -5,7 +5,7 @@ import { useState } from "react";
 import { ArrowRight, Play } from "lucide-react";
 const slides = [
   {
-    image: "/images/hero/krishna.webp",
+    image: "/images/hero/krishna-v2.webp",
     alt: "Krishna sculpture in warm golden light",
     label: "Handcrafted idols & décor",
     head: (
@@ -19,7 +19,7 @@ const slides = [
     href: "/shop",
   },
   {
-    image: "/images/hero/hanuman.webp",
+    image: "/images/hero/hanuman-v2.webp",
     alt: "Hanuman sculpture against a warm temple landscape",
     label: "The Hanuman Ji collection",
     head: (
@@ -33,7 +33,7 @@ const slides = [
     href: "/collections/hanuman",
   },
   {
-    image: "/images/hero/about-krishna.webp",
+    image: "/images/hero/about-krishna-v2.webp",
     alt: "Detail of a Krishna sculpture with a flute",
     label: "Meaningful pieces, everyday spaces",
     head: (
@@ -57,6 +57,7 @@ export function Hero() {
       aria-roledescription="carousel"
       aria-label="Featured collections"
     >
+      <div className="hero-foliage" aria-hidden="true" />
       <div className="hero-art">
         <div
           className={`hero-scene ${hasChanged ? "hero-scene--transition" : ""}`}
@@ -66,7 +67,7 @@ export function Hero() {
             src={slide.image}
             alt={slide.alt}
             fill
-            sizes="(max-width: 700px) 100vw, 65vw"
+            sizes="(max-width: 700px) 120vw, (max-width: 1600px) 100vw, 1600px"
             preload
             fetchPriority="high"
           />

@@ -54,21 +54,21 @@ export default async function Home() {
             with <em>Purpose</em>
           </h2>
           <p className="editorial-copy">
-            More than décor, a way to express your faith and bring meaning to
-            your space.
+            More than décor, expressions of faith — inspired by tradition and
+            chosen for modern homes.
           </p>
           <div className="craft-benefits">
             <span>
               <Flower2 size={31} />
-              Thoughtful
+              Traditional
               <br />
-              details
+              craftsmanship
             </span>
             <span>
               <Diamond size={31} />
-              Artful
+              Premium
               <br />
-              design
+              quality
             </span>
             <span>
               <Leaf size={31} />
@@ -81,7 +81,7 @@ export default async function Home() {
         </div>
         <div className="purpose-art">
           <Image
-            src="/images/editorial/hanuman.webp"
+            src="/images/editorial/hanuman-v2.webp"
             alt="Close-up of a Hanuman sculpture in golden light"
             fill
             sizes="(max-width: 700px) 100vw, 60vw"
@@ -91,7 +91,7 @@ export default async function Home() {
       <section className="featured">
         <div className="featured-art">
           <Image
-            src="/images/hero/hanuman.webp"
+            src="/images/hero/hanuman-v2.webp"
             alt="Hanuman sculpture overlooking a temple landscape"
             fill
             sizes="(max-width: 700px) 100vw, 65vw"
@@ -134,7 +134,7 @@ export default async function Home() {
       <section className="newsletter-band">
         <div className="newsletter-art">
           <Image
-            src="/images/editorial/newsletter.webp"
+            src="/images/editorial/newsletter-v2.webp"
             alt="A lotus lamp and flowers in warm light"
             fill
             sizes="40vw"

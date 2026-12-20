@@ -1,19 +1,14 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Mail, Phone, Truck, ShieldCheck } from "lucide-react";
 import { Newsletter } from "./newsletter";
+import { BrandLogo } from "./brand-logo";
 export function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Link href="/">
-            <Image
-              src="/images/brand/logo-light.png"
-              width={230}
-              height={80}
-              alt="Shriji Art"
-            />
+          <Link href="/" aria-label="Shriji Art home">
+            <BrandLogo />
           </Link>
           <p>Idols and décor that bring a little meaning to everyday spaces.</p>
           <a href="mailto:shrijiart108@gmail.com">

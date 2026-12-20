@@ -60,9 +60,9 @@ export const metadata: Metadata = {
     siteName: "Shriji Art",
     images: [
       {
-        url: "/images/hero/about-krishna.webp",
-        width: 633,
-        height: 332,
+        url: "/images/hero/about-krishna-v2.webp",
+        width: 1860,
+        height: 846,
         alt: "Shriji Art Krishna sculpture",
       },
     ],

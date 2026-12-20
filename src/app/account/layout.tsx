@@ -19,7 +19,7 @@ export default function AccountLayout({
         <div
           className="collection-hero-art"
           style={{
-            backgroundImage: "url(/images/hero/ganesh.webp)",
+            backgroundImage: "url(/images/hero/ganesh-v2.webp)",
             backgroundSize: "cover",
           }}
         />
