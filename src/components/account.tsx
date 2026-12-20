@@ -64,6 +64,13 @@ export function AccountSidebar() {
             key={n.path}
             href={n.path}
             className={pathname === n.path ? "selected" : ""}
+            aria-current={
+              pathname === n.path ||
+              (n.path === "/account/orders" &&
+                pathname.startsWith("/account/orders/"))
+                ? "page"
+                : undefined
+            }
           >
             <n.icon size={22} />
             {n.label}

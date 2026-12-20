@@ -6,6 +6,8 @@ import {
   formatMoney,
   resolveLines,
   subtotalOf,
+  cataloguePage,
+  subcategoryHref,
 } from "../src/lib/commerce";
 import { shippingSchema } from "../src/lib/validation";
 import { checkoutService } from "../src/lib/services";
@@ -14,6 +16,28 @@ test("persisted store imports safely without browser storage", async () => {
   await new Promise((resolve) => setImmediate(resolve));
   assert.equal(useCommerce.getState().hydrated, false);
   assert.deepEqual(useCommerce.getState().cart, []);
+});
+test("catalogue pagination accepts whole pages and deity links retain filters", () => {
+  for (const value of ["1.5", "NaN", "Infinity", "garbage", undefined])
+    assert.equal(cataloguePage(value, 3), 1);
+  assert.equal(cataloguePage("99", 3), 3);
+  assert.equal(cataloguePage("-1", 3), 1);
+  assert.equal(cataloguePage("2", 3), 2);
+  const href = subcategoryHref(
+    "/collections/spiritual",
+    { max: "800", material: "resin", sort: "price-asc", page: "2" },
+    "Hanuman",
+  );
+  const params = new URL(href, "https://example.com").searchParams;
+  assert.equal(params.get("max"), "800");
+  assert.equal(params.get("sort"), "price-asc");
+  assert.equal(params.get("material"), "resin");
+  assert.equal(params.get("sub"), "Hanuman");
+  assert.equal(params.has("page"), false);
+  assert.equal(
+    subcategoryHref("/shop", { sub: "Hanuman", page: "2" }),
+    "/shop",
+  );
 });
 test("money uses verified catalogue prices and integer paise", () => {
   const cart = [

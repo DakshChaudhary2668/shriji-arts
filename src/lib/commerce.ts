@@ -35,6 +35,21 @@ export const subtotalOf = (lines: CartLine[]) =>
     (sum, line) => sum + line.unitPrice * line.quantity,
     0,
   );
+export function cataloguePage(value: string | undefined, pages: number) {
+  const page = Number(value);
+  return Number.isSafeInteger(page) ? Math.min(pages, Math.max(1, page)) : 1;
+}
+export function subcategoryHref(
+  path: string,
+  params: Record<string, string>,
+  sub?: string,
+) {
+  const next = new URLSearchParams(params);
+  next.delete("page");
+  if (sub) next.set("sub", sub);
+  else next.delete("sub");
+  return next.size ? `${path}?${next}` : path;
+}
 export function filterProducts(params: URLSearchParams, category?: string) {
   const query = (params.get("q") || "").trim().toLowerCase();
   const max = Number(params.get("max") || 5000) * 100;

@@ -188,6 +188,23 @@ try {
     await page.locator(`#checkout-${key}`).fill(value);
   await page.locator("#checkout-state").selectOption("Uttar Pradesh");
   await page.getByRole("button", { name: "Proceed to Payment" }).click();
+  await page.waitForFunction(
+    () => document.activeElement?.id === "checkout-step-heading",
+  );
+  assert.equal(
+    await page.locator("#checkout-step-heading").innerText(),
+    "Payment Method",
+  );
+  await page.getByRole("button", { name: "Review Order", exact: true }).click();
+  await page.waitForFunction(
+    () => document.activeElement?.id === "checkout-step-heading",
+  );
+  await page.getByRole("button", { name: "Edit shipping details" }).click();
+  assert.equal(
+    await page.locator("#checkout-address").inputValue(),
+    values.address,
+  );
+  await page.getByRole("button", { name: "Proceed to Payment" }).click();
   await page.getByRole("button", { name: "Review Order", exact: true }).click();
   await page.getByRole("button", { name: "Place Demo Order" }).click();
   await page.waitForURL(/order\/success\?reference=DEMO-/);
@@ -240,6 +257,33 @@ try {
   assert.ok(
     (await page.locator(".address-list").innerText()).includes("Delhi"),
   );
+  await go(
+    "/products/rising-horse-showpiece-golden-horse-statue-for-home-office",
+  );
+  await page.getByRole("button", { name: "Buy Now", exact: true }).click();
+  await page.waitForURL(/checkout/);
+  await page.locator("#checkout-email").fill("demo@example.com");
+  await page
+    .getByLabel("Use a saved demo address")
+    .selectOption({ label: "Demo Shopper — Delhi, 201301" });
+  assert.equal(
+    await page.locator("#checkout-name").inputValue(),
+    "Demo Shopper",
+  );
+  assert.equal(await page.locator("#checkout-city").inputValue(), "Delhi");
+  assert.equal(
+    await page.locator("#checkout-email").inputValue(),
+    "demo@example.com",
+  );
+  await page.getByRole("button", { name: "Proceed to Payment" }).click();
+  await page.getByRole("button", { name: "Review Order", exact: true }).click();
+  assert.ok(
+    (await page.locator(".checkout-review").innerText()).includes("Delhi"),
+  );
+  results.flows.push(
+    "Saved address reuse preserves contact email; shipping can be edited from review with focus restored",
+  );
+  await go("/account/addresses");
   await page
     .getByRole("button", { name: "Remove address for Demo Shopper" })
     .click();
@@ -253,6 +297,88 @@ try {
   await go("/search?q=horse");
   assert.ok((await page.locator(".product-card").count()) > 0);
   results.flows.push("Server-rendered search results");
+  await go("/collections/spiritual?max=800&sort=price-asc&page=2");
+  await page
+    .getByRole("navigation", { name: "Deity" })
+    .getByRole("link", { name: "Hanuman", exact: true })
+    .click();
+  await page.waitForURL(/sub=Hanuman/);
+  assert.equal(new URL(page.url()).searchParams.get("max"), "800");
+  assert.equal(new URL(page.url()).searchParams.get("sort"), "price-asc");
+  assert.equal(new URL(page.url()).searchParams.has("page"), false);
+  await page.goBack({ waitUntil: "networkidle" });
+  assert.equal(
+    await page.getByLabel("Maximum price in ₹", { exact: true }).inputValue(),
+    "800",
+  );
+  results.flows.push(
+    "Deity navigation retains filters and sorting; browser back restores controls",
+  );
+  for (const [path, submit] of [
+    ["/login", "Sign In"],
+    ["/register", "Create Account"],
+    ["/forgot-password", "Request Reset Link"],
+  ]) {
+    await go(path);
+    if (path === "/register")
+      await page.getByLabel("Full Name").fill("Demo Shopper");
+    await page
+      .getByLabel("Email Address", { exact: true })
+      .fill("demo@example.com");
+    if (path !== "/forgot-password") {
+      await page
+        .getByLabel("Password", { exact: true })
+        .fill("demo-only-password");
+      await page
+        .getByRole("button", { name: "Show password", exact: true })
+        .click();
+      assert.equal(
+        await page.getByLabel("Password", { exact: true }).getAttribute("type"),
+        "text",
+      );
+    }
+    await page.getByRole("button", { name: submit, exact: true }).click();
+    assert.match(
+      await page.locator(".auth-panel [role=alert]").innerText(),
+      /not connected yet/,
+    );
+  }
+  results.flows.push(
+    "All three authentication forms validate and honestly report the pending backend",
+  );
+  await go("/privacy-policy?utm_source=qa");
+  await page.evaluate(() => {
+    localStorage.removeItem("shriji-consent");
+    window.dispatchEvent(new Event("shriji-consent-change"));
+  });
+  await page
+    .getByRole("complementary", { name: "Analytics preferences" })
+    .waitFor();
+  await page
+    .getByRole("button", { name: "Allow Optional Analytics", exact: true })
+    .click();
+  assert.equal(
+    await page
+      .getByRole("complementary", { name: "Analytics preferences" })
+      .count(),
+    0,
+  );
+  assert.equal(
+    await page.evaluate(
+      () => JSON.parse(sessionStorage.getItem("shriji-attribution")).utm_source,
+    ),
+    "qa",
+  );
+  await page
+    .getByRole("button", { name: "Disable Optional Analytics", exact: true })
+    .click();
+  assert.equal(
+    await page.evaluate(() => sessionStorage.getItem("shriji-attribution")),
+    null,
+  );
+  results.flows.push(
+    "Privacy preferences synchronize the consent banner and clear optional attribution",
+  );
   for (const path of [
     "/",
     "/shop",

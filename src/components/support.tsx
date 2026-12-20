@@ -4,6 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { ArrowRight, Mail, Phone } from "lucide-react";
 import { z } from "zod";
 import { useCommerce } from "@/stores/commerce";
+import { setAnalyticsConsent } from "@/lib/analytics";
 import { OrderTimeline, OrderReceipt } from "./order";
 export function ContactForm() {
   const [error, setError] = useState("");
@@ -86,6 +87,7 @@ export function TrackOrder() {
   const [reference, setReference] = useState(params.get("reference") || "");
   const [searched, setSearched] = useState(params.get("reference") || "");
   const orders = useCommerce((s) => s.orders);
+  const hydrated = useCommerce((s) => s.hydrated);
   const order = orders.find((o) => o.id === searched.trim().toUpperCase());
   return (
     <div className="tracking-page">
@@ -118,7 +120,11 @@ export function TrackOrder() {
         </button>
       </form>
       {searched &&
-        (order ? (
+        (!hydrated ? (
+          <p className="tracking-result" role="status">
+            Loading saved demo orders…
+          </p>
+        ) : order ? (
           <section className="tracking-result">
             <p className="demo-notice">
               Demo order. No real shipment or delivery timeline exists.
@@ -146,8 +152,7 @@ export function PrivacyControls() {
       <button
         className="button button--secondary"
         onClick={() => {
-          localStorage.setItem("shriji-consent", "denied");
-          sessionStorage.removeItem("shriji-attribution");
+          setAnalyticsConsent("denied");
           setMessage(
             "Optional analytics consent withdrawn. Your shopping bag is unchanged.",
           );
@@ -158,7 +163,7 @@ export function PrivacyControls() {
       <button
         className="button button--secondary"
         onClick={() => {
-          localStorage.setItem("shriji-consent", "granted");
+          setAnalyticsConsent("granted");
           setMessage(
             "Optional analytics enabled. No live tracking provider is configured in this preview.",
           );

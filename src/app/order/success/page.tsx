@@ -4,6 +4,7 @@ import { ProductCarousel } from "@/components/carousel";
 import { ProductCard } from "@/components/products";
 import { products } from "@/data/catalogue";
 import { pageMetadata } from "@/lib/seo";
+import { PageLoading } from "@/components/page-loading";
 export const metadata = pageMetadata(
   "Demo Order Confirmation",
   "Your Shriji Art preview order confirmation.",
@@ -13,7 +14,7 @@ export const metadata = pageMetadata(
 export default function Success() {
   return (
     <>
-      <Suspense fallback={<div className="skeleton-loader" />}>
+      <Suspense fallback={<PageLoading />}>
         <OrderConfirmation />
       </Suspense>
       <ProductCarousel

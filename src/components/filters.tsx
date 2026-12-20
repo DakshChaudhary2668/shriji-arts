@@ -1,5 +1,5 @@
 "use client";
-import { useState, type FormEvent } from "react";
+import { useState, useTransition, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { SlidersHorizontal, ChevronDown } from "lucide-react";
 import { Dialog } from "./dialog";
@@ -12,6 +12,7 @@ export function FilterSidebar({
   path: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [pending, startTransition] = useTransition();
   const [price, setPrice] = useState(params.max || "5000");
   const router = useRouter();
   function submit(e: FormEvent<HTMLFormElement>) {
@@ -23,11 +24,11 @@ export function FilterSidebar({
     new FormData(e.currentTarget).forEach((value, key) => {
       if (value) next.set(key, String(value));
     });
-    router.push(`${path}?${next}`);
+    startTransition(() => router.push(`${path}?${next}`));
     setOpen(false);
   }
   const form = (prefix: string) => (
-    <form className="filter-form" onSubmit={submit}>
+    <form className="filter-form" onSubmit={submit} aria-busy={pending}>
       <div className="filter-heading">
         <h2>Filter</h2>
         <a href={path} className="text-link">
@@ -129,8 +130,8 @@ export function FilterSidebar({
           Available items only
         </label>
       </details>
-      <button className="button full-width" type="submit">
-        Apply filters
+      <button className="button full-width" type="submit" disabled={pending}>
+        {pending ? "Applying filters…" : "Apply filters"}
       </button>
     </form>
   );
@@ -162,17 +163,20 @@ export function SortSelect({
   path: string;
 }) {
   const router = useRouter();
+  const [pending, startTransition] = useTransition();
   return (
     <label className="sort-control">
       Sort by
       <select
         aria-label="Sort products"
+        aria-busy={pending}
+        disabled={pending}
         value={params.sort || "featured"}
         onChange={(e) => {
           const next = new URLSearchParams(params);
           next.set("sort", e.target.value);
           next.delete("page");
-          router.push(`${path}?${next}`);
+          startTransition(() => router.push(`${path}?${next}`));
         }}
       >
         <option value="featured">Featured</option>

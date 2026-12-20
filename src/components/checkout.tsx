@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
@@ -63,19 +63,29 @@ export function Checkout() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [save, setSave] = useState(false);
+  const previousStep = useRef(step);
   const cart = useCommerce((s) => s.cart);
   const hydrated = useCommerce((s) => s.hydrated);
   const saveOrder = useCommerce((s) => s.saveOrder);
   const saveAddress = useCommerce((s) => s.saveAddress);
+  const addresses = useCommerce((s) => s.addresses);
   const router = useRouter();
   const {
     register,
     handleSubmit,
+    reset,
+    getValues,
     formState: { errors },
   } = useForm<ShippingValues>({
     resolver: zodResolver(shippingSchema),
     defaultValues: { state: "" },
   });
+  useEffect(() => {
+    if (previousStep.current !== step) {
+      previousStep.current = step;
+      document.getElementById("checkout-step-heading")?.focus();
+    }
+  }, [step]);
   useEffect(() => {
     if (hydrated && cart.length)
       track(
@@ -90,7 +100,6 @@ export function Checkout() {
   function nextShipping(values: ShippingValues) {
     setShipping(values);
     setStep(1);
-    document.getElementById("checkout-step-heading")?.focus();
   }
   async function submit() {
     if (!shipping) return;
@@ -158,6 +167,33 @@ export function Checkout() {
               onSubmit={handleSubmit(nextShipping)}
               noValidate
             >
+              {!!addresses.length && (
+                <label className="saved-address-picker">
+                  Use a saved demo address
+                  <select
+                    defaultValue=""
+                    onChange={(event) => {
+                      const address = addresses.find(
+                        (item) => item.id === event.target.value,
+                      );
+                      if (address) {
+                        const { id, ...fields } = address;
+                        void id;
+                        reset({ ...fields, email: getValues("email") });
+                      }
+                    }}
+                  >
+                    <option value="" disabled>
+                      Choose an address saved on this device
+                    </option>
+                    {addresses.map((address) => (
+                      <option key={address.id} value={address.id}>
+                        {address.name} — {address.city}, {address.pincode}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
               <div className="form-grid">
                 {(
                   [
@@ -309,6 +345,14 @@ export function Checkout() {
             {step === 2 && shipping && (
               <div className="checkout-review">
                 <h3>Deliver to</h3>
+                <button
+                  type="button"
+                  className="text-link"
+                  onClick={() => setStep(0)}
+                  disabled={busy}
+                >
+                  Edit shipping details
+                </button>
                 <p>
                   {shipping.name}
                   <br />

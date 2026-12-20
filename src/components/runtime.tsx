@@ -1,24 +1,22 @@
 "use client";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { captureAttribution } from "@/lib/analytics";
+import { captureAttribution, setAnalyticsConsent } from "@/lib/analytics";
 export function Runtime() {
   const [consent, setConsent] = useState<string | null>("pending");
   const path = usePathname();
   useEffect(() => {
-    const timer = setTimeout(
-      () => setConsent(localStorage.getItem("shriji-consent")),
-      0,
-    );
+    const sync = () => setConsent(localStorage.getItem("shriji-consent"));
+    const timer = setTimeout(sync, 0);
+    window.addEventListener("shriji-consent-change", sync);
+    window.addEventListener("storage", sync);
     captureAttribution();
-    return () => clearTimeout(timer);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("shriji-consent-change", sync);
+      window.removeEventListener("storage", sync);
+    };
   }, [path]);
-  function choose(value: string) {
-    localStorage.setItem("shriji-consent", value);
-    setConsent(value);
-    if (value === "granted") captureAttribution();
-    else sessionStorage.removeItem("shriji-attribution");
-  }
   return consent === null ? (
     <aside className="consent-banner" aria-label="Analytics preferences">
       <p>
@@ -27,12 +25,15 @@ export function Runtime() {
       </p>
       <div>
         <button
-          onClick={() => choose("denied")}
+          onClick={() => setAnalyticsConsent("denied")}
           className="button button--secondary"
         >
           Essential only
         </button>
-        <button onClick={() => choose("granted")} className="button">
+        <button
+          onClick={() => setAnalyticsConsent("granted")}
+          className="button"
+        >
           Allow analytics
         </button>
       </div>

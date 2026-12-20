@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { catalogueService } from "@/lib/api/catalogue";
 import { getCollection, collections } from "@/data/catalogue";
+import { cataloguePage, subcategoryHref } from "@/lib/commerce";
 import { FilterSidebar, SortSelect } from "./filters";
 import { ProductGrid } from "./products";
 import { Breadcrumbs, EmptyState, TrustStrip } from "./ui";
@@ -36,7 +37,7 @@ export async function CataloguePage({
   );
   const pageSize = 8;
   const pages = Math.max(1, Math.ceil(all.length / pageSize));
-  const page = Math.min(pages, Math.max(1, Number(params.page) || 1));
+  const page = cataloguePage(params.page, pages);
   const items = all.slice((page - 1) * pageSize, page * pageSize);
   const pagelink = (n: number) => {
     const q = new URLSearchParams(params);
@@ -94,20 +95,23 @@ export async function CataloguePage({
         )}
         {(slug === "spiritual" || slug === "hanuman") && (
           <nav className="category-tabs deity-tabs" aria-label="Deity">
-            <Link href={path} className={!params.sub ? "selected" : ""}>
+            <Link
+              href={subcategoryHref(path, params)}
+              className={!params.sub ? "selected" : ""}
+              aria-current={!params.sub ? "page" : undefined}
+            >
               <Grid2X2 size={26} />
               All {collection?.name}
             </Link>
             {["Krishna", "Ganesh", "Hanuman", "Shiva", "Buddha", "Lakshmi"].map(
               (s, i) => {
-                const Icon = [Feather, Flower2, Flame, Mountain, Sun, Flower2][
-                  i
-                ];
+                const Icon = [Feather, Flower2, Flame, Mountain, Sun, Flower2][i];
                 return (
                   <Link
                     key={s}
-                    href={`${path}?sub=${s}`}
+                    href={subcategoryHref(path, params, s)}
                     className={params.sub === s ? "selected" : ""}
+                    aria-current={params.sub === s ? "page" : undefined}
                   >
                     <Icon size={26} />
                     {s}

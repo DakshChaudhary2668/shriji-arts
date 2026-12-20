@@ -21,6 +21,12 @@ let adapter: AnalyticsAdapter | undefined;
 export const setAnalyticsAdapter = (next: AnalyticsAdapter) => {
   adapter = next;
 };
+export function setAnalyticsConsent(value: "granted" | "denied") {
+  localStorage.setItem("shriji-consent", value);
+  if (value === "granted") captureAttribution();
+  else sessionStorage.removeItem("shriji-attribution");
+  window.dispatchEvent(new Event("shriji-consent-change"));
+}
 export function captureAttribution() {
   if (typeof window === "undefined") return;
   const params = new URLSearchParams(window.location.search);

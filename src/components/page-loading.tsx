@@ -1,4 +1,4 @@
-export default function Loading() {
+export function PageLoading() {
   return (
     <div className="container section" role="status" aria-label="Loading page">
       <div className="skeleton-loader" />
