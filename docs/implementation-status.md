@@ -17,7 +17,7 @@ Supporting routes: `/search`, `/wishlist`, `/login`, `/register`, `/forgot-passw
 
 SEO: dynamic Metadata API/canonicals, product social imagery, sitemap, robots, verified Product/Offer data, BreadcrumbList and Organization JSON-LD. No ratings/review schema. Public catalogue content is server-rendered; product pages are generated statically. No third-party tracking provider runs in this preview.
 
-## Automated checks
+## Previous baseline checks
 - Production build: passes using Next's supported Webpack compiler. Turbopack's production SCSS worker could not bind its local port in this environment; development uses Turbopack.
 - Strict TypeScript: passes.
 - ESLint: passes.
@@ -42,3 +42,12 @@ The frontend journey is implemented, but this is not a live commerce launch. Ori
 Completed the eight-page desktop/PDF audit and 390px captures. See `visual-qa.md` and `test-results/visual-qa/index.html` for per-screen corrections and before/after evidence. Added normal/reduced-motion interaction tests, corrected modal focus/scroll ownership, desktop menu toggling, mobile gallery sizing, complete-product framing and the About panel's clipped width. The homepage has extra whitespace as requested. Final build/lint/TypeScript checks were rerun after correction. No claim of pixel-perfect matching or backend readiness for live orders is made.
 
 The final mobile Lighthouse run scored Performance 97, Accessibility 100, Best Practices 100 and SEO 100, with LCP 2.7s, CLS 0 and TBT 0ms. LCP remains above the 2.5s target; INP and real-device field behaviour are unmeasured. See performance.md for the exact limits.
+
+## Current continuation
+The concrete remaining flow and rendering gaps were fixed without replacing completed routes. See [continuation-review.md](continuation-review.md) for the eight-screen storytelling/drift review, regenerated artwork, available/unavailable skills and current evidence. The latest capture set is `test-results/visual-qa/continuation-index.html`; earlier captures remain intact. Current verification covers eight unit tests, 55 routes, 13 functional journeys and 15 interaction scenarios.
+
+## Latest Spiritual Collection image pass
+The user superseded the SVG direction with generated image assets. All seven custom tab SVGs were removed. Seven transparent 160px WebP assets now render at 40px with preserved category labels and URL behavior. Fourteen category/viewport cases pass on the production build, including selected/unselected presentation, keyboard focus, image decoding and filter retention. Build, ESLint, TypeScript, eight unit tests and the 55-route browser suite pass after this change. See category-tab-review.md for captures and exact asset provenance. Product and Hindi-logo files remain unchanged.
+
+## Latest homepage revision
+The newer user request removes numbered hero controls, separates the four collection cards into a new captioned grid, adds section whitespace and gives homepage navigation more weight. Official Lenis 1.3.32 is synchronized with GSAP for desktop homepage scrolling; phones retain native touch scrolling. Reduced motion, focus, drawers and route cleanup are verified. See homepage-revision.md and test-results/homepage-spacing/index.html.

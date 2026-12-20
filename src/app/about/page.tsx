@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { EditorialMotion } from "@/components/editorial-motion";
 import { Flower2, Diamond, Leaf, ShieldCheck } from "lucide-react";
 import { ButtonLink } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
@@ -147,6 +148,7 @@ export default function About() {
           </ButtonLink>
         </section>
       </section>
+      <EditorialMotion />
     </>
   );
 }

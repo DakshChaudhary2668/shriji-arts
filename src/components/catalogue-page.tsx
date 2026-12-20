@@ -6,6 +6,7 @@ import { getCollection, collections } from "@/data/catalogue";
 import { cataloguePage, subcategoryHref } from "@/lib/commerce";
 import { FilterSidebar, SortSelect } from "./filters";
 import { ProductGrid } from "./products";
+import { EditorialMotion } from "./editorial-motion";
 import { CategoryTabImage, type SpiritualCategory } from "./category-tab-image";
 import { Breadcrumbs, EmptyState, TrustStrip } from "./ui";
 export type SearchValues = Record<string, string | string[] | undefined>;
@@ -165,6 +166,7 @@ export async function CataloguePage({
         </div>
       </div>
       <TrustStrip />
+      <EditorialMotion key={JSON.stringify(params)} />
     </>
   );
 }

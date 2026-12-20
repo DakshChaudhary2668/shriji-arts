@@ -41,3 +41,6 @@ The live site's supplied logo differs from the presentation wordmark; it was pre
 Original full-resolution editorial photography, the decorative mandala artwork as a separate approved asset, final product specifications/variant catalogue and approved legal/shipping/returns content remain missing. Temporary supplied-concept crops are documented in asset-manifest.md. Express/Supabase authentication, server-authoritative pricing/orders, Razorpay verification, shipping, tracking, notifications and live analytics adapters remain backend dependencies. No actual payments, purchases, subscriptions or shipments are created.
 
 Real-device Safari/Android and deployed field performance were not checked. Desktop and phone browser automation used Chrome; automated accessibility checks do not replace a manual assistive-technology review.
+
+## Current continuation audit
+The later audit and user-authorized regenerated artwork are recorded in [continuation-review.md](continuation-review.md). Use `test-results/visual-qa/continuation-index.html` for its separate before/after/PDF comparisons. The earlier evidence above is preserved as historical verification.

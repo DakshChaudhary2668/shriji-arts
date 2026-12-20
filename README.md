@@ -27,4 +27,8 @@ Production builds use Next's supported Webpack compiler because Turbopack's SCSS
 
 The approved visual direction is preserved. Real catalogue photos/prices replace illustrative product imagery and claims. High-resolution editorial originals and approved legal/shipping content are still required for launch.
 
-For the approved-design audit, open [the visual comparison index](test-results/visual-qa/index.html) and [correction notes](docs/visual-qa.md). Run `node scripts/visual-qa.mjs after` for all eight screens at 1440px and 390px, and `node scripts/interactions.mjs` for normal/reduced-motion scroll and interaction checks. Both accept `TEST_BASE_URL`; the active dev preview is http://localhost:3004. Regenerating the side-by-side index uses `scripts/compare-qa.py` with Pillow and the extracted PDF reference images in `tmp/pdfs`.
+For the approved-design audit, open [the visual comparison index](test-results/visual-qa/index.html) and [correction notes](docs/visual-qa.md). Run `node scripts/visual-qa.mjs after` for all eight screens at 1440px and 390px, and `node scripts/interactions.mjs` for normal/reduced-motion scroll and interaction checks. Both accept `TEST_BASE_URL`; the active dev preview is http://127.0.0.1:3000. Regenerating the side-by-side index uses `scripts/compare-qa.py` with Pillow and the extracted PDF reference images in `tmp/pdfs`.
+
+The generated Spiritual Collection tab images can be verified with `npm run test:category-tabs` against the running server (or set `TEST_BASE_URL`). Asset prompts, dimensions and captures are documented in [docs/category-tab-review.md](docs/category-tab-review.md).
+
+The latest homepage spacing, navigation and Lenis/GSAP pass is documented in [docs/homepage-revision.md](docs/homepage-revision.md). Run `npm run test:homepage` for responsive and reduced-motion checks. The dev server runs at http://127.0.0.1:3000.

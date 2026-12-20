@@ -1,12 +1,15 @@
 import { chromium } from "@playwright/test";
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
-const base = process.env.TEST_BASE_URL || "http://localhost:3004";
+const base = process.env.TEST_BASE_URL || "http://127.0.0.1:3000";
 const stage = process.argv[2] || "before";
 const dir = `test-results/visual-qa/${stage}`;
 await fs.mkdir(dir, { recursive: true });
 const products = JSON.parse(
   await fs.readFile("src/data/catalogue.json", "utf8"),
+);
+const editorialAssets = JSON.parse(
+  await fs.readFile("docs/generated-assets.json", "utf8"),
 );
 const cart = [
   { productId: "3871", variantId: "standard", quantity: 1 },
@@ -138,6 +141,34 @@ try {
         [],
         `${name} has a panel clipped by the viewport`,
       );
+      const sharpness = await page.evaluate((assets) => {
+        return [...document.images].flatMap((element) => {
+          const url = new URL(element.currentSrc || element.src);
+          const path = url.searchParams.get("url") || url.pathname;
+          const asset = assets.find((row) => row.asset === `public${path}`);
+          if (!asset) return [];
+          const rect = element.getBoundingClientRect();
+          if (!rect.width || !rect.height) return [];
+          const [width, height] = asset.exported;
+          const ratios = [rect.width / width, rect.height / height];
+          const scale =
+            getComputedStyle(element).objectFit === "contain"
+              ? Math.min(...ratios)
+              : Math.max(...ratios);
+          return [
+            {
+              asset: path,
+              source: [width, height],
+              box: [rect.width, rect.height],
+              pixelsPerCssPixel: Number((1 / scale).toFixed(2)),
+            },
+          ];
+        });
+      }, editorialAssets);
+      assert.ok(
+        sharpness.every((image) => image.pixelsPerCssPixel >= 1),
+        `${name} upscales editorial art at ${width}px`,
+      );
       const filename = `${name}-${width}.png`;
       await page.screenshot({ path: `${dir}/${filename}`, fullPage: true });
       await page.screenshot({ path: `${dir}/${name}-${width}-viewport.png` });
@@ -155,7 +186,14 @@ try {
             };
           }),
         );
-      report.screens.push({ name, path, filename, ...metrics, regions });
+      report.screens.push({
+        name,
+        path,
+        filename,
+        ...metrics,
+        regions,
+        sharpness,
+      });
     }
     await context.close();
   }

@@ -1,7 +1,7 @@
 import { chromium } from "@playwright/test";
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
-const base = process.env.TEST_BASE_URL || "http://localhost:3004";
+const base = process.env.TEST_BASE_URL || "http://127.0.0.1:3000";
 const browser = await chromium.launch({
   headless: true,
   executablePath:
@@ -25,6 +25,10 @@ try {
       if (m.type() === "error") report.errors.push(m.text());
     });
     await page.goto("/", { waitUntil: "networkidle" });
+    if (motion === "no-preference")
+      await page.waitForFunction(() =>
+        document.documentElement.classList.contains("lenis"),
+      );
     const shop = page.getByRole("button", { name: "Shop", exact: true });
     await shop.click();
     assert.equal(await shop.getAttribute("aria-expanded"), "true");
@@ -40,17 +44,14 @@ try {
     report.checks.push(
       `${motion}: menu click, outside dismissal, Escape and focus`,
     );
-    await page
-      .getByRole("button", { name: "Show slide 02: The Hanuman Ji collection" })
-      .click();
-    await page
-      .getByRole("heading", { name: "A Symbol of Unwavering Faith" })
-      .waitFor();
-    await page
-      .getByRole("button", { name: "Show slide 01: Handcrafted idols & décor" })
-      .click();
+    assert.equal(await page.locator(".hero-indicators").count(), 0);
+    assert.equal(await page.locator(".hero h1").count(), 1);
+    assert.equal(
+      await page.locator(".hero-actions a").first().getAttribute("href"),
+      "/shop",
+    );
     report.checks.push(
-      `${motion}: hero slide controls update heading and artwork`,
+      `${motion}: focused Krishna hero has no numbered indicators and retains shopping navigation`,
     );
     await page.evaluate(() =>
       window.scrollTo({ top: 1200, behavior: "instant" }),
@@ -103,13 +104,34 @@ try {
       `${motion}: sticky navigation, modal scroll lock, focus trap and restored scroll`,
     );
     const rail = page.getByRole("region", { name: "Product carousel" });
+    await page.waitForFunction(
+      () => !document.documentElement.classList.contains("lenis-scrolling"),
+    );
     await rail.scrollIntoViewIfNeeded();
+    await page.evaluate(
+      () =>
+        new Promise((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(resolve)),
+        ),
+    );
+    await page.waitForFunction(
+      () =>
+        !document.documentElement.classList.contains("lenis-scrolling") &&
+        !document.querySelector(".carousel-heading").style.transform &&
+        [...document.querySelectorAll(".product-rail > .product-card")].every(
+          (card) => !card.style.transform,
+        ),
+    );
     const y = await page.evaluate(() => scrollY);
     await page.getByRole("button", { name: "Next products" }).click();
     await page.waitForFunction(
       () => document.querySelector(".product-rail").scrollLeft > 0,
     );
-    assert.ok(Math.abs((await page.evaluate(() => scrollY)) - y) < 2);
+    const carouselAfter = await page.evaluate(() => scrollY);
+    assert.ok(
+      Math.abs(carouselAfter - y) < 2,
+      `${motion}: carousel changed vertical scroll from ${y} to ${carouselAfter}`,
+    );
     await page.getByRole("button", { name: "Previous products" }).click();
     await page.waitForFunction(
       () => document.querySelector(".product-rail").scrollLeft < 2,
@@ -139,6 +161,49 @@ try {
     await page.screenshot({
       path: `test-results/interactions/scroll-${motion}.png`,
     });
+    if (motion === "no-preference") {
+      await page.emulateMedia({ reducedMotion: "reduce" });
+      await page.waitForFunction(
+        () =>
+          getComputedStyle(document.querySelector(".featured-art"))
+            .transform === "none",
+      );
+      await page.emulateMedia({ reducedMotion: "no-preference" });
+      await page.waitForFunction(
+        () =>
+          getComputedStyle(document.querySelector(".featured-art"))
+            .transform !== "none",
+      );
+    }
+    await page.goto("/about", { waitUntil: "networkidle" });
+    if (motion === "no-preference")
+      await page.waitForFunction(
+        () => !!document.querySelector(".about-promise").style.transform,
+      );
+    else
+      assert.equal(
+        await page
+          .locator(".about-promise")
+          .evaluate((el) => el.style.transform),
+        "",
+      );
+    await page.locator(".about-promise").scrollIntoViewIfNeeded();
+    await page.waitForFunction(
+      () =>
+        getComputedStyle(document.querySelector(".about-promise")).opacity ===
+        "1",
+    );
+    await page.screenshot({
+      path: `test-results/interactions/about-${motion}.png`,
+    });
+    await page
+      .locator("header")
+      .getByRole("link", { name: "Shriji Art home", exact: true })
+      .click();
+    await page.waitForURL("**/");
+    report.checks.push(
+      `${motion}: About reveal, route cleanup and live reduced-motion preference changes`,
+    );
     await page.setViewportSize({ width: 390, height: 844 });
     await page.reload({ waitUntil: "networkidle" });
     await page.getByRole("button", { name: "Open navigation" }).click();
@@ -216,6 +281,38 @@ try {
       `${motion}: full-width mobile gallery, swipe, fullscreen and sticky add-to-cart`,
     );
     await context.close();
+  }
+  if (process.env.TEST_STATIC_HTML === "1") {
+    const staticContext = await browser.newContext({
+      baseURL: base,
+      javaScriptEnabled: false,
+      viewport: { width: 1440, height: 900 },
+    });
+    const staticPage = await staticContext.newPage();
+    for (const path of [
+      "/",
+      "/about",
+      "/shop",
+      "/collections/spiritual",
+      "/products/rising-horse-showpiece-golden-horse-statue-for-home-office",
+    ]) {
+      await staticPage.goto(path, { waitUntil: "networkidle" });
+      assert.equal(
+        await staticPage.locator("h1").isVisible(),
+        true,
+        `${path} without JavaScript`,
+      );
+      assert.equal(
+        await staticPage
+          .locator("main")
+          .evaluate((el) => getComputedStyle(el).opacity),
+        "1",
+      );
+    }
+    await staticContext.close();
+    report.checks.push(
+      "Production home, About, shop, collection and product content stays visible with JavaScript disabled",
+    );
   }
   assert.deepEqual(report.errors, []);
   report.status = "passed";

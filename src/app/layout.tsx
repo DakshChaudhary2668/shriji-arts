@@ -4,8 +4,10 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { Runtime } from "@/components/runtime";
 import { JsonLd, siteUrl } from "@/lib/seo";
+import "lenis/dist/lenis.css";
 import "./globals.scss";
 import "./fidelity.scss";
+import "./homepage.scss";
 const serif = localFont({
   src: [
     {

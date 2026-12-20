@@ -14,12 +14,19 @@ export default async function Home() {
     new URLSearchParams(),
   );
   return (
-    <>
+    <div className="homepage">
       <Hero />
       <section
         className="collection-section container"
-        aria-label="Shop by collection"
+        aria-labelledby="home-collections-title"
       >
+        <h2
+          id="home-collections-title"
+          className="home-collections-heading"
+          data-home-reveal
+        >
+          Explore Our <em>Collections</em>
+        </h2>
         <div className="collection-grid">
           {collections.slice(0, 4).map((c) => (
             <Link
@@ -27,14 +34,16 @@ export default async function Home() {
               href={`/collections/${c.slug}`}
               key={c.slug}
             >
-              <Image
-                src={c.image}
-                fill
-                sizes="(max-width: 700px) 46vw, 25vw"
-                alt={`${c.name} collection`}
-              />
-              <div>
-                <h2>{c.name}</h2>
+              <div className="collection-card-media">
+                <Image
+                  src={c.image}
+                  fill
+                  sizes="(max-width: 1000px) 45vw, 23vw"
+                  alt=""
+                />
+              </div>
+              <div className="collection-card-caption">
+                <h3>{c.name}</h3>
                 <span>
                   <ArrowRight size={18} />
                 </span>
@@ -44,7 +53,7 @@ export default async function Home() {
         </div>
       </section>
       <section className="purpose container">
-        <div className="purpose-copy">
+        <div className="purpose-copy" data-home-reveal>
           <p className="eyebrow">
             The Shriji Art difference
             <span />
@@ -79,7 +88,7 @@ export default async function Home() {
           </div>
           <ButtonLink href="/about">Know Our Story</ButtonLink>
         </div>
-        <div className="purpose-art">
+        <div className="purpose-art" data-home-reveal>
           <Image
             src="/images/editorial/hanuman-v2.webp"
             alt="Close-up of a Hanuman sculpture in golden light"
@@ -98,7 +107,7 @@ export default async function Home() {
           />
         </div>
         <div className="container">
-          <div className="featured-copy">
+          <div className="featured-copy" data-home-reveal>
             <p className="eyebrow">
               Featured collection
               <span />
@@ -141,7 +150,7 @@ export default async function Home() {
           />
         </div>
         <div className="container newsletter-content">
-          <div>
+          <div data-home-reveal>
             <h2>
               <em>Join the Shriji Art Family</em>
             </h2>
@@ -151,6 +160,6 @@ export default async function Home() {
         </div>
       </section>
       <EditorialMotion />
-    </>
+    </div>
   );
 }

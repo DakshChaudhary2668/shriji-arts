@@ -81,6 +81,7 @@ export default async function ProductPage({
         </div>
       </div>
       <ProductViewEvent product={p} />
+      <EditorialMotion />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -112,3 +113,4 @@ export default async function ProductPage({
     </>
   );
 }
+import { EditorialMotion } from "@/components/editorial-motion";

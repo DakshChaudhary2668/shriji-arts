@@ -80,6 +80,8 @@ export default async function SupportPage({
           </Link>
         </article>
       )}
+      <EditorialMotion />
     </div>
   );
 }
+import { EditorialMotion } from "@/components/editorial-motion";

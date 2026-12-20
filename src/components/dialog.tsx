@@ -38,6 +38,7 @@ export function Dialog({
   }, [open]);
   return (
     <dialog
+      data-lenis-prevent
       className={`dialog ${wide ? "dialog--wide" : ""}`}
       ref={ref}
       aria-label={title}

@@ -1,0 +1,295 @@
+/* Shriji Art · homepage spacing pass · existing ivory, olive and editorial type. */
+html.lenis {
+  scroll-behavior: auto;
+}
+.site-header--home .desktop-nav > a,
+.site-header--home .nav-dropdown > button {
+  font-weight: 600;
+}
+
+.homepage {
+  .hero {
+    height: 740px;
+  }
+  .hero-art {
+    inset: 110px 0 28px;
+    max-width: 1560px;
+    margin-left: auto;
+    mask-image: linear-gradient(
+      to bottom,
+      var(--color-clear),
+      var(--color-ink) 8%
+    );
+  }
+  .hero-art img {
+    object-fit: contain;
+    object-position: right bottom;
+  }
+  .hero-container {
+    padding-top: 150px;
+    padding-bottom: 100px;
+  }
+  .hero-copy {
+    max-width: 475px;
+  }
+  .hero h1 {
+    font-size: clamp(72px, 6vw, 90px);
+    line-height: 1.02;
+    margin-bottom: 28px;
+  }
+  .hero-description {
+    font-size: 21px;
+    line-height: 1.5;
+    max-width: 350px;
+  }
+  .hero-actions {
+    margin-top: 36px;
+    gap: 28px;
+  }
+  .hero .eyebrow {
+    margin-bottom: 28px;
+  }
+
+  .collection-section {
+    max-width: var(--container);
+    margin-top: 0;
+    padding: 88px var(--gutter) 0;
+    border-radius: 0;
+    z-index: auto;
+  }
+  .home-collections-heading {
+    font-size: clamp(38px, 4vw, 54px);
+    line-height: 1.1;
+    margin-bottom: 42px;
+  }
+  .collection-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+  }
+  .collection-card {
+    aspect-ratio: auto;
+    border-radius: 0;
+    overflow: visible;
+    background: none;
+  }
+  .collection-card:after {
+    content: none;
+  }
+  .collection-card > div {
+    position: static;
+    inset: auto;
+    color: var(--color-ink);
+  }
+  .collection-card > .collection-card-media {
+    position: relative;
+    display: block;
+    aspect-ratio: 0.94;
+    overflow: hidden;
+    border-radius: 180px 180px 4px 4px;
+    background: var(--color-paper-3);
+  }
+  .collection-card-media img {
+    object-fit: cover;
+    transition: transform 0.65s var(--ease-out);
+  }
+  .collection-card > .collection-card-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 58px;
+    margin-top: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--color-rule);
+  }
+  .collection-card-caption h3 {
+    font-size: clamp(23px, 2vw, 29px);
+    line-height: 1.15;
+  }
+  .collection-card-caption > span {
+    width: 32px;
+    height: 32px;
+    color: var(--color-gold-ink);
+  }
+  .purpose {
+    padding-block: 104px;
+    gap: 80px;
+    align-items: center;
+  }
+  .purpose-copy {
+    padding-block: 12px;
+  }
+  .purpose-art {
+    height: 460px;
+  }
+  .purpose h2 {
+    margin-bottom: 30px;
+  }
+  .craft-benefits {
+    margin-block: 32px;
+  }
+  .featured .container {
+    min-height: 430px;
+  }
+  .featured-copy {
+    padding-block: 70px;
+  }
+  > .bestsellers {
+    padding-block: 96px;
+    gap: 40px;
+  }
+  .newsletter-content {
+    min-height: 190px;
+    padding-block: 38px;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .homepage .collection-card:hover .collection-card-media img {
+    transform: scale(1.025);
+  }
+}
+@media (min-width: 1600px) {
+  .homepage .hero {
+    height: 780px;
+  }
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+  .homepage {
+    .hero {
+      height: 690px;
+    }
+    .hero h1 {
+      font-size: 72px;
+    }
+    .hero-copy {
+      max-width: 420px;
+    }
+    .hero-description {
+      max-width: 300px;
+    }
+    .collection-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 38px;
+    }
+    .collection-card-media {
+      max-height: 360px;
+    }
+    .purpose {
+      gap: 40px;
+      padding-block: 88px;
+    }
+    .purpose-art {
+      height: 390px;
+    }
+  }
+}
+@media (max-width: 700px) {
+  .homepage {
+    .hero {
+      height: auto;
+    }
+    .hero-art {
+      position: relative;
+      inset: auto;
+      height: 300px;
+      width: 100%;
+      margin: 80px 0 0;
+      mask-image: linear-gradient(
+        to bottom,
+        var(--color-ink) 72%,
+        var(--color-clear)
+      );
+    }
+    .hero-art img {
+      object-fit: cover;
+      object-position: right center;
+    }
+    .hero-scrim {
+      display: none;
+    }
+    .hero-container {
+      height: auto;
+      display: block;
+      padding: 10px 24px 58px;
+    }
+    .hero-copy {
+      max-width: 420px;
+      margin-inline: auto;
+    }
+    .hero .eyebrow {
+      font-size: 10px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(50px, 14vw, 62px);
+      line-height: 1.02;
+      margin-bottom: 22px;
+    }
+    .hero-description {
+      font-size: 19px;
+      line-height: 1.5;
+      max-width: 31ch;
+    }
+    .hero-actions {
+      margin-top: 28px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .hero-actions .button {
+      min-height: 46px;
+    }
+    .collection-section {
+      padding-top: 58px;
+    }
+    .home-collections-heading {
+      font-size: 39px;
+      max-width: 12ch;
+      margin-bottom: 30px;
+    }
+    .collection-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 20px;
+    }
+    .collection-card > .collection-card-media {
+      aspect-ratio: 0.88;
+    }
+    .collection-card > .collection-card-caption {
+      min-height: 64px;
+      margin-top: 14px;
+      gap: 6px;
+      padding-bottom: 12px;
+    }
+    .collection-card-caption h3 {
+      font-size: 23px;
+    }
+    .collection-card-caption > span {
+      width: 26px;
+      height: 26px;
+    }
+    .purpose {
+      padding-block: 72px;
+      gap: 36px;
+    }
+    .purpose-art {
+      height: 310px;
+    }
+    .purpose h2 {
+      margin-block: 22px 26px;
+    }
+    .featured .container {
+      min-height: 390px;
+    }
+    .featured-copy {
+      padding-block: 54px;
+    }
+    > .bestsellers {
+      padding-block: 68px;
+      gap: 32px;
+    }
+    .newsletter-content {
+      padding-block: 40px;
+      gap: 24px;
+    }
+  }
+}

@@ -5,6 +5,7 @@ import { Check, Package, Truck, MapPin, Mail, Headphones } from "lucide-react";
 import { useCommerce } from "@/stores/commerce";
 import { formatMoney } from "@/lib/commerce";
 import { EmptyState, ButtonLink } from "./ui";
+import { EditorialMotion } from "./editorial-motion";
 import type { DemoOrder } from "@/types/commerce";
 export function OrderTimeline() {
   return (
@@ -157,6 +158,7 @@ export function OrderConfirmation() {
           </p>
         </div>
       </div>
+      <EditorialMotion />
     </>
   );
 }

@@ -1,1 +1,54 @@
-{"date":"2026-12-16","project":"Shriji Art","repository":"empty before implementation","designAuthority":"VYRO approved PDF, pages 1–8 individually inspected","tokens":"src/app/tokens.css:1","preserved":["approved page compositions","ivory/olive palette","editorial serif","arches","original authorised logo"],"introduced":["responsive adaptations","working catalogue/cart/wishlist","validated mock checkout","typed service adapters"],"material":{"catalogue":"24 verified live products","photography":"original catalogue assets plus text-free concept crops","absent":["original high-resolution editorial photography","genuine reviews","approved policies","live backend"]},"direction":"brand; approved design overrides conflicting taste rules"}
+{
+  "date": "2026-12-16",
+  "project": "Shriji Art",
+  "repository": "empty before implementation",
+  "designAuthority": "VYRO approved PDF, pages 1\u20138 individually inspected",
+  "tokens": "src/app/tokens.css:1",
+  "preserved": [
+    "approved page compositions",
+    "ivory/olive palette",
+    "editorial serif",
+    "arches",
+    "original authorised logo"
+  ],
+  "introduced": [
+    "responsive adaptations",
+    "working catalogue/cart/wishlist",
+    "validated mock checkout",
+    "typed service adapters"
+  ],
+  "material": {
+    "catalogue": "24 verified live products",
+    "photography": "original catalogue assets plus text-free concept crops",
+    "absent": [
+      "original high-resolution editorial photography",
+      "genuine reviews",
+      "approved policies",
+      "live backend"
+    ]
+  },
+  "direction": "brand; approved design overrides conflicting taste rules",
+  "continuation": {
+    "preserved": [
+      "all existing routes",
+      "approved sequence and palette",
+      "original Hindi emblem pixels",
+      "all real product images"
+    ],
+    "changed": [
+      "authorized separate English wordmark",
+      "fifteen regenerated editorial slots",
+      "URL filter retention",
+      "saved address reuse and checkout focus",
+      "public content visible without JavaScript",
+      "selected scoped GSAP entrances"
+    ],
+    "sources": [
+      "src/app/tokens.css:1",
+      "src/components/brand-logo.tsx:1",
+      "docs/generated-assets.json:1",
+      "docs/continuation-review.md:1"
+    ],
+    "review": "in-thread; corrected mobile image crops, banner framing, shallow stone border; no clean sloplint claim"
+  }
+}
