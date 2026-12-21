@@ -71,6 +71,28 @@ This captures all eight approved screens at 1440px desktop and 390px mobile widt
 
 For side-by-side desktop comparisons, provide locally extracted PDF pages at `tmp/pdfs/screen-1.png` through `tmp/pdfs/screen-8.png`, install Python's Pillow dependency if needed, then run `python3 scripts/compare-qa.py`. The generated index is `test-results/visual-qa/index.html`. Reference rasters and generated reports are local, ignored files; a fresh clone does not include them. See [the visual QA notes](docs/visual-qa.md) for the documented audit.
 
+## Routes and code map
+
+| Area | Routes |
+| --- | --- |
+| Discovery | `/`, `/shop`, `/collections/[slug]`, `/search`, `/wishlist` |
+| Product and checkout | `/products/[slug]`, `/cart`, `/checkout`, `/order/success` |
+| Account demo | `/account`, `/account/orders`, `/account/orders/[id]`, `/account/addresses`, `/account/profile` |
+| Authentication interfaces | `/login`, `/register`, `/forgot-password` |
+| Brand and support | `/about`, `/contact`, `/faq`, `/track-order` |
+| Policy placeholders | `/shipping-policy`, `/returns-policy`, `/privacy-policy`, `/terms` |
+| Not found | `/404` and unknown routes |
+
+Collections and products use catalogue slugs, not arbitrary route parameters. The confirmation screen requires a browser-local demo order; placing a demo checkout creates its `DEMO-` reference.
+
+- `src/app/`: route layouts, server-rendered pages, metadata, sitemap and robots.
+- `src/components/`: shared storefront, commerce, account and animation interfaces.
+- [Catalogue adapter](src/lib/api/catalogue.ts): typed queries over the local [catalogue snapshot](src/data/catalogue.json), ready for a future Express implementation.
+- [Commerce store](src/stores/commerce.ts): persisted cart, wishlist and local demo account/order state. Amounts derive from catalogue prices in integer paise.
+- [Mock services](src/lib/services.ts) and [validation](src/lib/validation.ts): demo order creation, explicit unavailable authentication and shipping validation.
+- [Analytics boundary](src/lib/analytics.ts): consent-aware events and attribution with an injectable adapter. No live provider is configured; browser-side Purchase events are blocked in this demo.
+- `public/images/`, `docs/`, `scripts/` and `tests/`: local assets, handoff notes, verification tools and unit tests.
+
 - [Design system](docs/design-system.md)
 - [Assets and missing originals](docs/asset-manifest.md)
 - [Implementation and verification](docs/implementation-status.md)
