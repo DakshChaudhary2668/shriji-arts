@@ -37,16 +37,16 @@ Open [the production preview](http://127.0.0.1:3006). Port 3006 allows the devel
 
 ## Verification
 
-| Command | Checks |
-| --- | --- |
-| `npm run lint` | ESLint checks for application code, browser scripts and tests |
-| `npm run typecheck` | Strict TypeScript checks |
-| `npm test` | Commerce and validation unit tests |
-| `npm run build` | Production compilation and route generation |
-| `npm run test:browser` | Routes, shopping flows, overflow and accessibility checks |
-| `npm run test:homepage` | Responsive homepage, scrolling and reduced motion |
-| `npm run test:category-tabs` | Category images, selection, keyboard focus and filters |
-| `node scripts/interactions.mjs` | Normal and reduced-motion interaction scenarios |
+| Command                         | Checks                                                        |
+| ------------------------------- | ------------------------------------------------------------- |
+| `npm run lint`                  | ESLint checks for application code, browser scripts and tests |
+| `npm run typecheck`             | Strict TypeScript checks                                      |
+| `npm test`                      | Commerce and validation unit tests                            |
+| `npm run build`                 | Production compilation and route generation                   |
+| `npm run test:browser`          | Routes, shopping flows, overflow and accessibility checks     |
+| `npm run test:homepage`         | Responsive homepage, scrolling and reduced motion             |
+| `npm run test:category-tabs`    | Category images, selection, keyboard focus and filters        |
+| `node scripts/interactions.mjs` | Normal and reduced-motion interaction scenarios               |
 
 Browser checks require an already-running server. They default to `http://127.0.0.1:3000` and currently use installed Google Chrome at `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`. For another platform, update `executablePath` in the browser scripts; they do not use a downloaded Playwright browser.
 
@@ -73,15 +73,15 @@ For side-by-side desktop comparisons, provide locally extracted PDF pages at `tm
 
 ## Routes and code map
 
-| Area | Routes |
-| --- | --- |
-| Discovery | `/`, `/shop`, `/collections/[slug]`, `/search`, `/wishlist` |
-| Product and checkout | `/products/[slug]`, `/cart`, `/checkout`, `/order/success` |
-| Account demo | `/account`, `/account/orders`, `/account/orders/[id]`, `/account/addresses`, `/account/profile` |
-| Authentication interfaces | `/login`, `/register`, `/forgot-password` |
-| Brand and support | `/about`, `/contact`, `/faq`, `/track-order` |
-| Policy placeholders | `/shipping-policy`, `/returns-policy`, `/privacy-policy`, `/terms` |
-| Not found | `/404` and unknown routes |
+| Area                      | Routes                                                                                          |
+| ------------------------- | ----------------------------------------------------------------------------------------------- |
+| Discovery                 | `/`, `/shop`, `/collections/[slug]`, `/search`, `/wishlist`                                     |
+| Product and checkout      | `/products/[slug]`, `/cart`, `/checkout`, `/order/success`                                      |
+| Account demo              | `/account`, `/account/orders`, `/account/orders/[id]`, `/account/addresses`, `/account/profile` |
+| Authentication interfaces | `/login`, `/register`, `/forgot-password`                                                       |
+| Brand and support         | `/about`, `/contact`, `/faq`, `/track-order`                                                    |
+| Policy placeholders       | `/shipping-policy`, `/returns-policy`, `/privacy-policy`, `/terms`                              |
+| Not found                 | `/404` and unknown routes                                                                       |
 
 Collections and products use catalogue slugs, not arbitrary route parameters. The confirmation screen requires a browser-local demo order; placing a demo checkout creates its `DEMO-` reference.
 
@@ -93,15 +93,32 @@ Collections and products use catalogue slugs, not arbitrary route parameters. Th
 - [Analytics boundary](src/lib/analytics.ts): consent-aware events and attribution with an injectable adapter. No live provider is configured; browser-side Purchase events are blocked in this demo.
 - `public/images/`, `docs/`, `scripts/` and `tests/`: local assets, handoff notes, verification tools and unit tests.
 
-- [Design system](docs/design-system.md)
-- [Assets and missing originals](docs/asset-manifest.md)
-- [Implementation and verification](docs/implementation-status.md)
-- [Backend integration](docs/backend-integration.md)
+## Design, assets and handoff
 
-The approved visual direction is preserved. Real catalogue photos/prices replace illustrative product imagery and claims. High-resolution editorial originals and approved legal/shipping content are still required for launch.
+The approved VYRO PDF is the visual reference. Later user-approved homepage changes, including additional spacing and removal of numbered hero indicators, are recorded in the homepage revision notes. The PDF and extracted comparison images are not included in this repository.
 
-For the approved-design audit, open [the visual comparison index](test-results/visual-qa/index.html) and [correction notes](docs/visual-qa.md). Run `node scripts/visual-qa.mjs after` for all eight screens at 1440px and 390px, and `node scripts/interactions.mjs` for normal/reduced-motion scroll and interaction checks. Both accept `TEST_BASE_URL`; the active dev preview is http://127.0.0.1:3000. Regenerating the side-by-side index uses `scripts/compare-qa.py` with Pillow and the extracted PDF reference images in `tmp/pdfs`.
+Real product photos and the original Hindi trademark emblem remain unchanged. The English wordmark is separately typeset. Generated editorial imagery and category-tab images are illustrative assets, not evidence of product specifications, manufacturing processes or brand history. Their prompts, source images and export dimensions are recorded in the asset documentation.
 
-The generated Spiritual Collection tab images can be verified with `npm run test:category-tabs` against the running server (or set `TEST_BASE_URL`). Asset prompts, dimensions and captures are documented in [docs/category-tab-review.md](docs/category-tab-review.md).
+| Document                                                                                                            | Purpose                                             |
+| ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| [Design system](docs/design-system.md)                                                                              | Typography, palette and approved visual direction   |
+| [Implementation status](docs/implementation-status.md)                                                              | Implemented scope and recorded verification         |
+| [Continuation review](docs/continuation-review.md)                                                                  | Frontend gaps addressed and follow-up checks        |
+| [Homepage revision](docs/homepage-revision.md)                                                                      | Spacing, navigation and Lenis/GSAP changes          |
+| [Visual QA](docs/visual-qa.md)                                                                                      | PDF comparison findings and corrections             |
+| [Category-tab review](docs/category-tab-review.md)                                                                  | Generated category imagery and size checks          |
+| [Asset manifest](docs/asset-manifest.md)                                                                            | Asset provenance, missing originals and limitations |
+| [Editorial prompts](docs/generated-image-prompts.json) and [category prompts](docs/category-tab-image-prompts.json) | Generation records                                  |
+| [Performance](docs/performance.md)                                                                                  | Recorded measurements and their limits              |
+| [Backend integration](docs/backend-integration.md)                                                                  | Service boundaries and production handoff           |
 
-The latest homepage spacing, navigation and Lenis/GSAP pass is documented in [docs/homepage-revision.md](docs/homepage-revision.md). Run `npm run test:homepage` for responsive and reduced-motion checks. The dev server runs at http://127.0.0.1:3000.
+## Remaining launch dependencies
+
+- Approved high-resolution campaign originals, outstanding decorative assets and complete verified product variants/specifications. Refresh the catalogue snapshot before launch.
+- Approved shipping, returns, privacy and terms content. Current policy routes are identified placeholders, not legal policies.
+- Express and Supabase services for authenticated accounts, catalogue updates, storage, orders and tracking.
+- Server-authoritative stock, prices, taxes, coupons and delivery quotes; hosted Razorpay payment initiation and server-side verification. The current checkout collects no card details.
+- Live newsletter and customer communications endpoints, consent-aware analytics providers and production Search Console configuration.
+- Deployment-specific indexing controls and renewed performance, accessibility and device checks after production integrations.
+
+No backend integration is required to explore the frontend demo. Browser-local data and mock totals must never be treated as production transaction records.
