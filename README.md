@@ -35,16 +35,41 @@ npm run start -- --port 3006
 
 Open [the production preview](http://127.0.0.1:3006). Port 3006 allows the development server to remain on port 3000. Production builds use Webpack because the local build environment blocked Turbopack's SCSS worker.
 
+## Verification
+
+| Command | Checks |
+| --- | --- |
+| `npm run lint` | ESLint checks for application code, browser scripts and tests |
+| `npm run typecheck` | Strict TypeScript checks |
+| `npm test` | Commerce and validation unit tests |
+| `npm run build` | Production compilation and route generation |
+| `npm run test:browser` | Routes, shopping flows, overflow and accessibility checks |
+| `npm run test:homepage` | Responsive homepage, scrolling and reduced motion |
+| `npm run test:category-tabs` | Category images, selection, keyboard focus and filters |
+| `node scripts/interactions.mjs` | Normal and reduced-motion interaction scenarios |
+
+Browser checks require an already-running server. They default to `http://127.0.0.1:3000` and currently use installed Google Chrome at `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`. For another platform, update `executablePath` in the browser scripts; they do not use a downloaded Playwright browser.
+
+To check the production preview from a separate terminal:
+
 ```sh
-npm run lint
-npm run typecheck
-npm test
-npm run build
-npm run start
-npm run test:browser
+TEST_BASE_URL=http://127.0.0.1:3006 npm run test:browser
+TEST_BASE_URL=http://127.0.0.1:3006 npm run test:homepage
 ```
 
-The browser test uses installed Google Chrome at the standard macOS path; adjust `scripts/verify.mjs` for another platform. `TEST_BASE_URL` can point the tests at a production server.
+### PDF comparison captures
+
+With the server running, capture the baseline before editing and the result after editing:
+
+```sh
+node scripts/visual-qa.mjs before
+# Make and verify the visual corrections, then capture again.
+node scripts/visual-qa.mjs after
+```
+
+This captures all eight approved screens at 1440px desktop and 390px mobile widths. The capture script seeds clearly identified demo cart and order data. It also accepts `TEST_BASE_URL`.
+
+For side-by-side desktop comparisons, provide locally extracted PDF pages at `tmp/pdfs/screen-1.png` through `tmp/pdfs/screen-8.png`, install Python's Pillow dependency if needed, then run `python3 scripts/compare-qa.py`. The generated index is `test-results/visual-qa/index.html`. Reference rasters and generated reports are local, ignored files; a fresh clone does not include them. See [the visual QA notes](docs/visual-qa.md) for the documented audit.
 
 - [Design system](docs/design-system.md)
 - [Assets and missing originals](docs/asset-manifest.md)
