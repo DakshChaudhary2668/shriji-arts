@@ -13,12 +13,27 @@ Built with Next.js App Router, strict TypeScript, SCSS, Motion, GSAP, Lenis, Luc
 
 Checkout and account data are local demonstrations. No real payment, production order, authenticated session or newsletter subscription is created. Authentication forms report the unavailable backend rather than simulating a successful login.
 
+## Local development
+
+Use Node.js 22.19 or newer and npm for the complete installed toolchain, including Lighthouse. The current workspace uses Node.js 26.12.0. Install the locked dependencies from the repository root:
+
 ```sh
 npm ci
 npm run dev
 ```
 
-Open http://127.0.0.1:3000. No credentials required. Checkout and account data are explicitly local demos. No actual order, payment, login or subscription is created.
+Open [the local storefront](http://127.0.0.1:3000). No credentials or backend services are required.
+
+For a different canonical deployment origin, copy [.env.example](.env.example) to `.env.local` and set `NEXT_PUBLIC_SITE_URL`. The default is `https://shrijiart.com`. This public value controls metadata URLs; it is not a payment or database credential.
+
+### Production preview
+
+```sh
+npm run build
+npm run start -- --port 3006
+```
+
+Open [the production preview](http://127.0.0.1:3006). Port 3006 allows the development server to remain on port 3000. Production builds use Webpack because the local build environment blocked Turbopack's SCSS worker.
 
 ```sh
 npm run lint
@@ -29,7 +44,7 @@ npm run start
 npm run test:browser
 ```
 
-Production builds use Next's supported Webpack compiler because Turbopack's SCSS worker was blocked by the build environment. The browser test uses installed Google Chrome at the standard macOS path; adjust `scripts/verify.mjs` for another platform. `TEST_BASE_URL` can point the tests at a production server.
+The browser test uses installed Google Chrome at the standard macOS path; adjust `scripts/verify.mjs` for another platform. `TEST_BASE_URL` can point the tests at a production server.
 
 - [Design system](docs/design-system.md)
 - [Assets and missing originals](docs/asset-manifest.md)
