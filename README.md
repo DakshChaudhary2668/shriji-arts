@@ -1,6 +1,17 @@
 # Shriji Art
 
-A Next.js App Router storefront implementing the eight approved VYRO screens and supporting shopping/account pages. Strict TypeScript, SCSS, Motion, selective GSAP, Lucide, Zustand, React Hook Form and Zod.
+A frontend storefront for Shriji Art, built from the eight approved VYRO UI/UX screens and the supporting shopping and account flows.
+
+Built with Next.js App Router, strict TypeScript, SCSS, Motion, GSAP, Lenis, Lucide React, Zustand, React Hook Form and Zod. The homepage uses restrained scroll reveals, with native mobile scrolling and reduced-motion support.
+
+## Frontend scope
+
+- Collection discovery, URL-based filters, product galleries and wishlist interactions.
+- Persistent browser-local cart, quantities, saved addresses and profile previews.
+- Validated demo checkout with shipping, payment preview, review and confirmation.
+- Responsive storefront, account and supporting pages, plus metadata and structured data.
+
+Checkout and account data are local demonstrations. No real payment, production order, authenticated session or newsletter subscription is created. Authentication forms report the unavailable backend rather than simulating a successful login.
 
 ```sh
 npm ci
