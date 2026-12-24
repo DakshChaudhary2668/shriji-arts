@@ -4,7 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { ArrowRight, Mail, Phone } from "lucide-react";
 import { z } from "zod";
 import { useCommerce } from "@/stores/commerce";
-import { setAnalyticsConsent } from "@/lib/analytics";
+import { hasAnalyticsAdapter, setAnalyticsConsent } from "@/lib/analytics";
 import { OrderTimeline, OrderReceipt } from "./order";
 export function ContactForm() {
   const [error, setError] = useState("");
@@ -147,8 +147,14 @@ export function TrackOrder() {
 }
 export function PrivacyControls() {
   const [message, setMessage] = useState("");
+  const analyticsAvailable = hasAnalyticsAdapter();
   return (
     <div className="privacy-controls">
+      <p>
+        No live analytics provider is configured in this preview. Your bag and
+        wishlist still use browser-local storage. Optional analytics stays off;
+        accepting terms does not grant analytics consent.
+      </p>
       <button
         className="button button--secondary"
         onClick={() => {
@@ -162,6 +168,8 @@ export function PrivacyControls() {
       </button>
       <button
         className="button button--secondary"
+        disabled={!analyticsAvailable}
+        aria-describedby="analytics-availability"
         onClick={() => {
           setAnalyticsConsent("granted");
           setMessage(
@@ -171,6 +179,10 @@ export function PrivacyControls() {
       >
         Allow Optional Analytics
       </button>
+      <p id="analytics-availability" className="muted">
+        Analytics opt-in will become available only when a provider and its
+        consent flow are configured.
+      </p>
       <p role="status">{message}</p>
     </div>
   );

@@ -92,11 +92,11 @@ export const supportPages: Record<
       },
       {
         heading: "What this preview stores",
-        body: "Your bag, wishlist, optional demo profile, demo addresses and demo orders are stored locally in this browser. No authentication, payment or analytics provider is connected. Optional attribution is saved in session storage only after analytics consent. Avoid using real personal information in the demo.",
+        body: "Your bag, wishlist, optional demo profile, demo addresses and demo orders are stored locally in this browser. No authentication, payment or analytics provider is connected. Optional analytics and attribution collection are off while no analytics provider is configured. Avoid using real personal information in the demo.",
       },
       {
         heading: "Your preferences",
-        body: "You can enable or withdraw optional analytics below. Browser settings can clear locally saved demo data.",
+        body: "You can withdraw any previously saved analytics preference below. Analytics opt-in is unavailable until a provider and its consent flow are configured. Terms acceptance does not grant analytics consent. Browser settings can clear locally saved demo data.",
       },
     ],
   },

@@ -18,9 +18,10 @@ export type CommerceEvent = {
 };
 type AnalyticsAdapter = (event: CommerceEvent) => void;
 let adapter: AnalyticsAdapter | undefined;
-export const setAnalyticsAdapter = (next: AnalyticsAdapter) => {
+export const setAnalyticsAdapter = (next: AnalyticsAdapter | undefined) => {
   adapter = next;
 };
+export const hasAnalyticsAdapter = () => Boolean(adapter);
 export function setAnalyticsConsent(value: "granted" | "denied") {
   localStorage.setItem("shriji-consent", value);
   if (value === "granted") captureAttribution();
@@ -29,6 +30,10 @@ export function setAnalyticsConsent(value: "granted" | "denied") {
 }
 export function captureAttribution() {
   if (typeof window === "undefined") return;
+  if (!adapter) {
+    sessionStorage.removeItem("shriji-attribution");
+    return;
+  }
   const params = new URLSearchParams(window.location.search);
   const values: Record<string, string> = {};
   for (const key of [
@@ -56,6 +61,7 @@ export function track(
 ) {
   if (
     typeof window === "undefined" ||
+    !adapter ||
     localStorage.getItem("shriji-consent") !== "granted" ||
     name === "Purchase"
   )
