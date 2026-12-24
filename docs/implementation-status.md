@@ -4,16 +4,16 @@
 
 | Approved screen | Routes | Frontend behaviour |
 |---|---|---|
-| Home | `/` | Announcement, original logo, sticky/drawer navigation, manual hero slides, four overlapping arches, purpose, Hanuman feature, bestseller carousel, honest newsletter interface and footer |
+| Home | `/` | Announcement, original logo, sticky/drawer navigation, static Krishna hero, four separated category arches, Hanuman feature, Best Sellers before purpose, honest newsletter interface and footer |
 | Shop / Collections | `/shop`, `/collections/[slug]` | Five reusable collections, subcategories, URL filters/sort, counts, pagination, mobile filter dialog, wishlist and quick add, loading/empty states |
-| Product | `/products/[slug]` | 24 statically rendered products, thumbnail/swipe gallery, hover zoom/fullscreen, verified price, available edition, quantity, purchase controls, pincode format check, information tabs and related rail |
+| Product | `/products/[slug]` | 24 statically rendered products, thumbnail/swipe gallery, hover zoom/fullscreen, verified price, photo-led Pack/Design option, quantity, purchase controls, pincode format check, information tabs and related rail |
 | Cart | `/cart` | Persisted IDs/variants/quantities, correct totals from integer paise, removal, coupon interface, checkout navigation and empty state |
 | Checkout | `/checkout` | Guest shipping/payment/review, React Hook Form + Zod, delivery/payment preview, errors, busy states, persistent summary and validated mock order adapter |
 | Confirmation | `/order/success` | Actual local demo order reference/items/total, animated check, explicit no-payment/no-shipment disclosure, timeline, tracking, support and recommendations |
 | Account | `/account`, `/account/orders`, `/account/orders/[id]`, `/account/addresses`, `/account/profile` | Reusable layout, accurate local demo counts/history, wishlist, validated address add/edit/remove, profile editing and local logout |
 | About | `/about` | Approved editorial hero/story/values/promise compositions; no invented history or artisan metrics |
 
-Supporting routes: `/search`, `/wishlist`, `/login`, `/register`, `/forgot-password`, `/contact`, `/faq`, `/track-order`, `/shipping-policy`, `/returns-policy`, `/privacy-policy`, `/terms`, `/404`, plus real not-found handling for unknown paths. Authentication reports the unavailable backend rather than faking a session. Policies are visibly unapproved and noindexed.
+Supporting routes: `/bulk-orders`, `/search`, `/wishlist`, `/login`, `/register`, `/forgot-password`, `/contact`, `/faq`, `/track-order`, `/shipping-policy`, `/returns-policy`, `/privacy-policy`, `/terms`, `/404`, plus real not-found handling for unknown paths. Authentication reports the unavailable backend rather than faking a session. Policies are visibly unapproved and noindexed.
 
 SEO: dynamic Metadata API/canonicals, product social imagery, sitemap, robots, verified Product/Offer data, BreadcrumbList and Organization JSON-LD. No ratings/review schema. Public catalogue content is server-rendered; product pages are generated statically. No third-party tracking provider runs in this preview.
 
@@ -51,3 +51,7 @@ The user superseded the SVG direction with generated image assets. All seven cus
 
 ## Latest homepage revision
 The newer user request removes numbered hero controls, separates the four collection cards into a new captioned grid, adds section whitespace and gives homepage navigation more weight. Official Lenis 1.3.32 is synchronized with GSAP for desktop homepage scrolling; phones retain native touch scrolling. Reduced motion, focus, drawers and route cleanup are verified. See homepage-revision.md and test-results/homepage-spacing/index.html.
+
+## Paras feedback frontend pass
+
+See [the iteration notes](paras-feedback-iterations.md) for product-photo framing, section order, Bulk Orders, factual pack/design labels, consent changes, policy conflicts, missing variant inputs and desktop/mobile verification. Hero and collection visuals, original product photos and the Hindi emblem are preserved. No backend work, software installation, commit or push was performed.

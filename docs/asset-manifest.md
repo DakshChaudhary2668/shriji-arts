@@ -47,3 +47,7 @@ All exports use native pixels without upscaling. Browser captures verify native 
 
 ## Spiritual Collection tab images
 The user replaced the custom SVG direction with generated images. Seven transparent category assets are documented in [category-tab-review.md](category-tab-review.md), with complete prompts in category-tab-image-prompts.json and native/export geometry in category-tab-assets.json. Their original PNGs are under output/generated-images/category-tabs; optimized WebP files are under public/images/category-tabs. These are illustrative navigation art and never replace inventory photography.
+
+## Paras feedback: product presentation
+
+All 63 referenced local photographs across the 24-product snapshot resolve. Product photos were not edited or regenerated; shared square `contain` frames and padding normalize their presentation. Additional elephant pair / Lakshmi-Ganesh single or pair variants need approved SKU relationships, pack contents, prices, availability and corresponding originals. Existing gallery angles are not variation photos. See [the iteration record](paras-feedback-iterations.md).

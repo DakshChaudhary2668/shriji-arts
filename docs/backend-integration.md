@@ -34,3 +34,7 @@ No live Meta/GA4 adapters are configured. Browser `Purchase` dispatch is deliber
 
 ## Launch dependencies
 Supply high-resolution original editorial art, final product variants/specifications, approved policies, live shipping/tax/coupon rules, real authentication, order history, payments, email/SMS, analytics providers and Search Console verification. Refresh catalogue snapshots before launch. Product JSON-LD uses the verified snapshot price/availability and no ratings. Protect staging from indexing; enable public indexing only for the approved live deployment. Re-run field performance and accessibility testing after integrations.
+
+## Provider-free preview update
+
+The analytics popup is removed while no adapter is configured; optional attribution is also disabled and stale attribution is cleared. Preferences remain accessible from the footer. Any later analytics integration must introduce a purpose-specific opt-in/refusal flow, retain withdrawal and review/version existing consent before enabling a provider. Terms acceptance is separate. Bulk Orders currently prepares an email draft, with no submission endpoint. Search relevance, indexing and search APIs remain future backend work; none was started in this frontend pass.
