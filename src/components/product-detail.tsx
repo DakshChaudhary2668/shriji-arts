@@ -1,17 +1,17 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import {
   Maximize2,
   Truck,
   Headphones,
-  ShieldCheck,
+  RotateCcw,
   ArrowLeft,
   ArrowRight,
 } from "lucide-react";
-import type { Product } from "@/types/commerce";
+import type { Product, Variant } from "@/types/commerce";
 import { formatMoney } from "@/lib/commerce";
 import { useCommerce } from "@/stores/commerce";
 import { track } from "@/lib/analytics";
@@ -21,8 +21,49 @@ import {
   AddToCartButton,
   WishlistButton,
 } from "./commerce-controls";
-export function ProductGallery({ product }: { product: Product }) {
-  const [selected, setSelected] = useState(0);
+export function ProductDetails({
+  product,
+  recommendations,
+}: {
+  product: Product;
+  recommendations: ReactNode;
+}) {
+  const [variantId, setVariant] = useState(product.variants[0].id);
+  const variant = product.variants.find((v) => v.id === variantId)!;
+  return (
+    <div className="product-layout">
+      <div className="product-visual-column">
+        <ProductGallery
+          key={variantId}
+          product={product}
+          initialImage={variant.image}
+        />
+        <ProductTabs product={product} variant={variant} />
+      </div>
+      <div className="product-purchase-column">
+        <section className="product-information">
+          <h1>{product.shortName}</h1>
+          <ProductPurchase
+            product={product}
+            variant={variant}
+            onVariantChange={setVariant}
+          />
+        </section>
+        <section className="inline-related">{recommendations}</section>
+      </div>
+    </div>
+  );
+}
+export function ProductGallery({
+  product,
+  initialImage,
+}: {
+  product: Product;
+  initialImage?: string;
+}) {
+  const [selected, setSelected] = useState(
+    Math.max(0, product.images.indexOf(initialImage || product.images[0])),
+  );
   const [zoom, setZoom] = useState(false);
   const start = useRef(0);
   function step(n: number) {
@@ -121,13 +162,20 @@ export function ProductGallery({ product }: { product: Product }) {
     </div>
   );
 }
-export function ProductPurchase({ product }: { product: Product }) {
+export function ProductPurchase({
+  product,
+  variant,
+  onVariantChange,
+}: {
+  product: Product;
+  variant: Variant;
+  onVariantChange: (id: string) => void;
+}) {
   const [quantity, setQuantity] = useState(1);
-  const [variantId, setVariant] = useState(product.variants[0].id);
+  const variantId = variant.id;
   const [delivery, setDelivery] = useState("");
   const add = useCommerce((s) => s.add);
   const router = useRouter();
-  const variant = product.variants.find((v) => v.id === variantId)!;
   function buy() {
     add(product.id, variantId, quantity);
     track("AddToCart", [
@@ -144,28 +192,8 @@ export function ProductPurchase({ product }: { product: Product }) {
       <p className="purchase-description">
         {product.description.split(/(?<=[.!?])\s/)[0]}
       </p>
-      <div className="purchase-assurance">
-        <span>
-          <Truck size={25} />
-          Delivery
-          <br />
-          across India
-        </span>
-        <span>
-          <Headphones size={25} />
-          Personal
-          <br />
-          assistance
-        </span>
-        <span>
-          <ShieldCheck size={25} />
-          Guest
-          <br />
-          checkout
-        </span>
-      </div>
-      <fieldset className="variant-selector">
-        <legend>Edition</legend>
+      <fieldset className="variant-selector photo-variants">
+        <legend>{product.optionLabel || "Product option"}</legend>
         {product.variants.map((v) => (
           <label key={v.id}>
             <input
@@ -173,12 +201,30 @@ export function ProductPurchase({ product }: { product: Product }) {
               name="variant"
               value={v.id}
               checked={variantId === v.id}
-              onChange={() => setVariant(v.id)}
+              onChange={() => onVariantChange(v.id)}
             />
-            <span>{v.label}</span>
+            <span>
+              <Image
+                src={v.image || product.images[0]}
+                alt=""
+                width={60}
+                height={60}
+              />
+              {v.label}
+            </span>
           </label>
         ))}
       </fieldset>
+      {product.variants.length === 1 && (
+        <p className="option-note">
+          The pictured {product.optionLabel === "Pack" ? "pack" : "design"} is
+          the only listed option.{" "}
+          <Link href="/bulk-orders" className="text-link">
+            Ask about another configuration
+          </Link>
+          .
+        </p>
+      )}
       <div className="purchase-quantity">
         <label>Quantity</label>
         <QuantitySelector quantity={quantity} onChange={setQuantity} />
@@ -198,6 +244,20 @@ export function ProductPurchase({ product }: { product: Product }) {
           Buy Now
         </button>
       </div>
+      <nav className="purchase-assurance" aria-label="Shopping information">
+        <Link href="/shipping-policy">
+          <Truck size={25} aria-hidden="true" />
+          <span>Confirm delivery</span>
+        </Link>
+        <Link href="/returns-policy">
+          <RotateCcw size={25} aria-hidden="true" />
+          <span>Returns information</span>
+        </Link>
+        <Link href="/contact">
+          <Headphones size={25} aria-hidden="true" />
+          <span>Product assistance</span>
+        </Link>
+      </nav>
       <form
         className="pincode-form"
         onSubmit={(e) => {
@@ -249,7 +309,13 @@ export function ProductPurchase({ product }: { product: Product }) {
     </>
   );
 }
-export function ProductTabs({ product }: { product: Product }) {
+export function ProductTabs({
+  product,
+  variant,
+}: {
+  product: Product;
+  variant: Variant;
+}) {
   const tabs = [
     "Product Details",
     "Specifications",
@@ -298,8 +364,8 @@ export function ProductTabs({ product }: { product: Product }) {
           ) : i === 1 ? (
             <dl>
               <div>
-                <dt>Edition</dt>
-                <dd>{product.variants[0].label}</dd>
+                <dt>{product.optionLabel || "Product option"}</dt>
+                <dd>{variant.label}</dd>
               </div>
               <div>
                 <dt>Material</dt>

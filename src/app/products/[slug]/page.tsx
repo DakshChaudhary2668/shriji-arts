@@ -2,11 +2,7 @@ import { notFound } from "next/navigation";
 import { products } from "@/data/catalogue";
 import { catalogueService } from "@/lib/api/catalogue";
 import { Breadcrumbs } from "@/components/ui";
-import {
-  ProductGallery,
-  ProductPurchase,
-  ProductTabs,
-} from "@/components/product-detail";
+import { ProductDetails } from "@/components/product-detail";
 import { ProductViewEvent } from "@/components/commerce-controls";
 import { ProductCarousel } from "@/components/carousel";
 import { ProductCard } from "@/components/products";
@@ -47,38 +43,25 @@ export default async function ProductPage({
         <Breadcrumbs
           items={[{ label: "Shop", href: "/shop" }, { label: p.shortName }]}
         />
-        <div className="product-layout">
-          <div className="product-visual-column">
-            <ProductGallery product={p} />
-            <ProductTabs product={p} />
-          </div>
-          <div className="product-purchase-column">
-            <section className="product-information">
-              <p className="eyebrow">
-                The Shriji Art collection
-                <span />
-              </p>
-              <h1>{p.shortName}</h1>
-              <ProductPurchase product={p} />
-            </section>
-            <section className="inline-related">
-              <ProductCarousel
-                title={
-                  <>
-                    You May <em>Also Like</em>
-                  </>
-                }
-              >
-                {products
-                  .filter((x) => x.id !== p.id)
-                  .slice(0, 6)
-                  .map((x) => (
-                    <ProductCard product={x} compact key={x.id} />
-                  ))}
-              </ProductCarousel>
-            </section>
-          </div>
-        </div>
+        <ProductDetails
+          product={p}
+          recommendations={
+            <ProductCarousel
+              title={
+                <>
+                  You May <em>Also Like</em>
+                </>
+              }
+            >
+              {products
+                .filter((x) => x.id !== p.id)
+                .slice(0, 6)
+                .map((x) => (
+                  <ProductCard product={x} compact key={x.id} />
+                ))}
+            </ProductCarousel>
+          }
+        />
       </div>
       <ProductViewEvent product={p} />
       <EditorialMotion />

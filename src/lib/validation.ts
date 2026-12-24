@@ -15,3 +15,17 @@ export const shippingSchema = z.object({
     .max(250),
 });
 export type ShippingValues = z.infer<typeof shippingSchema>;
+
+export const bulkEnquirySchema = z.object({
+  name: z.string().trim().min(2, "Enter your name.").max(100),
+  email: z.email("Enter a valid email address."),
+  quantity: z
+    .string()
+    .regex(/^[1-9]\d{0,5}$/, "Enter an estimated quantity from 1 to 999999."),
+  message: z
+    .string()
+    .trim()
+    .min(10, "Tell us about the pieces or customization you have in mind.")
+    .max(3000, "Keep your enquiry within 3000 characters."),
+});
+export type BulkEnquiryValues = z.infer<typeof bulkEnquirySchema>;

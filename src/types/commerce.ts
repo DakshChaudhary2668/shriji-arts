@@ -1,4 +1,9 @@
-export type Variant = { id: string; label: string; price: number };
+export type Variant = {
+  id: string;
+  label: string;
+  price: number;
+  image?: string;
+};
 export type Product = {
   id: string;
   slug: string;
@@ -14,6 +19,7 @@ export type Product = {
   subcategory: string;
   available: boolean;
   variants: Variant[];
+  optionLabel?: string;
   source: string;
   verifiedAt: string;
 };

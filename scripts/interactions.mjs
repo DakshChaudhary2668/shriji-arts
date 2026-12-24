@@ -198,7 +198,7 @@ try {
     });
     await page
       .locator("header")
-      .getByRole("link", { name: "Shriji Art home", exact: true })
+      .getByRole("link", { name: "Shri Ji Art home", exact: true })
       .click();
     await page.waitForURL("**/");
     report.checks.push(
@@ -207,7 +207,7 @@ try {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.reload({ waitUntil: "networkidle" });
     await page.getByRole("button", { name: "Open navigation" }).click();
-    const nav = page.getByRole("dialog", { name: "Explore Shriji Art" });
+    const nav = page.getByRole("dialog", { name: "Explore Shri Ji Art" });
     await nav.waitFor();
     await nav.getByRole("link", { name: "Spiritual", exact: true }).click();
     await page.waitForURL("**/collections/spiritual");

@@ -24,7 +24,7 @@ export function resolveLines(lines: CartLine[]): OrderLine[] {
         ...line,
         unitPrice: variant.price,
         name: product.shortName,
-        image: product.images[0],
+        image: variant.image || product.images[0],
         variant: variant.label,
       },
     ];

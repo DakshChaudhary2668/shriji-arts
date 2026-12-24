@@ -21,12 +21,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 49900
+        "label": "Shown design",
+        "price": 49900,
+        "image": "/images/products/3871-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/rising-horse-showpiece-golden-horse-statue-for-home-office/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3817",
@@ -50,12 +52,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 79900
+        "label": "Single piece",
+        "price": 79900,
+        "image": "/images/products/3817-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/royal-elephant-single/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Pack"
   },
   {
     "id": "3796",
@@ -78,12 +82,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 119900
+        "label": "Shown design",
+        "price": 119900,
+        "image": "/images/products/3796-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/elegant-standing-krishna-idoll/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3617",
@@ -107,12 +113,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 189900
+        "label": "Shown design",
+        "price": 189900,
+        "image": "/images/products/3617-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/lakshmi-ganesh-murti-idol/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3385",
@@ -136,12 +144,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 79900
+        "label": "Shown design",
+        "price": 79900,
+        "image": "/images/products/3385-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/meditation-hanuman-ji-marble-dust/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3239",
@@ -165,12 +175,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 39900
+        "label": "Shown design",
+        "price": 39900,
+        "image": "/images/products/3239-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/divine-hanuman-ji-idol-in-golden-finish/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3856",
@@ -194,12 +206,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 49900
+        "label": "Shown design",
+        "price": 49900,
+        "image": "/images/products/3856-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/ardhanarishvara-shiva-hand-idol/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3409",
@@ -223,12 +237,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 79900
+        "label": "Shown design",
+        "price": 79900,
+        "image": "/images/products/3409-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/cow-with-baby-carved-in-resin/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3984",
@@ -247,12 +263,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 99900
+        "label": "Shown design",
+        "price": 99900,
+        "image": "/images/products/3984-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/polyresin-ganesha-ji-statue-18-cm-ganesh-idol/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3932",
@@ -271,12 +289,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 79900
+        "label": "Shown design",
+        "price": 79900,
+        "image": "/images/products/3932-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/laxmi-ganesh-idol-antique-gold/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3926",
@@ -295,12 +315,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 49900
+        "label": "Shown design",
+        "price": 49900,
+        "image": "/images/products/3926-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/multicolour-laughing-buddha-with-gold-coins-showpiece/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3870",
@@ -319,12 +341,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 39900
+        "label": "Shown design",
+        "price": 39900,
+        "image": "/images/products/3870-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/durga-mata-idol-maa-durga-statue-for-home-temple/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3680",
@@ -343,12 +367,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 119900
+        "label": "Set of two",
+        "price": 119900,
+        "image": "/images/products/3680-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/luxury-black-golden-barahsingha-deer-showpiece-pair-decorative-resin-reindeer-figurines-for-home-decor-living-room-office-table-decoration/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Pack"
   },
   {
     "id": "3679",
@@ -367,12 +393,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 139900
+        "label": "Shown design",
+        "price": 139900,
+        "image": "/images/products/3679-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/ornate-blue-majestic-peacock-pedestal-statue-with-jeweled-tail/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3651",
@@ -391,12 +419,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 46900
+        "label": "Shown design",
+        "price": 46900,
+        "image": "/images/products/3651-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/khatu-shyam-ji-idol/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3645",
@@ -415,12 +445,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 149900
+        "label": "Shown design",
+        "price": 149900,
+        "image": "/images/products/3645-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/ganesh-ji-and-lakshmi-ji-golden/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3632",
@@ -439,12 +471,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 69900
+        "label": "Shown design",
+        "price": 69900,
+        "image": "/images/products/3632-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/buddha-monk-statue-idol-yellow/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3429",
@@ -463,12 +497,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 199900
+        "label": "Shown design",
+        "price": 199900,
+        "image": "/images/products/3429-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/polyresin-vishnu-laxmi-statue/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3421",
@@ -487,12 +523,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 119900
+        "label": "Shown design",
+        "price": 119900,
+        "image": "/images/products/3421-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/laxmi-mata-big-murti-in-standing-pose/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3415",
@@ -511,12 +549,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 119900
+        "label": "Shown design",
+        "price": 119900,
+        "image": "/images/products/3415-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/vishnu-statue-standing-on-lotus-base/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3713",
@@ -535,12 +575,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 14900
+        "label": "Shown design",
+        "price": 14900,
+        "image": "/images/products/3713-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/eminent-hanuman-ji-murti-blessing-with-lord-balaji-bajrangbali-sankat-mochan-bhagwan-idol-for-temple-car-dashboard-home-decor-statue-gift-hanumanmurti-ashirwad-orange-hanuman-ji/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3248",
@@ -559,12 +601,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 39900
+        "label": "Shown design",
+        "price": 39900,
+        "image": "/images/products/3248-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/panchmukhi-hanuman-ji-idol/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3287",
@@ -583,12 +627,14 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 49900
+        "label": "Shown design",
+        "price": 49900,
+        "image": "/images/products/3287-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/ashoka-pillar-stambh-sculpture/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Design"
   },
   {
     "id": "3256",
@@ -607,11 +653,13 @@
     "variants": [
       {
         "id": "standard",
-        "label": "Standard edition",
-        "price": 79900
+        "label": "Set of three",
+        "price": 79900,
+        "image": "/images/products/3256-0.webp"
       }
     ],
     "source": "https://shrijiart.com/product/thinker-men-statue-set-of-3/",
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-16",
+    "optionLabel": "Pack"
   }
 ]

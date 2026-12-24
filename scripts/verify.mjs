@@ -64,6 +64,7 @@ try {
     "/account/addresses",
     "/account/profile",
     "/about",
+    "/bulk-orders",
     "/search",
     "/wishlist",
     "/login",
@@ -351,12 +352,6 @@ try {
     localStorage.removeItem("shriji-consent");
     window.dispatchEvent(new Event("shriji-consent-change"));
   });
-  await page
-    .getByRole("complementary", { name: "Analytics preferences" })
-    .waitFor();
-  await page
-    .getByRole("button", { name: "Allow Optional Analytics", exact: true })
-    .click();
   assert.equal(
     await page
       .getByRole("complementary", { name: "Analytics preferences" })
@@ -364,10 +359,19 @@ try {
     0,
   );
   assert.equal(
-    await page.evaluate(
-      () => JSON.parse(sessionStorage.getItem("shriji-attribution")).utm_source,
-    ),
-    "qa",
+    await page
+      .getByRole("button", { name: "Allow Optional Analytics", exact: true })
+      .isDisabled(),
+    true,
+  );
+  await page.evaluate(() => {
+    localStorage.setItem("shriji-consent", "granted");
+    sessionStorage.setItem("shriji-attribution", '{"utm_source":"old"}');
+  });
+  await go("/privacy-policy?utm_source=qa");
+  assert.equal(
+    await page.evaluate(() => sessionStorage.getItem("shriji-attribution")),
+    null,
   );
   await page
     .getByRole("button", { name: "Disable Optional Analytics", exact: true })
@@ -377,7 +381,7 @@ try {
     null,
   );
   results.flows.push(
-    "Privacy preferences synchronize the consent banner and clear optional attribution",
+    "No analytics prompt or optional attribution without a provider; withdrawal remains available",
   );
   for (const path of [
     "/",

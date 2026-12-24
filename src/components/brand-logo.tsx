@@ -7,7 +7,7 @@ export function BrandLogo() {
         <Image src="/images/brand/logo.png" alt="" width={1400} height={497} />
       </span>
       <span className="brand-wordmark">
-        Shriji Art<sup>™</sup>
+        Shri&ensp;Ji Art<sup>™</sup>
       </span>
     </span>
   );

@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Link href="/" aria-label="Shriji Art home">
+          <Link href="/" aria-label="Shri Ji Art home">
             <BrandLogo />
           </Link>
           <p>Idols and décor that bring a little meaning to everyday spaces.</p>
@@ -51,6 +51,7 @@ export function Footer() {
         <div>
           <h2>Company</h2>
           {[
+            ["Bulk Orders", "/bulk-orders"],
             ["About Us", "/about"],
             ["My Account", "/account"],
             ["Privacy Policy", "/privacy-policy"],

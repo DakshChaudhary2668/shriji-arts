@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     "/",
     "/shop",
+    "/bulk-orders",
     "/about",
     "/contact",
     "/faq",

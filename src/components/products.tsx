@@ -14,7 +14,7 @@ export function ProductCard({
     <article
       className={`product-card ${compact ? "product-card--compact" : ""}`}
     >
-      <div className="product-card-media">
+      <div className="product-card-media product-photo">
         <Link
           href={`/products/${product.slug}`}
           tabIndex={-1}

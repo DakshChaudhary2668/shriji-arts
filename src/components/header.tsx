@@ -83,7 +83,7 @@ export function Header() {
           >
             <Menu size={25} />
           </button>
-          <Link href="/" aria-label="Shriji Art home" className="brand">
+          <Link href="/" aria-label="Shri Ji Art home" className="brand">
             <BrandLogo />
           </Link>
           <nav
@@ -145,6 +145,12 @@ export function Header() {
             ))}
             <Link href="/collections/gifting">Gifting</Link>
             <Link
+              href="/bulk-orders"
+              aria-current={path === "/bulk-orders" ? "page" : undefined}
+            >
+              Bulk Orders
+            </Link>
+            <Link
               href="/about"
               aria-current={path === "/about" ? "page" : undefined}
             >
@@ -180,12 +186,13 @@ export function Header() {
       <Dialog
         open={drawer === "menu"}
         onClose={() => open(null)}
-        title="Explore Shriji Art"
+        title="Explore Shri Ji Art"
       >
         <nav className="mobile-nav" aria-label="Mobile navigation">
           {[
             ["All products", "/shop"],
             ...collections.map((c) => [c.name, `/collections/${c.slug}`]),
+            ["Bulk Orders", "/bulk-orders"],
             ["Our story", "/about"],
             ["Wishlist", "/wishlist"],
             ["My account", "/account"],

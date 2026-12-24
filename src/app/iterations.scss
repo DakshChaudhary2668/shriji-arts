@@ -1,0 +1,182 @@
+/* Hallmark · existing Shriji Art system · scoped frontend refinements. */
+/* Preserve approved hero, collection art, Hindi emblem and original product pixels. */
+.announcement :focus-visible,
+.site-header--home:not(.is-scrolled) :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--color-paper-2);
+}
+.site-footer .newsletter-input input {
+  min-height: 44px;
+}
+.site-footer .footer-benefits span {
+  font-size: 11px;
+}
+.product-card .product-card-media.product-photo {
+  aspect-ratio: 1;
+  background: var(--color-paper-2);
+}
+.product-card-media.product-photo img {
+  padding: clamp(8px, 1.2vw, 16px);
+  object-fit: contain;
+  object-position: center;
+}
+.product-card:hover .product-card-media.product-photo img {
+  transform: none;
+}
+.homepage .purpose-art {
+  width: 100%;
+  min-width: 0;
+}
+
+.photo-variants label {
+  margin: 0 10px 10px 0;
+}
+.photo-variants input + span {
+  min-height: 80px;
+  padding: 9px 14px 9px 9px;
+  gap: 12px;
+  justify-content: flex-start;
+  border-radius: var(--radius-input);
+}
+.photo-variants img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  background: var(--color-paper-2);
+  border-radius: 2px;
+}
+.option-note {
+  font-size: var(--text-sm);
+  color: var(--color-ink-2);
+  margin: -8px 0 20px;
+  max-width: 48ch;
+}
+.purchase-assurance > a {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 60px;
+  text-align: center;
+}
+.purchase-assurance > a:focus-visible,
+.bulk-page a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+.bulk-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.bulk-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+  padding-block: 20px 64px;
+}
+.bulk-introduction h2,
+.bulk-form h2 {
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1.15;
+  overflow-wrap: break-word;
+  min-width: 0;
+  margin-bottom: 22px;
+}
+.bulk-introduction > p,
+.bulk-form > p {
+  color: var(--color-ink-2);
+  line-height: 1.7;
+  max-width: 64ch;
+}
+.bulk-introduction > p {
+  margin-bottom: 20px;
+}
+.bulk-contact {
+  display: grid;
+  gap: 8px;
+  margin-top: 28px;
+}
+.bulk-contact a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
+.bulk-contact svg {
+  flex-shrink: 0;
+  color: var(--color-gold-ink);
+}
+.bulk-form {
+  border-top: 1px solid var(--color-rule);
+  padding-top: 28px;
+}
+.bulk-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.bulk-form .field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.bulk-form label {
+  font-size: var(--text-sm);
+}
+.bulk-form input,
+.bulk-form textarea {
+  min-height: 48px;
+  width: 100%;
+  border: 1px solid var(--color-field);
+  background: var(--color-paper-2);
+  padding: 12px;
+  border-radius: var(--radius-input);
+}
+.bulk-form input:focus-visible,
+.bulk-form textarea:focus-visible,
+.bulk-form button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+.bulk-form [aria-invalid="true"] {
+  border-color: var(--color-error);
+}
+.bulk-form .field-error {
+  color: var(--color-error);
+  font-size: var(--text-sm);
+}
+.bulk-form .button {
+  justify-self: start;
+}
+.bulk-form .form-status {
+  font-size: var(--text-sm);
+}
+.privacy-controls > p {
+  flex-basis: 100%;
+}
+@media (max-width: 800px) {
+  .bulk-layout {
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: 36px;
+  }
+}
+@media (max-width: 500px) {
+  .bulk-form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bulk-form .button {
+    width: 100%;
+  }
+  .photo-variants input + span {
+    min-width: 0;
+  }
+}

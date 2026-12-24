@@ -52,51 +52,6 @@ export default async function Home() {
           ))}
         </div>
       </section>
-      <section className="purpose container">
-        <div className="purpose-copy" data-home-reveal>
-          <p className="eyebrow">
-            The Shriji Art difference
-            <span />
-          </p>
-          <h2>
-            Crafted <br />
-            with <em>Purpose</em>
-          </h2>
-          <p className="editorial-copy">
-            More than décor, expressions of faith — inspired by tradition and
-            chosen for modern homes.
-          </p>
-          <div className="craft-benefits">
-            <span>
-              <Flower2 size={31} />
-              Traditional
-              <br />
-              craftsmanship
-            </span>
-            <span>
-              <Diamond size={31} />
-              Premium
-              <br />
-              quality
-            </span>
-            <span>
-              <Leaf size={31} />
-              Inspired
-              <br />
-              by India
-            </span>
-          </div>
-          <ButtonLink href="/about">Know Our Story</ButtonLink>
-        </div>
-        <div className="purpose-art" data-home-reveal>
-          <Image
-            src="/images/editorial/hanuman-v2.webp"
-            alt="Close-up of a Hanuman sculpture in golden light"
-            fill
-            sizes="(max-width: 700px) 100vw, 60vw"
-          />
-        </div>
-      </section>
       <section className="featured">
         <div className="featured-art">
           <Image
@@ -140,6 +95,51 @@ export default async function Home() {
           <ProductCard product={p} compact key={p.id} />
         ))}
       </ProductCarousel>
+      <section className="purpose container">
+        <div className="purpose-copy" data-home-reveal>
+          <p className="eyebrow">
+            The Shriji Art difference
+            <span />
+          </p>
+          <h2>
+            Crafted <br />
+            with <em>Purpose</em>
+          </h2>
+          <p className="editorial-copy">
+            More than décor, expressions of faith — inspired by tradition and
+            chosen for modern homes.
+          </p>
+          <div className="craft-benefits">
+            <span>
+              <Flower2 size={31} />
+              Traditional
+              <br />
+              craftsmanship
+            </span>
+            <span>
+              <Diamond size={31} />
+              Premium
+              <br />
+              quality
+            </span>
+            <span>
+              <Leaf size={31} />
+              For puja
+              <br />
+              &amp; home
+            </span>
+          </div>
+          <ButtonLink href="/about">Know Our Story</ButtonLink>
+        </div>
+        <div className="purpose-art" data-home-reveal>
+          <Image
+            src="/images/editorial/hanuman-v2.webp"
+            alt="Close-up of a Hanuman sculpture in golden light"
+            fill
+            sizes="(max-width: 700px) 100vw, 60vw"
+          />
+        </div>
+      </section>
       <section className="newsletter-band">
         <div className="newsletter-art">
           <Image

@@ -77,7 +77,7 @@ export function TrustStrip() {
       {[
         [Flower2, "Thoughtfully selected"],
         [Diamond, "Details that matter"],
-        [Leaf, "Inspired by India"],
+        [Leaf, "For puja & home"],
         [Truck, "Delivery across India"],
         [Headphones, "Dedicated support"],
       ].map(([Icon, title]) => {

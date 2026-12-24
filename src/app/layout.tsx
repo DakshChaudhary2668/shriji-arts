@@ -8,6 +8,7 @@ import "lenis/dist/lenis.css";
 import "./globals.scss";
 import "./fidelity.scss";
 import "./homepage.scss";
+import "./iterations.scss";
 const serif = localFont({
   src: [
     {

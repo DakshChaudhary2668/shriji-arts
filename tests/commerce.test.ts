@@ -9,7 +9,7 @@ import {
   cataloguePage,
   subcategoryHref,
 } from "../src/lib/commerce";
-import { shippingSchema } from "../src/lib/validation";
+import { shippingSchema, bulkEnquirySchema } from "../src/lib/validation";
 import { checkoutService } from "../src/lib/services";
 test("persisted store imports safely without browser storage", async () => {
   const { useCommerce } = await import("../src/stores/commerce");
@@ -47,6 +47,55 @@ test("money uses verified catalogue prices and integer paise", () => {
   assert.equal(subtotalOf(cart), 289700);
   assert.equal(formatMoney(289700), "₹2,897");
   assert.equal(resolveLines(cart)[0].unitPrice, 49900);
+});
+test("photo-led options retain real catalogue images and verified pack labels", () => {
+  for (const product of products) {
+    assert.equal(product.variants.length, 1);
+    assert.equal(product.variants[0].id, "standard");
+    assert.equal(product.variants[0].price, product.price);
+    assert.ok(product.images.includes(product.variants[0].image!));
+    assert.equal(
+      resolveLines([
+        { productId: product.id, variantId: "standard", quantity: 1 },
+      ])[0].image,
+      product.variants[0].image,
+    );
+  }
+  assert.equal(
+    products.find((p) => p.id === "3817")!.variants[0].label,
+    "Single piece",
+  );
+  assert.equal(
+    products.find((p) => p.id === "3680")!.variants[0].label,
+    "Set of two",
+  );
+  assert.equal(
+    products.find((p) => p.id === "3256")!.variants[0].label,
+    "Set of three",
+  );
+});
+test("bulk enquiry rejects invalid quantities and incomplete contact details", () => {
+  const enquiry = {
+    name: "Demo Shopper",
+    email: "demo@example.com",
+    quantity: "25",
+    message: "Please confirm the available configurations.",
+  };
+  assert.equal(bulkEnquirySchema.safeParse(enquiry).success, true);
+  for (const quantity of ["0", "-1", "1.5", "2e3", "1000000", "twenty"])
+    assert.equal(
+      bulkEnquirySchema.safeParse({ ...enquiry, quantity }).success,
+      false,
+    );
+  for (const invalid of [
+    { name: " " },
+    { email: "invalid" },
+    { message: "short" },
+  ])
+    assert.equal(
+      bulkEnquirySchema.safeParse({ ...enquiry, ...invalid }).success,
+      false,
+    );
 });
 test("rejects unknown products, unavailable variants and invalid quantities", () => {
   for (const line of [
