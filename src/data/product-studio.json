@@ -1,0 +1,602 @@
+{
+  "3871": {
+    "source": "/images/products/original-3860.jpeg",
+    "mask": "/images/product-masks/3871-v1.webp",
+    "bounds": [
+      0.1864096,
+      0.2777008,
+      0.7897153,
+      0.8102493
+    ],
+    "width": 1208,
+    "height": 1601
+  },
+  "3817": {
+    "source": "/images/products/original-3818.jpeg",
+    "mask": "/images/product-masks/3817-v1.webp",
+    "bounds": [
+      0.0382775,
+      0.1842105,
+      0.8779904,
+      0.838118
+    ],
+    "width": 1254,
+    "height": 1254
+  },
+  "3796": {
+    "source": "/images/products/original-3798.jpeg",
+    "mask": "/images/product-masks/3796-v1.webp",
+    "bounds": [
+      0.2504604,
+      0.0759669,
+      0.6777164,
+      0.945442
+    ],
+    "width": 1086,
+    "height": 1448
+  },
+  "3617": {
+    "source": "/images/products/original-3947.jpeg",
+    "mask": "/images/product-masks/3617-v1.webp",
+    "bounds": [
+      0.1188467,
+      0.1609403,
+      0.8523207,
+      0.8860759
+    ],
+    "width": 1600,
+    "height": 1244
+  },
+  "3385": {
+    "source": "/images/products/original-3389.jpg",
+    "mask": "/images/product-masks/3385-v1.webp",
+    "bounds": [
+      0.2408293,
+      0.2400319,
+      0.7695375,
+      0.9282297
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3239": {
+    "source": "/images/products/original-3240.jpg",
+    "mask": "/images/product-masks/3239-v1.webp",
+    "bounds": [
+      0.2862839,
+      0.2647528,
+      0.6985646,
+      0.9242424
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3856": {
+    "source": "/images/products/original-3862.jpeg",
+    "mask": "/images/product-masks/3856-v1.webp",
+    "bounds": [
+      0.2800735,
+      0.2347645,
+      0.6850321,
+      0.8601108
+    ],
+    "width": 1208,
+    "height": 1601
+  },
+  "3409": {
+    "source": "/images/products/original-3412.jpg",
+    "mask": "/images/product-masks/3409-v1.webp",
+    "bounds": [
+      0.169059,
+      0.2416268,
+      0.8508772,
+      0.8891547
+    ],
+    "width": 2560,
+    "height": 2560
+  },
+  "3984": {
+    "source": "/images/products/original-3986.jpeg",
+    "mask": "/images/product-masks/3984-v1.webp",
+    "bounds": [
+      0.2535885,
+      0.1339713,
+      0.7368421,
+      0.9354067
+    ],
+    "width": 1600,
+    "height": 1600
+  },
+  "3932": {
+    "source": "/images/products/original-3940.jpeg",
+    "mask": "/images/product-masks/3932-v1.webp",
+    "bounds": [
+      0.2230663,
+      0.2357274,
+      0.7845304,
+      0.9475138
+    ],
+    "width": 1448,
+    "height": 1086
+  },
+  "3926": {
+    "source": "/images/products/original-3931.jpeg",
+    "mask": "/images/product-masks/3926-v1.webp",
+    "bounds": [
+      0.2267396,
+      0.1853659,
+      0.7716966,
+      0.9634146
+    ],
+    "width": 1279,
+    "height": 1230
+  },
+  "3870": {
+    "source": "/images/products/original-3868.jpeg",
+    "mask": "/images/product-masks/3870-v1.webp",
+    "bounds": [
+      0.164825,
+      0.1553867,
+      0.8471455,
+      0.9302486
+    ],
+    "width": 1086,
+    "height": 1448
+  },
+  "3680": {
+    "source": "/images/products/original-3764.webp",
+    "mask": "/images/product-masks/3680-v1.webp",
+    "bounds": [
+      0.2583732,
+      0.0358852,
+      0.7814992,
+      0.9888357
+    ],
+    "width": 1024,
+    "height": 1024
+  },
+  "3679": {
+    "source": "/images/products/original-3816.jpeg",
+    "mask": "/images/product-masks/3679-v1.webp",
+    "bounds": [
+      0.2333984,
+      0.1536458,
+      0.7167969,
+      0.891276
+    ],
+    "width": 1024,
+    "height": 1536
+  },
+  "3651": {
+    "source": "/images/products/original-3654.jpg",
+    "mask": "/images/product-masks/3651-v1.webp",
+    "bounds": [
+      0.2089314,
+      0.0334928,
+      0.7910686,
+      0.8787879
+    ],
+    "width": 500,
+    "height": 500
+  },
+  "3645": {
+    "source": "/images/products/original-3809.jpeg",
+    "mask": "/images/product-masks/3645-v1.webp",
+    "bounds": [
+      0.0909091,
+      0.1532847,
+      0.8291536,
+      0.785077
+    ],
+    "width": 1275,
+    "height": 1233
+  },
+  "3632": {
+    "source": "/images/products/original-3633.jpg",
+    "mask": "/images/product-masks/3632-v1.webp",
+    "bounds": [
+      0.3181818,
+      0.1842105,
+      0.6802233,
+      0.8795853
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3429": {
+    "source": "/images/products/original-3432.jpg",
+    "mask": "/images/product-masks/3429-v1.webp",
+    "bounds": [
+      0.1874003,
+      0.0901116,
+      0.8054226,
+      0.9154705
+    ],
+    "width": 2560,
+    "height": 2560
+  },
+  "3421": {
+    "source": "/images/products/original-3422.jpg",
+    "mask": "/images/product-masks/3421-v1.webp",
+    "bounds": [
+      0.2878788,
+      0.0789474,
+      0.6674641,
+      0.8987241
+    ],
+    "width": 2560,
+    "height": 2560
+  },
+  "3415": {
+    "source": "/images/products/original-3420.jpg",
+    "mask": "/images/product-masks/3415-v1.webp",
+    "bounds": [
+      0.3413078,
+      0.1483254,
+      0.6212121,
+      0.8676236
+    ],
+    "width": 2560,
+    "height": 2560
+  },
+  "3713": {
+    "source": "/images/products/original-3715.webp",
+    "mask": "/images/product-masks/3713-v1.webp",
+    "bounds": [
+      0.3584174,
+      0.0606557,
+      0.8246703,
+      0.847541
+    ],
+    "width": 1289,
+    "height": 1220
+  },
+  "3248": {
+    "source": "/images/products/original-3338.jpg",
+    "mask": "/images/product-masks/3248-v1.webp",
+    "bounds": [
+      0.1881978,
+      0.1419458,
+      0.800638,
+      0.9122807
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3287": {
+    "source": "/images/products/original-3331.jpg",
+    "mask": "/images/product-masks/3287-v1.webp",
+    "bounds": [
+      0.3700159,
+      0.1555024,
+      0.6642743,
+      0.9035088
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3256": {
+    "source": "/images/products/original-3334.jpg",
+    "mask": "/images/product-masks/3256-v1.webp",
+    "bounds": [
+      0.0725678,
+      0.2711324,
+      0.8883573,
+      0.7655502
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3887": {
+    "source": "/images/products/original-3892.jpeg",
+    "mask": "/images/product-masks/3887-v1.webp",
+    "bounds": [
+      0.1786372,
+      0.1678177,
+      0.8287293,
+      0.9357735
+    ],
+    "width": 1086,
+    "height": 1448
+  },
+  "3823": {
+    "source": "/images/products/original-3826.jpeg",
+    "mask": "/images/product-masks/3823-v1.webp",
+    "bounds": [
+      0.1124402,
+      0.3389155,
+      0.9114833,
+      0.7280702
+    ],
+    "width": 1254,
+    "height": 1254
+  },
+  "3678": {
+    "source": "/images/products/original-3687.jpeg",
+    "mask": "/images/product-masks/3678-v1.webp",
+    "bounds": [
+      0.1767956,
+      0.2081031,
+      0.875,
+      0.9530387
+    ],
+    "width": 1448,
+    "height": 1086
+  },
+  "3626": {
+    "source": "/images/products/original-3631.jpg",
+    "mask": "/images/product-masks/3626-v1.webp",
+    "bounds": [
+      0.1802233,
+      0.1547049,
+      0.8357257,
+      0.946571
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3610": {
+    "source": "/images/products/original-3614.jpg",
+    "mask": "/images/product-masks/3610-v1.webp",
+    "bounds": [
+      0.3181818,
+      0.1427432,
+      0.6786284,
+      0.8564593
+    ],
+    "width": 1500,
+    "height": 1500
+  },
+  "3401": {
+    "source": "/images/products/original-3408.jpg",
+    "mask": "/images/product-masks/3401-v1.webp",
+    "bounds": [
+      0.2751196,
+      0.2663477,
+      0.7129187,
+      0.8094099
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3393": {
+    "source": "/images/products/original-3399.jpg",
+    "mask": "/images/product-masks/3393-v1.webp",
+    "bounds": [
+      0.2799043,
+      0.3125997,
+      0.7208931,
+      0.8787879
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3377": {
+    "source": "/images/products/original-3383.jpg",
+    "mask": "/images/product-masks/3377-v1.webp",
+    "bounds": [
+      0.1754386,
+      0.0877193,
+      0.8580542,
+      0.9649123
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3369": {
+    "source": "/images/products/original-3370.jpg",
+    "mask": "/images/product-masks/3369-v1.webp",
+    "bounds": [
+      0.2822967,
+      0.0813397,
+      0.7256778,
+      0.8524721
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3361": {
+    "source": "/images/products/original-3368.jpg",
+    "mask": "/images/product-masks/3361-v1.webp",
+    "bounds": [
+      0.3261563,
+      0.2464115,
+      0.6746411,
+      0.9059011
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3356": {
+    "source": "/images/products/original-3354.jpg",
+    "mask": "/images/product-masks/3356-v1.webp",
+    "bounds": [
+      0.2288676,
+      0.2958533,
+      0.7791069,
+      0.8875598
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3349": {
+    "source": "/images/products/original-3351.jpg",
+    "mask": "/images/product-masks/3349-v1.webp",
+    "bounds": [
+      0.0677831,
+      0.3261563,
+      0.900319,
+      0.8413078
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3279": {
+    "source": "/images/products/original-3327.jpg",
+    "mask": "/images/product-masks/3279-v1.webp",
+    "bounds": [
+      0.2001595,
+      0.2049442,
+      0.8859649,
+      0.830941
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3272": {
+    "source": "/images/products/original-3326.jpg",
+    "mask": "/images/product-masks/3272-v1.webp",
+    "bounds": [
+      0.284689,
+      0.0948963,
+      0.7360447,
+      0.8229665
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3264": {
+    "source": "/images/products/original-3333.jpg",
+    "mask": "/images/product-masks/3264-v1.webp",
+    "bounds": [
+      0.1897927,
+      0.161882,
+      0.8110048,
+      0.8046252
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3112": {
+    "source": "/images/products/original-3120.jpg",
+    "mask": "/images/product-masks/3112-v1.webp",
+    "bounds": [
+      0.1754386,
+      0.0550239,
+      0.7735247,
+      0.9457735
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3104": {
+    "source": "/images/products/original-3804.jpeg",
+    "mask": "/images/product-masks/3104-v1.webp",
+    "bounds": [
+      0.2165775,
+      0.0991441,
+      0.7130125,
+      0.7068474
+    ],
+    "width": 1122,
+    "height": 1402
+  },
+  "3096": {
+    "source": "/images/products/original-3330.jpg",
+    "mask": "/images/product-masks/3096-v1.webp",
+    "bounds": [
+      0.2503987,
+      0.1698565,
+      0.7551834,
+      0.891547
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3079": {
+    "source": "/images/products/original-3337.jpg",
+    "mask": "/images/product-masks/3079-v1.webp",
+    "bounds": [
+      0.2559809,
+      0.1036683,
+      0.923445,
+      0.9529506
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3071": {
+    "source": "/images/products/original-3073.jpg",
+    "mask": "/images/product-masks/3071-v1.webp",
+    "bounds": [
+      0.2822967,
+      0.2049442,
+      0.7105263,
+      0.9322169
+    ],
+    "width": 1620,
+    "height": 1620
+  },
+  "3063": {
+    "source": "/images/products/original-3335.jpg",
+    "mask": "/images/product-masks/3063-v1.webp",
+    "bounds": [
+      0.1802233,
+      0.1363636,
+      0.830941,
+      0.8995215
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3055": {
+    "source": "/images/products/original-3336.jpg",
+    "mask": "/images/product-masks/3055-v1.webp",
+    "bounds": [
+      0.2934609,
+      0.1929825,
+      0.7464115,
+      0.8787879
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3047": {
+    "source": "/images/products/original-3793.jpeg",
+    "mask": "/images/product-masks/3047-v1.webp",
+    "bounds": [
+      0.2631579,
+      0.0885167,
+      0.7559809,
+      0.900319
+    ],
+    "width": 1254,
+    "height": 1254
+  },
+  "3039": {
+    "source": "/images/products/original-3332.jpg",
+    "mask": "/images/product-masks/3039-v1.webp",
+    "bounds": [
+      0.2097289,
+      0.1172249,
+      0.777512,
+      0.8460925
+    ],
+    "width": 2430,
+    "height": 2430
+  },
+  "3025": {
+    "source": "/images/products/original-3339.jpg",
+    "mask": "/images/product-masks/3025-v1.webp",
+    "bounds": [
+      0.3173844,
+      0.1060606,
+      0.9218501,
+      0.9019139
+    ],
+    "width": 2160,
+    "height": 2160
+  },
+  "2682": {
+    "source": "/images/products/original-2999.jpg",
+    "mask": "/images/product-masks/2682-v1.webp",
+    "bounds": [
+      0.3062201,
+      0.3883573,
+      0.7376396,
+      0.914673
+    ],
+    "width": 1620,
+    "height": 1620
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "method": "Built-in image generation; foreground masks only, never generated product pixels.",
+  "prompts": [
+    {
+      "id": "3871",
+      "source": "/images/products/original-3860.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Rising Horse Showpiece – Golden Horse Statue for Home & Office. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3817",
+      "source": "/images/products/original-3818.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Royal Elephant | Single. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3796",
+      "source": "/images/products/original-3798.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Elegant Standing Krishna Idoll. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3617",
+      "source": "/images/products/original-3947.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Lakshmi Ganesh Murti Idol. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3385",
+      "source": "/images/products/original-3389.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Meditation Hanuman Ji – Marble Dust. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3239",
+      "source": "/images/products/original-3240.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Divine Hanuman Ji Idol in Golden Finish. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3856",
+      "source": "/images/products/original-3862.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Ardhanarishvara Lord Shiva Hand Idol. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3409",
+      "source": "/images/products/original-3412.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Cow with Baby Carved in Resin. Include all figures in this sold product and integral sculpture base. Exclude flowers, candles, lamps, books, holders/hands, and display furniture unless integral to sculpture."
+    },
+    {
+      "id": "3984",
+      "source": "/images/products/original-3986.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol. Include every figure in this product and its complete integral sculpted base; exclude all unrelated props and display plinths."
+    },
+    {
+      "id": "3932",
+      "source": "/images/products/original-3940.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Laxmi Ganesh Idol – Antique Gold. Include every figure in this product and its complete integral sculpted base; exclude all unrelated props and display plinths."
+    },
+    {
+      "id": "3926",
+      "source": "/images/products/original-3931.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Multicolour Laughing Buddha with Gold Coins Showpiece. Include every figure in this product and its complete integral sculpted base; exclude all unrelated props and display plinths."
+    },
+    {
+      "id": "3870",
+      "source": "/images/products/original-3868.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Durga on lion in this unobstructed source photo. Include full crown, all limbs and attributes, lion and entire gold/black base. Exclude white background and cast shadow."
+    },
+    {
+      "id": "3680",
+      "source": "/images/products/original-3764.webp",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Luxury Black & Golden Barahsingha Deer Showpiece Pair | Decorative Resin Reindeer Figurines for Home Decor, Living Room, Office Table Decoration. Include every figure in this product and its complete integral sculpted base; exclude all unrelated props and display plinths."
+    },
+    {
+      "id": "3679",
+      "source": "/images/products/original-3816.jpeg",
+      "prompt": null,
+      "note": "Prototype prompt was not persisted verbatim. Same original-framing, white-foreground/black-background mask direction; peacock plus integral base, no room or props."
+    },
+    {
+      "id": "3651",
+      "source": "/images/products/original-3654.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Khatu Shyam Ji Idol. Include every figure in this product and its complete integral sculpted base; exclude all unrelated props and display plinths."
+    },
+    {
+      "id": "3645",
+      "source": "/images/products/original-3809.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Ganesh Ji and Lakshmi Ji Golden. Include every figure in this product and its complete integral sculpted base; exclude all unrelated props and display plinths."
+    },
+    {
+      "id": "3632",
+      "source": "/images/products/original-3633.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Buddha Monk Statue Idol Yellow. Include every figure in this product and its complete integral sculpted base; exclude all unrelated props and display plinths."
+    },
+    {
+      "id": "3429",
+      "source": "/images/products/original-3432.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Polyresin Vishnu Laxmi Statue. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3421",
+      "source": "/images/products/original-3422.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Laxmi Mata Big Murti in Standing Pose. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3415",
+      "source": "/images/products/original-3420.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Vishnu Statue Standing on Lotus Base. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3713",
+      "source": "/images/products/original-3715.webp",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Eminent Hanuman Ji Murti Blessing with Lord Balaji Bajrangbali Sankat Mochan Bhagwan Idol for Temple Car Dashboard Home Decor Statue Gift Hanuman(Murti) (Ashirwad Orange Hanuman Ji). Include orange Hanuman, gold crown and gada. Exclude all dimension text and lines."
+    },
+    {
+      "id": "3248",
+      "source": "/images/products/original-3338.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Panchmukhi Hanuman Ji Idol. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3287",
+      "source": "/images/products/original-3331.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Ashoka Pillar Stambh Sculpture. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3256",
+      "source": "/images/products/original-3334.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Thinker Men Statue Set of 3. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3887",
+      "source": "/images/products/original-3892.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Laughing Buddha Sitting on Luck Coins – Golden Antique. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3823",
+      "source": "/images/products/original-3826.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Royal Elephant Set of 2. Include all figures in the sold piece or set and the entire integral sculpted base. Exclude actual tabletop, plants, display pedestal, measurement lines, text and props."
+    },
+    {
+      "id": "3678",
+      "source": "/images/products/original-3687.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Premium Resin 7 Seven Running Horses Figurine – 10 Inch Running Horses Symbol for Progress, Career Growth & Good Fortune. Include ALL seven white horses and entire sculpted gold/black driftwood base. Exclude actual wooden table and room."
+    },
+    {
+      "id": "3626",
+      "source": "/images/products/original-3631.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Buddha Monk Statue Idol Red. Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3610",
+      "source": "/images/products/original-3614.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Divine Khatu Shyam Ji Idol. Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3401",
+      "source": "/images/products/original-3408.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Colour Resin Guru Ji Swaroop Idol. Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3393",
+      "source": "/images/products/original-3399.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Gold Resin Guru Ji Swaroop Idol. Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3377",
+      "source": "/images/products/original-3383.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Marble dust Meditation Hanuman Ji. Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3369",
+      "source": "/images/products/original-3370.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Marble dust Hanuman Ji Statue. Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3361",
+      "source": "/images/products/original-3368.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Laughing Buddha Statue Idol. Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3356",
+      "source": "/images/products/original-3354.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Elephant Showpieces (Gold + White). Include all figures in the sold piece or set and its integral sculpted base; exclude room, props and display plinths."
+    },
+    {
+      "id": "3349",
+      "source": "/images/products/original-3351.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Elephant Showpieces Pack of 2 (Gold + White). Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3279",
+      "source": "/images/products/original-3327.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Cute Laddu Ganesha Idol. Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3272",
+      "source": "/images/products/original-3326.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Lord Shiva Trishul with Damru Idol. Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3264",
+      "source": "/images/products/original-3333.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Premanand Ji Maharaj Idol. Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3112",
+      "source": "/images/products/original-3120.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Elegant Marble dust Lakshmi Mata. Include Lakshmi, held lotuses, separate pot and entire lotus base."
+    },
+    {
+      "id": "3104",
+      "source": "/images/products/original-3804.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Multicolor Lakshmi Mata Idol. Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3096",
+      "source": "/images/products/original-3330.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Jain Symbol Idol with Ahimsa Hand. Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3079",
+      "source": "/images/products/original-3337.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Jain Tirthankar Mahavir Swami. Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3071",
+      "source": "/images/products/original-3073.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Lord Hanuman Idol with Brass Finish. Include every figure in the sold piece or set and complete integral base. Exclude the setting, plants, props, and display pedestal."
+    },
+    {
+      "id": "3063",
+      "source": "/images/products/original-3335.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Divine Golden Hanuman Idol in Meditation Pose. Include every figure in the sold piece or set and complete integral base. Exclude room, plants, props, display pedestal and existing shadows."
+    },
+    {
+      "id": "3055",
+      "source": "/images/products/original-3336.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Majestic Lord Ganesh Ji Golden. Include every figure in the sold piece or set and complete integral base. Exclude room, plants, props, display pedestal and existing shadows."
+    },
+    {
+      "id": "3047",
+      "source": "/images/products/original-3793.jpeg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Elegant Ganesh Idol. Include every figure in the sold piece or set and complete integral base. Exclude room, plants, props, display pedestal and existing shadows."
+    },
+    {
+      "id": "3039",
+      "source": "/images/products/original-3332.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Multicolor Blessing Hanuman Ji. Include every figure in the sold piece or set and complete integral base. Exclude room, plants, props, display pedestal and existing shadows."
+    },
+    {
+      "id": "3025",
+      "source": "/images/products/original-3339.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Durga Maa Idol with Lion. Include every figure in the sold piece or set and complete integral base. Exclude room, plants, props, display pedestal and existing shadows."
+    },
+    {
+      "id": "2682",
+      "source": "/images/products/original-2999.jpg",
+      "prompt": "Edit target: attached original product photograph. Output ONLY a precise two-tone foreground segmentation MASK, not a new product photo. Use pure WHITE for every visible pixel of the actual sculpture(s) and its integral base, pure BLACK for everything else (background, props, floor, shadows, text, measurement lines). Keep EXACT original framing, aspect ratio, positions, scale and outlines; never center, move, redraw or reinterpret objects. White includes ALL internal ornament and dark paint within the object. Black holes in actual background gaps between arms/legs/curves. Antialias only boundary pixels. No grey shading, no product texture, no text. This mask will reveal ORIGINAL source pixels on ivory; fidelity of silhouette is critical. Product: Maruti Nandan Hanuman Ji Statue. Include every figure in the sold piece or set and complete integral base. Exclude room, plants, props, display pedestal and existing shadows."
+    }
+  ],
+  "backdrop": {
+    "reference": "/images/collections/gifting-v2.webp",
+    "file": "/images/collections/studio-backdrop-v1.webp",
+    "prompt": "Create an EMPTY photographic backdrop derived from this approved Shriji Art gift-box reference. Remove the entire gift box and ribbon completely. Keep same warm honey-coloured limestone slab across lower 24% and soft out-of-focus deep olive garden background with delicate afternoon light, restrained shadowing. Nothing on slab: no statues, no products, no objects, no text, no added foliage in foreground. Quiet premium Indian decor editorial photography with ample breathing room. Portrait 4:5 frame. This is background only for compositing unchanged actual product photographs later."
+  },
+  "rejected": [
+    {
+      "subject": "Peacock",
+      "reason": "Direct photographic edit changed fine feather details; not deployed."
+    },
+    {
+      "subject": "Durga",
+      "reason": "Hand obscured part of base in first source; replaced with unobstructed existing gallery photograph."
+    }
+  ]
+}
