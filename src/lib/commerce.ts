@@ -52,6 +52,7 @@ export function subcategoryHref(
 }
 export function filterProducts(params: URLSearchParams, category?: string) {
   const query = (params.get("q") || "").trim().toLowerCase();
+  const terms = query.split(/\s+/).filter(Boolean);
   const max = Number(params.get("max") || 5000) * 100;
   const material = params.get("material");
   const sub = params.get("sub");
@@ -59,13 +60,17 @@ export function filterProducts(params: URLSearchParams, category?: string) {
   const result = products.filter(
     (p) =>
       (!category || p.categories.includes(category)) &&
-      (!query || `${p.name} ${p.subcategory}`.toLowerCase().includes(query)) &&
+      terms.every((term) =>
+        `${p.name} ${p.shortName} ${p.subcategory} ${p.sku || ""}`
+          .toLowerCase()
+          .includes(term),
+      ) &&
       p.price <= (Number.isFinite(max) ? max : 500000) &&
       (!material ||
         (material === "unspecified"
           ? !p.material
           : p.material?.toLowerCase().includes(material.toLowerCase()))) &&
-      (!sub || p.subcategory === sub) &&
+      (!sub || p.subcategory === sub || p.deities?.includes(sub)) &&
       (!size || (size === "unspecified" ? !p.size : p.size === size)) &&
       (params.get("available") !== "true" || p.available),
   );

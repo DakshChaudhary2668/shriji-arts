@@ -1,0 +1,17 @@
+{
+  "issues": [
+    {
+      "productId": "3632",
+      "field": "description",
+      "sourceIssue": "Yellow Monk product repeats Red in its description.",
+      "handling": "Contradictory paragraph omitted from customer copy; raw source retained."
+    },
+    {
+      "productId": "3651",
+      "field": "images",
+      "sourceIssue": "Five gallery originals are 500 by 500 pixels.",
+      "handling": "Use native pixels; high-resolution originals needed for larger crisp zoom."
+    }
+  ],
+  "policyAuthority": "Owner approved attached COD / free delivery / 7-day easy returns / 4\u20137-day delivery labels on 26 Dec 2026. No unstated exclusions or refund deadlines were invented."
+}

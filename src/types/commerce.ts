@@ -3,6 +3,7 @@ export type Variant = {
   label: string;
   price: number;
   image?: string;
+  available?: boolean;
 };
 export type Product = {
   id: string;
@@ -17,11 +18,16 @@ export type Product = {
   size: string | null;
   categories: string[];
   subcategory: string;
+  deities?: string[];
   available: boolean;
   variants: Variant[];
   optionLabel?: string;
   source: string;
   verifiedAt: string;
+  sku?: string | null;
+  descriptionParagraphs?: string[];
+  detailParagraphs?: string[];
+  care?: string[];
 };
 export type CartLine = {
   productId: string;

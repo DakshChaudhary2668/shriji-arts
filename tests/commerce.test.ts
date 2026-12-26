@@ -1,6 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { products } from "../src/data/catalogue";
+import { productChoices, relatedProducts } from "../src/data/product-options";
+import { readFileSync } from "node:fs";
 import {
   filterProducts,
   formatMoney,
@@ -74,6 +76,84 @@ test("photo-led options retain real catalogue images and verified pack labels", 
     "Set of three",
   );
 });
+test("full catalogue matches source identities, prices, stock and complete deduplicated galleries", () => {
+  const source = JSON.parse(
+    readFileSync("docs/catalogue-source.json", "utf8"),
+  ) as {
+    products: {
+      id: number;
+      permalink: string;
+      prices: { price: string };
+      is_in_stock: boolean;
+      is_purchasable: boolean;
+      images: { id: number }[];
+    }[];
+  };
+  assert.equal(products.length, source.products.length);
+  for (const raw of source.products) {
+    const product = products.find((product) => product.id === String(raw.id));
+    assert.ok(product, `Missing source product ${raw.id}`);
+    assert.equal(product.price, Number(raw.prices.price));
+    assert.equal(product.available, raw.is_in_stock && raw.is_purchasable);
+    assert.equal(product.source, raw.permalink);
+    assert.equal(new Set(product.images).size, product.images.length);
+    assert.equal(
+      product.images.length,
+      raw.images.length - (raw.id === 3713 ? 1 : 0),
+    );
+  }
+});
+test("pack and colour choices point to real separately priced products", () => {
+  const elephants = productChoices("3817")!;
+  assert.equal(elephants.label, "Pack size");
+  assert.deepEqual(
+    elephants.options.map(({ product }) => [product.id, product.price]),
+    [
+      ["3817", 79900],
+      ["3823", 139900],
+    ],
+  );
+  assert.deepEqual(
+    productChoices("3632")!.options.map(({ label }) => label),
+    ["Yellow", "Red"],
+  );
+  assert.equal(productChoices("3871"), undefined);
+  for (const { product } of elephants.options)
+    assert.equal(
+      resolveLines([
+        { productId: product.id, variantId: "standard", quantity: 1 },
+      ])[0].unitPrice,
+      product.price,
+    );
+});
+test("mixed deity listings appear in both Lakshmi and Ganesh filters", () => {
+  for (const sub of ["Lakshmi", "Ganesh"])
+    assert.ok(
+      filterProducts(new URLSearchParams({ sub })).some(
+        (product) => product.id === "3617",
+      ),
+    );
+});
+test("related recommendations exclude the selected product and its listed options", () => {
+  const product = products.find((product) => product.id === "3984")!;
+  const excluded = new Set(
+    productChoices(product.id)!.options.map(({ product }) => product.id),
+  );
+  const related = relatedProducts(product);
+  assert.ok(related.length > 0);
+  assert.ok(related.every((candidate) => !excluded.has(candidate.id)));
+  assert.equal(
+    new Set(related.map((product) => product.id)).size,
+    related.length,
+  );
+  assert.ok(
+    related.every((candidate) =>
+      candidate.categories.some((category) =>
+        product.categories.includes(category),
+      ),
+    ),
+  );
+});
 test("bulk enquiry rejects invalid quantities and incomplete contact details", () => {
   const enquiry = {
     name: "Demo Shopper",
@@ -126,6 +206,23 @@ test("filters and sorts without mutating the catalogue", () => {
   assert.equal(
     filterProducts(new URLSearchParams({ q: "not-a-real-piece" })).length,
     0,
+  );
+});
+test("frontend search matches real product words without requiring adjacent text", () => {
+  assert.ok(
+    filterProducts(new URLSearchParams({ q: "seven horses" })).some(
+      (product) => product.id === "3678",
+    ),
+  );
+  assert.ok(
+    filterProducts(new URLSearchParams({ q: "orange hanuman" })).some(
+      (product) => product.id === "3713",
+    ),
+  );
+  assert.ok(
+    filterProducts(new URLSearchParams({ q: "SJA-011" })).some(
+      (product) => product.id === "3112",
+    ),
   );
 });
 const shipping = {
