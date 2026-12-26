@@ -1,5 +1,7 @@
 # Frontend readiness: source refresh and client corrections
 
+The subsequent [premium imagery pass](product-studio-review.md) adds original-photo studio views, coherent collection backdrops and current browser evidence. Source photographs remain intact; presentation backgrounds now differ from the import-stage descriptions below. No new performance score or backend completion is claimed.
+
 26 December 2026. This record supersedes the earlier 24-product snapshot and the default public demo-screen behavior. The existing approved design is retained. This frontend pass did not start backend integration or install third-party software.
 
 ## Implemented

@@ -1,12 +1,14 @@
 # Implementation and verification
 
+Latest image iteration: all 50 products now share original-photo studio presentation, with original gallery access and cohesive client-selected collection cards. See [the premium imagery review](product-studio-review.md) for current implementation, verification and remaining source-resolution limits. Default public service availability and backend dependencies follow [frontend readiness](frontend-readiness.md), superseding earlier demo-screen descriptions below.
+
 ## Implemented
 
 | Approved screen | Routes | Frontend behaviour |
 |---|---|---|
 | Home | `/` | Announcement, original logo, sticky/drawer navigation, static Krishna hero, four separated category arches, Hanuman feature, Best Sellers before purpose, honest newsletter interface and footer |
 | Shop / Collections | `/shop`, `/collections/[slug]` | Five reusable collections, subcategories, URL filters/sort, counts, pagination, mobile filter dialog, wishlist and quick add, loading/empty states |
-| Product | `/products/[slug]` | 24 statically rendered products, thumbnail/swipe gallery, hover zoom/fullscreen, verified price, photo-led Pack/Design option, quantity, purchase controls, pincode format check, information tabs and related rail |
+| Product | `/products/[slug]` | 50 statically rendered products, studio/original thumbnail and swipe gallery, hover zoom/fullscreen, verified price, photo-led options, quantity, purchase controls, pincode format check, information tabs and related rail |
 | Cart | `/cart` | Persisted IDs/variants/quantities, correct totals from integer paise, removal, coupon interface, checkout navigation and empty state |
 | Checkout | `/checkout` | Guest shipping/payment/review, React Hook Form + Zod, delivery/payment preview, errors, busy states, persistent summary and validated mock order adapter |
 | Confirmation | `/order/success` | Actual local demo order reference/items/total, animated check, explicit no-payment/no-shipment disclosure, timeline, tracking, support and recommendations |

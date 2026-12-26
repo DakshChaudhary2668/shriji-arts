@@ -1,5 +1,9 @@
 # Asset manifest
 
+## Latest premium product presentation
+
+All 50 products now have a studio presentation made from unchanged original photo pixels and separate generated foreground masks. Product listings use ivory and soft shadows; three client-selected homepage product cards share a warm editorial backdrop. Hero, gift-box art and Hindi emblem are untouched. Original gallery photos remain available beside the new studio view. See [the review](product-studio-review.md), [asset provenance](product-studio-assets.json) and [prompts](product-studio-prompts.json). These records supersede earlier statements that product presentation retains its original photographic backgrounds.
+
 ## Original authorised catalogue assets
 `imported-assets.json` records each downloaded file, its exact original URL, dimensions and status. `scripts/import-assets.py` imports 24 products and 65 local assets from the public Shriji Art site. Product prices are integer paise, fetched on 16 December 2026 from `https://shrijiart.com/wp-json/wc/store/v1/products?per_page=100`. Source URLs and verification date are stored with each product.
 
