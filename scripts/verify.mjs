@@ -151,7 +151,7 @@ try {
     .getByRole("button", { name: "Save Rising Horse to wishlist" })
     .click();
   await page
-    .getByRole("button", { name: "Add Rising Horse to cart" })
+    .getByRole("button", { name: "Add to Cart: Rising Horse" })
     .first()
     .click();
   await page.getByRole("dialog", { name: "Your bag (1)" }).waitFor();

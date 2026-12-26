@@ -10,6 +10,9 @@ const products = JSON.parse(
   await fs.readFile("src/data/catalogue.json", "utf8"),
 );
 const byId = (id) => products.find((product) => product.id === id);
+const studioAssets = JSON.parse(
+  await fs.readFile("src/data/product-studio.json", "utf8"),
+);
 const productPath = (id) => `/products/${byId(id).slug}`;
 const report = {
   routes: [],
@@ -171,13 +174,19 @@ try {
             images.map((image) => image.getAttribute("src")),
           );
         assert.ok(
-          collections[0].includes(encodeURIComponent(byId("3112").images[0])),
+          collections[0].includes(
+            encodeURIComponent(studioAssets["3112"].source),
+          ),
         );
         assert.ok(
-          collections[1].includes(encodeURIComponent(byId("3678").images[0])),
+          collections[1].includes(
+            encodeURIComponent(studioAssets["3678"].source),
+          ),
         );
         assert.ok(
-          collections[3].includes(encodeURIComponent(byId("3713").images[0])),
+          collections[3].includes(
+            encodeURIComponent(studioAssets["3713"].source),
+          ),
         );
         assert.equal(await page.locator(".hero-indicators").count(), 0);
       }
@@ -255,7 +264,7 @@ try {
       .click();
     await page
       .locator(".purchase-actions")
-      .getByRole("button", { name: /Add .* to cart/ })
+      .getByRole("button", { name: /^Add to Cart:/ })
       .click();
     await page.getByRole("button", { name: "Close dialog" }).click();
     await visit("/cart");

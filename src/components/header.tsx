@@ -58,13 +58,18 @@ export function Header() {
   }, [menu]);
   return (
     <>
-      <div className={`announcement ${home ? "announcement--light" : ""}`}>
+      <div
+        className={`announcement ${home ? "announcement--light" : ""}`}
+        role="region"
+        aria-label="Shopping benefits"
+      >
         <div className="container">
           <span>
             <Flower2 size={18} aria-hidden="true" /> Authentic handcrafted art
           </span>
           <Link href="/shipping-policy">
-            <Truck size={18} aria-hidden="true" /> Free shipping &amp; 7-day easy returns
+            <Truck size={18} aria-hidden="true" /> Free shipping &amp; 7-day
+            easy returns
           </Link>
           <span>
             <Headphones size={18} aria-hidden="true" /> Personal assistance

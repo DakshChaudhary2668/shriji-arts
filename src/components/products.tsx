@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ProductPhoto } from "./product-photo";
 import Link from "next/link";
 import type { Product } from "@/types/commerce";
 import { formatMoney } from "@/lib/commerce";
@@ -20,11 +20,8 @@ export function ProductCard({
           tabIndex={-1}
           aria-hidden="true"
         >
-          <Image
-            src={product.images[0]}
-            quality={90}
-            alt={product.shortName}
-            fill
+          <ProductPhoto
+            product={product}
             sizes="(max-width: 700px) 46vw, (max-width: 1100px) 27vw, 23vw"
           />
         </Link>
@@ -44,10 +41,13 @@ export function ProductCard({
 }
 export function ProductGrid({ items }: { items: Product[] }) {
   return (
-    <div className="product-grid">
-      {items.map((p) => (
-        <ProductCard product={p} key={p.id} />
-      ))}
-    </div>
+    <>
+      <h2 className="sr-only">Products</h2>
+      <div className="product-grid">
+        {items.map((p) => (
+          <ProductCard product={p} key={p.id} />
+        ))}
+      </div>
+    </>
   );
 }

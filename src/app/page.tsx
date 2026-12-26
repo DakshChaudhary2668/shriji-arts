@@ -6,6 +6,7 @@ import { collections, bestsellerIds } from "@/data/catalogue";
 import { catalogueService } from "@/lib/api/catalogue";
 import { ButtonLink } from "@/components/ui";
 import { ProductCard } from "@/components/products";
+import { ProductPhoto } from "@/components/product-photo";
 import { ProductCarousel } from "@/components/carousel";
 import { Newsletter } from "@/components/newsletter";
 import { EditorialMotion } from "@/components/editorial-motion";
@@ -37,13 +38,22 @@ export default async function Home() {
               <div
                 className={`collection-card-media ${c.productPhoto ? "collection-card-media--product" : ""}`}
               >
-                <Image
-                  src={c.image}
-                  quality={c.productPhoto ? 90 : 75}
-                  fill
-                  sizes="(max-width: 1000px) 45vw, 23vw"
-                  alt={c.imageAlt}
-                />
+                {c.productId ? (
+                  <ProductPhoto
+                    product={products.find(
+                      (product) => product.id === c.productId,
+                    )!}
+                    sizes="(max-width: 1000px) 45vw, 23vw"
+                  />
+                ) : (
+                  <Image
+                    src={c.image}
+                    quality={c.productPhoto ? 90 : 75}
+                    fill
+                    sizes="(max-width: 1000px) 45vw, 23vw"
+                    alt={c.imageAlt}
+                  />
+                )}
               </div>
               <div className="collection-card-caption">
                 <h3>{c.name}</h3>

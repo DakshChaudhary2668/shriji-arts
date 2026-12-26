@@ -54,8 +54,8 @@ export function AddToCartButton({
       className={`button add-to-cart ${compact ? "add-to-cart--compact" : ""}`}
       aria-label={
         added
-          ? `${product.shortName} added to bag`
-          : `Add ${product.shortName} to cart`
+          ? `Added: ${product.shortName}`
+          : `Add to Cart: ${product.shortName}`
       }
       disabled={!product.available}
       onClick={() => {

@@ -23,6 +23,7 @@ export const collections = [
     image: collectionPhoto("3112"),
     imageAlt: "Original white marble-dust Lakshmi Mata idol from Shriji Art",
     productPhoto: true,
+    productId: "3112",
   },
   {
     slug: "home-decor",
@@ -31,6 +32,7 @@ export const collections = [
     image: collectionPhoto("3678"),
     imageAlt: "Original Seven Running Horses figurine from Shriji Art",
     productPhoto: true,
+    productId: "3678",
   },
   {
     slug: "gifting",
@@ -48,6 +50,7 @@ export const collections = [
     imageAlt:
       "Original Ashirwad Orange Hanuman Ji dashboard idol from Shriji Art",
     productPhoto: true,
+    productId: "3713",
   },
   {
     slug: "hanuman",

@@ -188,11 +188,16 @@ try {
       await option.evaluate((el) => getComputedStyle(el).outlineStyle),
       "solid",
     );
-    assert.equal(await option.locator("img").getAttribute("alt"), "");
+    assert.equal(
+      await option.locator(".choice-photo").getAttribute("aria-hidden"),
+      "true",
+    );
     await page.getByRole("button", { name: "Next image", exact: true }).click();
     assert.match(
       await page.locator(".gallery-pagination").innerText(),
-      /2 \/ 5/,
+      new RegExp(
+        `2 / ${products.find((product) => product.id === "3817").images.length + 1}`,
+      ),
     );
     await page
       .getByRole("button", { name: "Open fullscreen product image" })
@@ -203,7 +208,7 @@ try {
       .click();
     await page
       .locator(".purchase-actions")
-      .getByRole("button", { name: "Add Royal Elephant to cart" })
+      .getByRole("button", { name: "Add to Cart: Royal Elephant" })
       .click();
     await page.getByRole("button", { name: "Close dialog" }).click();
     await visit(page, "/cart");

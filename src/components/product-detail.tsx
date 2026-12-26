@@ -18,6 +18,7 @@ import { track } from "@/lib/analytics";
 import { productChoices } from "@/data/product-options";
 import { purchasePromises, deliveryPromise } from "@/config/store";
 import { Dialog } from "./dialog";
+import { ProductPhoto, studioFor } from "./product-photo";
 import {
   QuantitySelector,
   AddToCartButton,
@@ -63,32 +64,49 @@ export function ProductGallery({
   product: Product;
   initialImage?: string;
 }) {
+  const studio = studioFor(product.id);
+  const images = studio ? [studio.source, ...product.images] : product.images;
   const [selected, setSelected] = useState(
-    Math.max(0, product.images.indexOf(initialImage || product.images[0])),
+    !initialImage || initialImage === product.images[0]
+      ? 0
+      : Math.max(0, images.indexOf(initialImage)),
   );
   const [zoom, setZoom] = useState(false);
   const start = useRef(0);
   function step(n: number) {
-    setSelected((i) => (i + n + product.images.length) % product.images.length);
+    setSelected((i) => (i + n + images.length) % images.length);
   }
   return (
     <div className="product-gallery">
       <div className="gallery-thumbs" aria-label="Product images">
-        {product.images.map((src, i) => (
+        {images.map((src, i) => (
           <button
             className={selected === i ? "selected" : ""}
-            key={src}
-            aria-label={`View ${product.shortName}, image ${i + 1}`}
+            key={`${src}-${i}`}
+            aria-label={
+              studio && i === 0
+                ? `View ${product.shortName}, studio presentation`
+                : `View ${product.shortName}, original photograph ${studio ? i : i + 1}`
+            }
+            title={
+              studio && i === 0
+                ? "Studio view"
+                : `Original photograph ${studio ? i : i + 1}`
+            }
             aria-pressed={selected === i}
             onClick={() => setSelected(i)}
           >
-            <Image
-              src={src}
-              quality={90}
-              alt={`${product.shortName}, angle ${i + 1}`}
-              width={100}
-              height={110}
-            />
+            {studio && i === 0 ? (
+              <ProductPhoto product={product} sizes="100px" />
+            ) : (
+              <Image
+                src={src}
+                quality={90}
+                alt={`${product.shortName}, angle ${i + 1}`}
+                width={100}
+                height={110}
+              />
+            )}
           </button>
         ))}
       </div>
@@ -102,15 +120,23 @@ export function ProductGallery({
           if (Math.abs(delta) > 45) step(delta < 0 ? 1 : -1);
         }}
       >
-        <Image
-          key={product.images[selected]}
-          src={product.images[selected]}
-          quality={90}
-          fill
-          alt={`${product.name}, view ${selected + 1}`}
-          sizes="(max-width: 800px) 100vw, 50vw"
-          priority
-        />
+        {studio && selected === 0 ? (
+          <ProductPhoto
+            product={product}
+            sizes="(max-width: 800px) 100vw, 50vw"
+            priority
+          />
+        ) : (
+          <Image
+            key={images[selected]}
+            src={images[selected]}
+            quality={90}
+            fill
+            alt={`${product.name}, view ${selected + 1}`}
+            sizes="(max-width: 800px) 100vw, 50vw"
+            priority
+          />
+        )}
         <button
           className="icon-button gallery-zoom"
           aria-label="Open fullscreen product image"
@@ -127,7 +153,7 @@ export function ProductGallery({
             <ArrowLeft size={18} />
           </button>
           <span aria-live="polite">
-            {selected + 1} / {product.images.length}
+            {selected + 1} / {images.length}
           </span>
           <button
             className="icon-button"
@@ -145,13 +171,17 @@ export function ProductGallery({
         wide
       >
         <div className="fullscreen-image">
-          <Image
-            src={product.images[selected]}
-            quality={90}
-            alt={product.name}
-            fill
-            sizes="90vw"
-          />
+          {studio && selected === 0 ? (
+            <ProductPhoto product={product} sizes="90vw" />
+          ) : (
+            <Image
+              src={images[selected]}
+              quality={90}
+              alt={product.name}
+              fill
+              sizes="90vw"
+            />
+          )}
         </div>
         <div className="row-center">
           <button className="button button--secondary" onClick={() => step(-1)}>
@@ -234,7 +264,9 @@ export function ProductPurchase({
                 aria-current={choice.id === product.id ? "page" : undefined}
                 scroll={false}
               >
-                <Image src={choice.images[0]} width={72} height={72} alt="" />
+                <span className="choice-photo" aria-hidden="true">
+                  <ProductPhoto product={choice} sizes="72px" />
+                </span>
                 <span>
                   {label}
                   <small>

@@ -244,7 +244,7 @@ try {
     const gallery = page.locator(".gallery-main");
     const w = await gallery.evaluate((el) => el.getBoundingClientRect().width);
     assert.ok(w > 330, `Mobile gallery shrunk to ${w}px`);
-    const before = await page.locator(".gallery-main>img").getAttribute("src");
+    const before = await page.locator(".gallery-pagination").innerText();
     await gallery.evaluate((el) => {
       for (const [type, clientX] of [
         ["touchstart", 280],
@@ -261,7 +261,7 @@ try {
       }
     });
     assert.notEqual(
-      await page.locator(".gallery-main>img").getAttribute("src"),
+      await page.locator(".gallery-pagination").innerText(),
       before,
     );
     await page
@@ -273,7 +273,7 @@ try {
     );
     await page
       .locator(".mobile-purchase")
-      .getByRole("button", { name: "Add Rising Horse to cart" })
+      .getByRole("button", { name: "Add to Cart: Rising Horse" })
       .click();
     await page.getByRole("dialog", { name: "Your bag (1)" }).waitFor();
     await page.keyboard.press("Escape");
