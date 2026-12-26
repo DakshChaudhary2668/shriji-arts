@@ -1,0 +1,3346 @@
+{
+  "fetchedAt": "2026-12-26T08:00:46.791647+00:00",
+  "endpoint": "https://shrijiart.com/wp-json/wp/v2/media?media_type=image&per_page=100",
+  "reportedTotal": 422,
+  "total": 417,
+  "pages": 5,
+  "assets": [
+    {
+      "id": 3990,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.26-PM.jpeg",
+      "path": "/images/products/original-3990.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3989,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.26-PM-1.jpeg",
+      "path": "/images/products/original-3989.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3988,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.26-PM-2.jpeg",
+      "path": "/images/products/original-3988.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3987,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.27-PM.jpeg",
+      "path": "/images/store/3987.jpeg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "320ef739dd637454102b9363e3b2ccf80604d0a4ce1f440428f4775ad96de428",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3986,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM.jpeg",
+      "path": "/images/products/original-3986.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3985,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-1.jpeg",
+      "path": "/images/products/original-3985.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3948,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.09-PM.jpeg",
+      "path": "/images/products/original-3948.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3947,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.08-PM.jpeg",
+      "path": "/images/products/original-3947.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3946,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.08-PM-2.jpeg",
+      "path": "/images/products/original-3946.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3945,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.08-PM-1.jpeg",
+      "path": "/images/products/original-3945.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3944,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.07-PM-2.jpeg",
+      "path": "/images/products/original-3944.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3943,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.07-PM-1.jpeg",
+      "path": "/images/products/original-3943.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3941,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM.jpeg",
+      "path": "/images/products/original-3941.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3940,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1.jpeg",
+      "path": "/images/products/original-3940.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3939,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.00-PM.jpeg",
+      "path": "/images/products/original-3939.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3938,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.00-PM-2.jpeg",
+      "path": "/images/products/original-3938.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3937,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.00-PM-1.jpeg",
+      "path": "/images/products/original-3937.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3936,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.07-PM.jpeg",
+      "path": "/images/products/original-3936.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3935,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.06-PM-1.jpeg",
+      "path": "/images/products/original-3935.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3934,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.05-PM.jpeg",
+      "path": "/images/products/original-3934.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3933,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.06-PM.jpeg",
+      "path": "/images/products/original-3933.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3931,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM.jpeg",
+      "path": "/images/products/original-3931.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3930,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-2.jpeg",
+      "path": "/images/products/original-3930.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3929,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-1.jpeg",
+      "path": "/images/products/original-3929.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3928,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.34-PM.jpeg",
+      "path": "/images/products/original-3928.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3927,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.34-PM-1.jpeg",
+      "path": "/images/products/original-3927.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3910,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/Untitled-design-2.png",
+      "path": "/images/products/original-3910.webp",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3893,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM.jpeg",
+      "path": "/images/products/original-3893.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3892,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1.jpeg",
+      "path": "/images/products/original-3892.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3891,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.11-PM.jpeg",
+      "path": "/images/products/original-3891.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3890,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.11-PM-2.jpeg",
+      "path": "/images/store/3890.jpeg",
+      "alt": "",
+      "width": 592,
+      "height": 1282,
+      "sha256": "d7f7f364449dc6f25994abcdddf1d25fada5298f734621b774905670836c8e4b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3889,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.11-PM-1.jpeg",
+      "path": "/images/products/original-3889.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3888,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.10-PM.jpeg",
+      "path": "/images/products/original-3888.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3873,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-12-at-9.27.08-PM.jpeg",
+      "path": "/images/products/original-3873.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3872,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.44-PM-1-1.jpeg",
+      "path": "/images/products/original-3872.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3869,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.32-PM.jpeg",
+      "path": "/images/products/original-3869.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3868,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.32-PM-1.jpeg",
+      "path": "/images/products/original-3868.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3867,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.31-PM.jpeg",
+      "path": "/images/products/original-3867.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3866,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.31-PM-1.jpeg",
+      "path": "/images/products/original-3866.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3865,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.25-PM.jpeg",
+      "path": "/images/products/original-3865.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3864,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.25-PM-1.jpeg",
+      "path": "/images/products/original-3864.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3863,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.25-PM-2.jpeg",
+      "path": "/images/products/original-3863.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3862,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.26-PM.jpeg",
+      "path": "/images/products/original-3862.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3861,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.24-PM.jpeg",
+      "path": "/images/products/original-3861.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3860,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.45-PM.jpeg",
+      "path": "/images/products/original-3860.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3859,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.45-PM-1.jpeg",
+      "path": "/images/products/original-3859.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3858,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.44-PM.jpeg",
+      "path": "/images/store/3858.jpeg",
+      "alt": "",
+      "width": 1208,
+      "height": 1601,
+      "sha256": "2924e9154e9f5ccbcd7ad3ceb6e043c43ada66be299835ba4bfa101e9b6dc9da",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3857,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.44-PM-1.jpeg",
+      "path": "/images/products/original-3857.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3828,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.57-PM-1.jpeg",
+      "path": "/images/store/3828.jpeg",
+      "alt": "",
+      "width": 1135,
+      "height": 1130,
+      "sha256": "a3346cfc4d0b32696e090bff20fbd1e746c5feba18f51764b43ab414c155bd04",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3827,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.57-PM-2.jpeg",
+      "path": "/images/products/original-3827.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3826,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.58-PM.jpeg",
+      "path": "/images/products/original-3826.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3825,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.58-PM-1.jpeg",
+      "path": "/images/products/original-3825.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3824,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.59-PM.jpeg",
+      "path": "/images/products/original-3824.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3822,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.55-PM-1.jpeg",
+      "path": "/images/products/original-3822.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3821,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM.jpeg",
+      "path": "/images/products/original-3821.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3820,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-2.jpeg",
+      "path": "/images/products/original-3820.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3819,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.57-PM.jpeg",
+      "path": "/images/products/original-3819.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3818,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM.jpeg",
+      "path": "/images/products/original-3818.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3816,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-09-08-at-1.54.11-PM.jpeg",
+      "path": "/images/products/original-3816.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3815,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-09-08-at-1.54.12-PM.jpeg",
+      "path": "/images/products/original-3815.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3814,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-09-08-at-1.54.12-PM-1.jpeg",
+      "path": "/images/products/original-3814.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3813,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-09-08-at-1.54.12-PM-2.jpeg",
+      "path": "/images/products/original-3813.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3812,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.46-PM-2-1.jpeg",
+      "path": "/images/products/original-3812.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3811,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.46-PM-2.jpeg",
+      "path": "/images/store/3811.jpeg",
+      "alt": "",
+      "width": 1277,
+      "height": 1231,
+      "sha256": "9ed84ab1bd344781db6a96adfe97819b7ec36045cd3ce65d0711b3a801cc969f",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3810,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.48-PM-3.jpeg",
+      "path": "/images/products/original-3810.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3809,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.48-PM-4.jpeg",
+      "path": "/images/products/original-3809.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3804,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.45-PM.jpeg",
+      "path": "/images/products/original-3804.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3803,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-1.59.46-PM-1.jpeg",
+      "path": "/images/products/original-3803.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3799,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-1.59.52-PM-1.jpeg",
+      "path": "/images/products/original-3799.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3798,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-1.59.52-PM.jpeg",
+      "path": "/images/products/original-3798.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3795,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.50-PM.jpeg",
+      "path": "/images/products/original-3795.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3794,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.50-PM-1.jpeg",
+      "path": "/images/products/original-3794.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3793,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.51-PM.jpeg",
+      "path": "/images/products/original-3793.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3792,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.48-PM-2.jpeg",
+      "path": "/images/products/original-3792.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3791,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.49-PM.jpeg",
+      "path": "/images/products/original-3791.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3790,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-07-at-1.59.49-PM-1.jpeg",
+      "path": "/images/products/original-3790.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3765,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/seven-horse.png",
+      "path": "/images/products/original-3765.webp",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3764,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/deer-new-set.png",
+      "path": "/images/products/original-3764.webp",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3746,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/07/cropped-logo-small.png",
+      "path": "/images/store/3746.png",
+      "alt": "handicraft whole seller",
+      "width": 512,
+      "height": 512,
+      "sha256": "b26bb86bce4858516f17a25f50ce6574caebfa6d9087ac45ef45820145284efd",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3745,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/07/logo-small.png",
+      "path": "/images/store/3745.png",
+      "alt": "handicraft whole seller",
+      "width": 724,
+      "height": 891,
+      "sha256": "c1ae05e9ce700b2f364b366a3bf4d407f5aa8480d1789e953a31b36a5e38ed18",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3718,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/07/Eminent-Hanuman-Ji-Murti-Blessing-with-Lord-Balaji-Bajrangbali-Sankat-Mochan-Bhagwan-Idol-for-Temple-Car-Dashboard-Home-Decor-Statue-Gift-HanumanMurti-Ashirwad-Orange-Hanuman-Ji-1.png",
+      "path": "/images/products/original-3718.webp",
+      "role": "product original",
+      "alt": "Click to see full view Eminent Hanuman Ji Murti Blessing with Lord Balaji Bajrangbali Sankat Mochan Bhagwan Idol for Temple Car Dashboard Home Decor Statue Gift Hanuman(Murti) (Ashirwad Orange Hanuman Ji)"
+    },
+    {
+      "id": 3717,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/07/Eminent-Hanuman-Ji-Murti-Blessing-with-Lord-Balaji-Bajrangbali-Sankat-Mochan-Bhagwan-Idol-for-Temple-Car-Dashboard-Home-Decor-Statue-Gift-HanumanMurti-Ashirwad-Orange-Hanuman-Ji-2-1.png",
+      "path": "/images/products/original-3717.webp",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3716,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/07/Eminent-Hanuman-Ji-Murti-Blessing-with-Lord-Balaji-Bajrangbali-Sankat-Mochan-Bhagwan-Idol-for-Temple-Car-Dashboard-Home-Decor-Statue-Gift-HanumanMurti-Ashirwad-Orange-Hanuman-Ji-3.png",
+      "path": "/images/products/original-3716.webp",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3715,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/07/Eminent-Hanuman-Ji-Murti-Blessing-with-Lord-Balaji-Bajrangbali-Sankat-Mochan-Bhagwan-Idol-for-Temple-Car-Dashboard-Home-Decor-Statue-Gift-HanumanMurti-Ashirwad-Orange-Hanuman-Ji-4.png",
+      "path": "/images/products/original-3715.webp",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3714,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/07/Eminent-Hanuman-Ji-Murti-Blessing-with-Lord-Balaji-Bajrangbali-Sankat-Mochan-Bhagwan-Idol-for-Temple-Car-Dashboard-Home-Decor-Statue-Gift-HanumanMurti-Ashirwad-Orange-Hanuman-Ji-2.png",
+      "path": "/images/products/original-3714.webp",
+      "role": "product original",
+      "alt": "Click to see full view Eminent Hanuman Ji Murti Blessing with Lord Balaji Bajrangbali Sankat Mochan Bhagwan Idol for Temple Car Dashboard Home Decor Statue Gift Hanuman(Murti) (Ashirwad Orange Hanuman Ji)"
+    },
+    {
+      "id": 3697,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-24-at-4.29.54-PM.jpeg",
+      "path": "/images/products/original-3697.jpeg",
+      "role": "product original",
+      "alt": "ELEGANT DESIGN: Set of 2 decorative reindeer figurines featuring a sophisticated black finish with luxurious golden accents and ornate floral embellishments, perfect for adding a touch of elegance to any space PREMIUM QUALITY: Crafted from high-quality resin material ensuring durability and long-lasting beauty, these Barahsingha deer sculptures showcase intricate detailing on the antlers and body PERFECT DIMENSIONS: Standing figurine measures 28 cm height x 16 cm length x 5 cm width, whilst the sitting figurine measures 19 cm height x 15 cm length x 4 cm width, ideal for tabletop display VERSATILE DECOR: Suitable for enhancing the aesthetic appeal of living rooms, office desks, mantels, shelves, or as a centrepiece for special occasions and festive celebrations READY TO DISPLAY: Comes as a complete pair with one standing and one sitting deer figurine, featuring detailed golden-tipped antlers and decorative chain accents for an opulent look"
+    },
+    {
+      "id": 3696,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-24-at-4.29.54-PM-2.jpeg",
+      "path": "/images/products/original-3696.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3695,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-24-at-4.29.54-PM-1.jpeg",
+      "path": "/images/products/original-3695.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3694,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/peacock-4.webp",
+      "path": "/images/store/3694.webp",
+      "alt": "peacock |Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3364ba20b543ac3399dc7b2b4cf7c9310846387c794e3983dcc364e4e30d0940",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3693,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/peacock-3.webp",
+      "path": "/images/store/3693.webp",
+      "alt": "peacock |Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "23bb8b98e23d80e5ddb051748542a4def1178829e15d5c7e8d803595cde735cd",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3692,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/peacock-2.webp",
+      "path": "/images/store/3692.webp",
+      "alt": "peacock |Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "13e790e63b1bc047f4e2dc44254b0ee451c6c2144400e9bf7dcee47234424919",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3691,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/peacock.webp",
+      "path": "/images/store/3691.webp",
+      "alt": "Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "47ad712699fbf2c2b9c555195cf2cf6e9622d6eb05f539485bd35bbd15495b5b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3690,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-24-at-4.56.44-PM.jpeg",
+      "path": "/images/products/original-3690.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3689,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-24-at-4.47.44-PM.jpeg",
+      "path": "/images/products/original-3689.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3688,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-24-at-4.44.53-PM.jpeg",
+      "path": "/images/products/original-3688.jpeg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3687,
+      "source": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-24-at-4.44.53-PM-1.jpeg",
+      "path": "/images/products/original-3687.jpeg",
+      "role": "product original",
+      "alt": "Premium Resin Seven Running Horses Figurine – 10 Inch Running Horses Symbol for Progress, Career Growth & Good Fortune"
+    },
+    {
+      "id": 3666,
+      "source": "https://shrijiart.com/wp-content/uploads/woocommerce-placeholder.webp",
+      "path": "/images/store/3666.webp",
+      "alt": "",
+      "width": 1200,
+      "height": 1200,
+      "sha256": "019e9beec61c9ee5b6009335c7846816452e1e3b420d2bb9e50327681dfade19",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3656,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Khatu-Shyam-Ji-Idol-2.jpg",
+      "path": "/images/products/original-3656.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3655,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Khatu-Shyam-Ji-Idol-3.jpg",
+      "path": "/images/products/original-3655.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3654,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Khatu-Shyam-Ji-Idol-4.jpg",
+      "path": "/images/products/original-3654.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3653,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Khatu-Shyam-Ji-Idol-5.jpg",
+      "path": "/images/products/original-3653.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3652,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Khatu-Shyam-Ji-Idol.jpg",
+      "path": "/images/products/original-3652.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3649,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Ganesh-Ji-and-Lakshmi-Ji-Idol-2.jpg",
+      "path": "/images/store/3649.jpg",
+      "alt": "",
+      "width": 1500,
+      "height": 1500,
+      "sha256": "c0c97adefe2f00abff16dd23d7499ee99df123610e52b0722cd88a19ba418b04",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3648,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Ganesh-Ji-and-Lakshmi-Ji-Idol-3.jpg",
+      "path": "/images/store/3648.jpg",
+      "alt": "",
+      "width": 1500,
+      "height": 1500,
+      "sha256": "1dc36a699149a38e3a1883f1c7f6828f6673607a0c269d76bda2a5b9571c32aa",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3647,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Ganesh-Ji-and-Lakshmi-Ji-Idol-4.jpg",
+      "path": "/images/store/3647.jpg",
+      "alt": "",
+      "width": 1500,
+      "height": 1500,
+      "sha256": "202de80134343543aa846b4df20f9d0c59970884fec21d43daf029fc6a17020b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3646,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Ganesh-Ji-and-Lakshmi-Ji-Idol.jpg",
+      "path": "/images/store/3646.jpg",
+      "alt": "",
+      "width": 1500,
+      "height": 1500,
+      "sha256": "dace82a54c77d5bc84090ab492dd0792ae1cba770032702d4d26f4a440607567",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3644,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image15.jpg",
+      "path": "/images/store/3644.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "92adbe1e9995837152e8b7040f9f23d92af9408a73c504370513fd861884a644",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3643,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image16.jpg",
+      "path": "/images/store/3643.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "cc13ec00a1a231c26984dc32f4ba916b2a6baee9dbfd31d7bf46d988bf6f3627",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3642,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image17.jpg",
+      "path": "/images/store/3642.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "3e339768be329b2784eca2c984d6bdcf4d0d0928295b4c4ab14002a4709b3687",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3641,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image18.jpg",
+      "path": "/images/store/3641.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "9b2024fd44950c6d2a3612930f45473203d72b2b3fc47768366762ae48148185",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3640,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image14.jpg",
+      "path": "/images/store/3640.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "7c937aae11bbb36cbcbefcd803d4f95d7c5870e9044d35fe7ef09c5a87023a4b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3638,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image9-1.jpg",
+      "path": "/images/products/original-3638.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3637,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image10-1.jpg",
+      "path": "/images/products/original-3637.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3636,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image11-1.jpg",
+      "path": "/images/products/original-3636.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3635,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image12-1.jpg",
+      "path": "/images/products/original-3635.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3634,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image13-1.jpg",
+      "path": "/images/products/original-3634.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3633,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image8-1.jpg",
+      "path": "/images/products/original-3633.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3631,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image2-1.jpg",
+      "path": "/images/products/original-3631.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3630,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image3-1.jpg",
+      "path": "/images/products/original-3630.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3629,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image4-1.jpg",
+      "path": "/images/products/original-3629.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3628,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image5-1.jpg",
+      "path": "/images/products/original-3628.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3627,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image6-1.jpg",
+      "path": "/images/products/original-3627.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3622,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Lakshmi-Ganesh-Murti-Idol.jpg",
+      "path": "/images/store/3622.jpg",
+      "alt": "",
+      "width": 500,
+      "height": 500,
+      "sha256": "f3b108b3dfdde0717b630cb820f240b4bb6303341655ff64fce374d721783104",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3621,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Lakshmi-Ganesh-Murti-Idol-2.jpg",
+      "path": "/images/store/3621.jpg",
+      "alt": "",
+      "width": 500,
+      "height": 500,
+      "sha256": "cc9ab0c99b19c3f7f70193ae8448e42e4ae78126073fb673a0aaf3d450c14fcb",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3620,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Lakshmi-Ganesh-Murti-Idol-3.jpg",
+      "path": "/images/store/3620.jpg",
+      "alt": "",
+      "width": 500,
+      "height": 500,
+      "sha256": "4b944a9c67709e3de80134f66e800006190616e3ccf80ed4c11ca2ad1b9a4a29",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3619,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Lakshmi-Ganesh-Murti-Idol-4.jpg",
+      "path": "/images/store/3619.jpg",
+      "alt": "",
+      "width": 500,
+      "height": 500,
+      "sha256": "31cabb3fb12a3f915f42ae9fb84234d78b09720480dee2ad67a23c7839203ee0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3618,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Lakshmi-Ganesh-Murti-Idol-5.jpg",
+      "path": "/images/store/3618.jpg",
+      "alt": "",
+      "width": 500,
+      "height": 500,
+      "sha256": "661154378e14f9134960c73285853f6c035090c72ce6d554a4daff3bac0ef6b0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3615,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Divine-Khatu-Shyam-Ji-2.jpg",
+      "path": "/images/products/original-3615.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3614,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Divine-Khatu-Shyam-Ji-3.jpg",
+      "path": "/images/products/original-3614.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3613,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Divine-Khatu-Shyam-Ji-4.jpg",
+      "path": "/images/products/original-3613.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3612,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Divine-Khatu-Shyam-Ji-5.jpg",
+      "path": "/images/products/original-3612.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3611,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Divine-Khatu-Shyam-Ji.jpg",
+      "path": "/images/products/original-3611.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3489,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner6-scaled.jpg",
+      "path": "/images/store/3489.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1011,
+      "sha256": "b3f1af161e41fb8b0401f7e1cfb3d15ee7f2c19006a9b79235855baac249f504",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3488,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner7-scaled.jpg",
+      "path": "/images/store/3488.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1011,
+      "sha256": "92b0e1ba159149991e2fe7f2dff4e7737dc50cc6eab8d001820a2c07751a374b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3487,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner8-scaled.jpg",
+      "path": "/images/store/3487.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1011,
+      "sha256": "1c205326e47face2bfa5d824b4847e299fd92179fbfa4ff428245ab0753a72af",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3486,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-13.png",
+      "path": "/images/store/3486.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3482,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-10.png",
+      "path": "/images/store/3482.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3483,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-11.png",
+      "path": "/images/store/3483.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3484,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-12.png",
+      "path": "/images/store/3484.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3485,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/summer.jpg",
+      "path": "/images/store/3485.jpg",
+      "alt": "",
+      "width": 2500,
+      "height": 1263,
+      "sha256": "66b6577f703a1ad82c45357bb859fd34efff81911c08c614a750a1d0d6dd9136",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3481,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-9.png",
+      "path": "/images/store/3481.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3478,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/home1-2.jpg",
+      "path": "/images/store/3478.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 967,
+      "sha256": "95cde3371782f7cdfc1a6e167eeefafbdab7f3c403d494f6b7944f0d770734ce",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3479,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/pic-1-1.jpg",
+      "path": "/images/store/3479.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 967,
+      "sha256": "4528baae9d5320529953bdc8d7421fa38febc3cfb72f3ed38b483f9afc98ad3c",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3480,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-8.png",
+      "path": "/images/store/3480.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3473,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/pic-2.jpg",
+      "path": "/images/store/3473.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 1280,
+      "sha256": "e9f629b3d13bbcdcd23c0f6f06e30050901be48701a328caea34ff26a4f7c229",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3474,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/pic-1.jpg",
+      "path": "/images/store/3474.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 1255,
+      "sha256": "dc64692bda175591ef413064b8161f92147a45cf3875ed4c2e7b12ca9f3dd605",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3475,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-6.png",
+      "path": "/images/store/3475.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3476,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-7.png",
+      "path": "/images/store/3476.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3465,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner3-scaled.jpg",
+      "path": "/images/store/3465.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1011,
+      "sha256": "aa5e97be9aace48a8260de9491fd08278606c05faa5db99a8e0de1a3633ff69d",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3464,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner4-scaled.jpg",
+      "path": "/images/store/3464.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1011,
+      "sha256": "e000b043a9e50a7c5a94225464a04cb824ef9c11c2dd37615b59b13e0724d973",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3463,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner5-scaled.jpg",
+      "path": "/images/store/3463.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1011,
+      "sha256": "e5e3e1f865950a89472b561332b998baa8ced2d0abaca650adb4ebe1297ca004",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3462,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner-scaled.jpg",
+      "path": "/images/store/3462.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1280,
+      "sha256": "027ca9b9802d8c8d3ec9a6b551923cdfa88090daa5cdbc71c48742acc29822c9",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3461,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner1-scaled.jpg",
+      "path": "/images/store/3461.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1280,
+      "sha256": "6e3636d7fc5242d4c49bada713916480f2cb460f593ebf426ca80074c9ffe50f",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3460,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Banner2-scaled.jpg",
+      "path": "/images/store/3460.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1280,
+      "sha256": "48103ed29feb6834952e29cd23f419e36865594086ae84629995f78e7354155f",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3433,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product2-scaled.jpg",
+      "path": "/images/products/original-3433.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3432,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product1-scaled.jpg",
+      "path": "/images/products/original-3432.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3431,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product11-1-scaled.jpg",
+      "path": "/images/products/original-3431.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3430,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product6-1-scaled.jpg",
+      "path": "/images/products/original-3430.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3428,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product16-scaled.jpg",
+      "path": "/images/products/original-3428.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3427,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product15-scaled.jpg",
+      "path": "/images/products/original-3427.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3426,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product14-scaled.jpg",
+      "path": "/images/products/original-3426.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3425,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product13-scaled.jpg",
+      "path": "/images/products/original-3425.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3424,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product12-scaled.jpg",
+      "path": "/images/products/original-3424.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3423,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product11-scaled.jpg",
+      "path": "/images/products/original-3423.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3422,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product10-scaled.jpg",
+      "path": "/images/products/original-3422.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3420,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product5-scaled.jpg",
+      "path": "/images/products/original-3420.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3419,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product4-scaled.jpg",
+      "path": "/images/products/original-3419.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3418,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product31-scaled.jpg",
+      "path": "/images/products/original-3418.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3417,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product7-scaled.jpg",
+      "path": "/images/products/original-3417.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3416,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product6-scaled.jpg",
+      "path": "/images/products/original-3416.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3414,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product21-scaled.jpg",
+      "path": "/images/store/3414.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "566afed4f6afd28b4ac0cdf695f4db86dac5e366eb6daf682c9b070be23fa5d0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3413,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product20-scaled.jpg",
+      "path": "/images/products/original-3413.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3412,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product19-scaled.jpg",
+      "path": "/images/products/original-3412.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3411,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product18-scaled.jpg",
+      "path": "/images/products/original-3411.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3410,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product17-scaled.jpg",
+      "path": "/images/products/original-3410.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3408,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/201.jpg",
+      "path": "/images/products/original-3408.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3407,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/200.jpg",
+      "path": "/images/products/original-3407.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3406,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/199.jpg",
+      "path": "/images/products/original-3406.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3405,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/198.jpg",
+      "path": "/images/products/original-3405.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3404,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/197.jpg",
+      "path": "/images/products/original-3404.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3403,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/196.jpg",
+      "path": "/images/products/original-3403.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3402,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/195.jpg",
+      "path": "/images/products/original-3402.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3400,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/192.jpg",
+      "path": "/images/products/original-3400.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3399,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/191.jpg",
+      "path": "/images/products/original-3399.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3398,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/190.jpg",
+      "path": "/images/products/original-3398.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3397,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/189.jpg",
+      "path": "/images/products/original-3397.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3396,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/188.jpg",
+      "path": "/images/products/original-3396.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3395,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/187.jpg",
+      "path": "/images/products/original-3395.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3394,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/193.jpg",
+      "path": "/images/products/original-3394.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3392,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/181.jpg",
+      "path": "/images/products/original-3392.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3391,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/180.jpg",
+      "path": "/images/products/original-3391.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3390,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/179.jpg",
+      "path": "/images/products/original-3390.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3389,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/185.jpg",
+      "path": "/images/products/original-3389.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3388,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/184.jpg",
+      "path": "/images/products/original-3388.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3387,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/183.jpg",
+      "path": "/images/products/original-3387.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3386,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/182.jpg",
+      "path": "/images/products/original-3386.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3384,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/171.jpg",
+      "path": "/images/products/original-3384.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3383,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/177.jpg",
+      "path": "/images/products/original-3383.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3382,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/176.jpg",
+      "path": "/images/products/original-3382.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3381,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/175.jpg",
+      "path": "/images/products/original-3381.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3380,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/174.jpg",
+      "path": "/images/products/original-3380.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3379,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/173.jpg",
+      "path": "/images/products/original-3379.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3378,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/172.jpg",
+      "path": "/images/products/original-3378.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3376,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/168.jpg",
+      "path": "/images/products/original-3376.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3375,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/167.jpg",
+      "path": "/images/products/original-3375.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3374,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/166.jpg",
+      "path": "/images/products/original-3374.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3373,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/165.jpg",
+      "path": "/images/products/original-3373.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3372,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/164.jpg",
+      "path": "/images/products/original-3372.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3371,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/163.jpg",
+      "path": "/images/products/original-3371.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3370,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/169-1.jpg",
+      "path": "/images/products/original-3370.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3368,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/161.jpg",
+      "path": "/images/products/original-3368.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3367,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/160.jpg",
+      "path": "/images/products/original-3367.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3366,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/159.jpg",
+      "path": "/images/products/original-3366.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3365,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/158.jpg",
+      "path": "/images/products/original-3365.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3364,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/157.jpg",
+      "path": "/images/products/original-3364.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3363,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/156.jpg",
+      "path": "/images/products/original-3363.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3362,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/155.jpg",
+      "path": "/images/products/original-3362.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3360,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/148.jpg",
+      "path": "/images/products/original-3360.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3359,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/153.jpg",
+      "path": "/images/products/original-3359.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3358,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/152.jpg",
+      "path": "/images/products/original-3358.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3357,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/150.jpg",
+      "path": "/images/products/original-3357.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3354,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/146.jpg",
+      "path": "/images/products/original-3354.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3353,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/145.jpg",
+      "path": "/images/products/original-3353.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3352,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/144.jpg",
+      "path": "/images/products/original-3352.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3351,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/143.jpg",
+      "path": "/images/products/original-3351.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3350,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/142.jpg",
+      "path": "/images/products/original-3350.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3339,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image.jpg",
+      "path": "/images/products/original-3339.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3338,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image1.jpg",
+      "path": "/images/products/original-3338.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3337,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image2.jpg",
+      "path": "/images/products/original-3337.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3336,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image3.jpg",
+      "path": "/images/products/original-3336.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3335,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image4.jpg",
+      "path": "/images/products/original-3335.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3334,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image5.jpg",
+      "path": "/images/products/original-3334.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3333,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image6.jpg",
+      "path": "/images/products/original-3333.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3332,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image7.jpg",
+      "path": "/images/products/original-3332.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3331,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image8.jpg",
+      "path": "/images/products/original-3331.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3330,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image9.jpg",
+      "path": "/images/products/original-3330.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3329,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image10.jpg",
+      "path": "/images/store/3329.jpg",
+      "alt": "",
+      "width": 2430,
+      "height": 2430,
+      "sha256": "8117eb5428e113ebb40cc7b0d2c5bd4fd5ba9e04db1c5252987362a99635fc16",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3328,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image11.jpg",
+      "path": "/images/products/original-3328.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3327,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image12.jpg",
+      "path": "/images/products/original-3327.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3326,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image13.jpg",
+      "path": "/images/products/original-3326.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3293,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/76.jpg",
+      "path": "/images/products/original-3293.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3292,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/75.jpg",
+      "path": "/images/products/original-3292.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3291,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/74.jpg",
+      "path": "/images/products/original-3291.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3290,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/73.jpg",
+      "path": "/images/products/original-3290.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3289,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/72.jpg",
+      "path": "/images/store/3289.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "d1ccec6d4647555b3344a87840f05a86638a26e6a1ed58910d4f4bfd16f1f5e2",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3288,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/77.jpg",
+      "path": "/images/products/original-3288.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3286,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/119.jpg",
+      "path": "/images/products/original-3286.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3285,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/125.jpg",
+      "path": "/images/products/original-3285.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3284,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/124.jpg",
+      "path": "/images/products/original-3284.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3283,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/123.jpg",
+      "path": "/images/products/original-3283.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3282,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/122.jpg",
+      "path": "/images/products/original-3282.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3281,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/121.jpg",
+      "path": "/images/products/original-3281.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3280,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/120.jpg",
+      "path": "/images/store/3280.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "87c8307699af8f2c05b4b8982b34eb9106d0cd85c5c58ece78e0aa86580d707e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3278,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/132.jpg",
+      "path": "/images/products/original-3278.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3277,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/131.jpg",
+      "path": "/images/products/original-3277.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3276,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/130.jpg",
+      "path": "/images/store/3276.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "290f9ffd225f97b3c18e49daa211304598f5c5c4d5a1f4e26051e2577369188b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3275,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/129.jpg",
+      "path": "/images/products/original-3275.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3274,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/128.jpg",
+      "path": "/images/products/original-3274.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3273,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/127.jpg",
+      "path": "/images/products/original-3273.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3271,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/62.jpg",
+      "path": "/images/products/original-3271.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3270,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/61.jpg",
+      "path": "/images/products/original-3270.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3269,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/60.jpg",
+      "path": "/images/products/original-3269.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3268,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/59.jpg",
+      "path": "/images/store/3268.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "413d8b7c11269e9e0b341da251d4285715d99136ab3ab94574c045b9fea7651f",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3267,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/58.jpg",
+      "path": "/images/products/original-3267.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3266,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/57.jpg",
+      "path": "/images/products/original-3266.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3265,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/63.jpg",
+      "path": "/images/products/original-3265.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3263,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/49.jpg",
+      "path": "/images/products/original-3263.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3262,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/55.jpg",
+      "path": "/images/products/original-3262.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3261,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/54.jpg",
+      "path": "/images/products/original-3261.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3260,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/53.jpg",
+      "path": "/images/store/3260.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "fcb9088ef3ab68d4ec3776a67399f1ffee7ad3f399679836adcef663ebb4e345",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3259,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/52.jpg",
+      "path": "/images/products/original-3259.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3258,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/51.jpg",
+      "path": "/images/products/original-3258.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3257,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/50.jpg",
+      "path": "/images/products/original-3257.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3255,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/14.jpg",
+      "path": "/images/products/original-3255.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3254,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/13.jpg",
+      "path": "/images/products/original-3254.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3253,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/12.jpg",
+      "path": "/images/products/original-3253.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3252,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/11.jpg",
+      "path": "/images/products/original-3252.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3251,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/10.jpg",
+      "path": "/images/products/original-3251.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3250,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/9.jpg",
+      "path": "/images/products/original-3250.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3249,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/15-1.jpg",
+      "path": "/images/store/3249.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "8187943c353c1bd6e8a96f6b935813db5b6a0853ee4a1d6f9a4e940263122d59",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3246,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/88.jpg",
+      "path": "/images/products/original-3246.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3245,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/93.jpg",
+      "path": "/images/products/original-3245.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3244,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/92.jpg",
+      "path": "/images/products/original-3244.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3243,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/91.jpg",
+      "path": "/images/products/original-3243.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3242,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/90.jpg",
+      "path": "/images/products/original-3242.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3241,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/89.jpg",
+      "path": "/images/products/original-3241.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3240,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/87.jpg",
+      "path": "/images/products/original-3240.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3230,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Concept2.jpg",
+      "path": "/images/store/3230.jpg",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "85c45b629107d5a2d4e82b27e5ade752385a18413d0789f90dfb4f18cd987ac4",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3231,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Concept1.jpg",
+      "path": "/images/store/3231.jpg",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "18d81355cd1fc7a7b751c22199873c24c7290f982bfec4abb41e96c0861de44d",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3228,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Concept4.jpg",
+      "path": "/images/store/3228.jpg",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "e4669e32dfc33d05016757f29da934ec392b5178a60afcb91e3f3c25821aac6c",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3229,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Concept3.jpg",
+      "path": "/images/store/3229.jpg",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "1afc6b6f9151f90a87641ce8c1058e5570b005be1550e6e4bdb365102cd61e4d",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3227,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.jpg",
+      "path": "/images/store/3227.jpg",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "c1fd9244c9221aad24f8bcc3bb6543425db73f410b2a073f2c88cfbf56dbd247",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3223,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.png",
+      "path": "/images/store/3223.png",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "86a715ebe99f120ef10e5d551b2fae8522b6a4772a96e93791f054d8d1b4a402",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3137,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/background-1.png",
+      "path": "/images/store/3137.png",
+      "alt": "",
+      "width": 1920,
+      "height": 721,
+      "sha256": "193d67677273b3cc7d4692ad5452a2eeecf9ee5050a11aa8e1f5f2ad36bd493e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3138,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-5.png",
+      "path": "/images/store/3138.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3132,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder.png",
+      "path": "/images/store/3132.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3133,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-1.png",
+      "path": "/images/store/3133.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3134,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-2.png",
+      "path": "/images/store/3134.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3135,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-3.png",
+      "path": "/images/store/3135.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3136,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/placeholder-4.png",
+      "path": "/images/store/3136.png",
+      "alt": "",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1a8352b9372452ab024b5dfd3c74cd8fac2c84e7ff152879f83949c4707fd87e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3120,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/117.jpg",
+      "path": "/images/products/original-3120.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3119,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/116.jpg",
+      "path": "/images/products/original-3119.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3118,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/115.jpg",
+      "path": "/images/products/original-3118.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3117,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/114.jpg",
+      "path": "/images/products/original-3117.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3116,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/113.jpg",
+      "path": "/images/products/original-3116.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3115,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/112.jpg",
+      "path": "/images/store/3115.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "70bf9a345d5074d5976df0945c1be81545d9ae66f2347dc252d88d4b2c39512b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3114,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/111.jpg",
+      "path": "/images/products/original-3114.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3111,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/108.jpg",
+      "path": "/images/store/3111.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "911710b3c68e55136f05a65c86275a295b63dc1db7bb0d88eddd36bab344e3a1",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3110,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/107.jpg",
+      "path": "/images/store/3110.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "0e9c3195c5d255cf56de88144a4a711067adb4560c60dadfedd030a5e1c782e0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3109,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/106.jpg",
+      "path": "/images/store/3109.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "751db5d35e906589391bb0f956311428322a9681903de85ad264c5a028e28317",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3108,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/105.jpg",
+      "path": "/images/store/3108.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "50630d640be9eaefe9642293098292b258d1314b5369cfcd0c84d1df5d714c6e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3107,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/104.jpg",
+      "path": "/images/store/3107.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "2f4e32d1eff0305f1a13c06bebd0ac987ab4c16d6c710c316f6b682b8ae4d93e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3106,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/103.jpg",
+      "path": "/images/store/3106.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "4ed4f7eac64ed548a6df70cdb4edf7362ff96efc29735d819c9b4af3c47de8d9",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3105,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/109.jpg",
+      "path": "/images/store/3105.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "ac2325234af23ffd2bbf58b4680895587fc5b453e7179f43aaff63fcbc7e9ea4",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3103,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/79.jpg",
+      "path": "/images/store/3103.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "2052aa2d386b90184fcd70e19feb8ed10ea6d9bd4592ea58aaeb4e335b17ce4c",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3102,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/85.jpg",
+      "path": "/images/products/original-3102.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3101,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/84.jpg",
+      "path": "/images/products/original-3101.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3100,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/83.jpg",
+      "path": "/images/products/original-3100.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3099,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/82.jpg",
+      "path": "/images/products/original-3099.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3098,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/81.jpg",
+      "path": "/images/products/original-3098.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3097,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/80.jpg",
+      "path": "/images/products/original-3097.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3086,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/18.jpg",
+      "path": "/images/products/original-3086.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3085,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/17.jpg",
+      "path": "/images/store/3085.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "3795ebb9d9b1ac27d6ca4dc42e86e6d806f66b6bdf3debabe4e2083aa547bcdf",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3084,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/23.jpg",
+      "path": "/images/products/original-3084.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3083,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/22.jpg",
+      "path": "/images/products/original-3083.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3082,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/21.jpg",
+      "path": "/images/products/original-3082.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3081,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/20.jpg",
+      "path": "/images/products/original-3081.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3080,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/19.jpg",
+      "path": "/images/products/original-3080.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3078,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/31.jpg",
+      "path": "/images/products/original-3078.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3077,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/30.jpg",
+      "path": "/images/products/original-3077.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3076,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/29.jpg",
+      "path": "/images/products/original-3076.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3075,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/28.jpg",
+      "path": "/images/products/original-3075.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3074,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/27.jpg",
+      "path": "/images/products/original-3074.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3073,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/26.jpg",
+      "path": "/images/products/original-3073.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3072,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/25-1.jpg",
+      "path": "/images/products/original-3072.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3070,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/47.jpg",
+      "path": "/images/products/original-3070.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3069,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/46.jpg",
+      "path": "/images/products/original-3069.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3068,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/45.jpg",
+      "path": "/images/products/original-3068.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3067,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/44.jpg",
+      "path": "/images/products/original-3067.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3066,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/43.jpg",
+      "path": "/images/products/original-3066.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3065,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/42.jpg",
+      "path": "/images/products/original-3065.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3064,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/41-1.jpg",
+      "path": "/images/store/3064.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "ebc30c09dc8c50f6e675461df8d3531caf5e037a67630dbacfc1d846b4d4fb77",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3062,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/38.jpg",
+      "path": "/images/products/original-3062.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3061,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/37.jpg",
+      "path": "/images/products/original-3061.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3060,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/36.jpg",
+      "path": "/images/products/original-3060.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3059,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/35.jpg",
+      "path": "/images/products/original-3059.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3058,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/34.jpg",
+      "path": "/images/products/original-3058.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3057,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/33.jpg",
+      "path": "/images/store/3057.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "9860b3a30309e24fd9bd4a0465972a34d076b14580479be7c6bdce2ce422538b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3056,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/39.jpg",
+      "path": "/images/products/original-3056.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3054,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/101.jpg",
+      "path": "/images/store/3054.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "370dbad76fc09b7933ea4776faf449545d4590da95feef48046a5a8a67e5683d",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3053,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/100.jpg",
+      "path": "/images/store/3053.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "caa79a4c539f91547c434879c2b1832e4f7f75184d8e3dbd4f2843c0e1acb01f",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3052,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/99.jpg",
+      "path": "/images/store/3052.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "71a9887840ed9a9378e30cbceb573a49ebf2b792d780e549629d9e009a73baf6",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3051,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/98.jpg",
+      "path": "/images/store/3051.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "f9e7c5e4536d589fe7cf31bef794302362b61b043805c38571b445f538caaaf9",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3050,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/97.jpg",
+      "path": "/images/store/3050.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "43820069c5fbf72e25b1ce7d7fd5bb314cf57635a9c2f62bbff4f99af87c3f75",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3049,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/96.jpg",
+      "path": "/images/store/3049.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "3e77178476e81b742c6fc84b4039252ed12e68ae8b9b447d1f062c6e05c2aeae",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3048,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/95.jpg",
+      "path": "/images/store/3048.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "a41aed69ef2dbae81bc50f52137afde269b2b943c8dee39d07b49ba24d52d682",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3045,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/68.jpg",
+      "path": "/images/store/3045.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "c586475ac1679e9801d283becda24bdcb3493050fa5a398537be2ba180eb3ade",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3044,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/67-1.jpg",
+      "path": "/images/products/original-3044.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3043,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/66.jpg",
+      "path": "/images/products/original-3043.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3042,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/65.jpg",
+      "path": "/images/products/original-3042.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3041,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/70.jpg",
+      "path": "/images/products/original-3041.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3040,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/69.jpg",
+      "path": "/images/products/original-3040.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3032,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/7.jpg",
+      "path": "/images/store/3032.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "89915812e3c43387baaa12df0fceb8797ce02cca8b4f854ec54bcfe25762e811",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3031,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/6.jpg",
+      "path": "/images/products/original-3031.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3030,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/5.jpg",
+      "path": "/images/store/3030.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "782a460984ad3b923380a74574be191d36cea268ff595485f93e10a5bfce5a4e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3029,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/4.jpg",
+      "path": "/images/products/original-3029.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3028,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/3.jpg",
+      "path": "/images/store/3028.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "771c940befcb53025655677be905ee56e259b32089b899d0c6038ee23ebed737",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 3027,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/2.jpg",
+      "path": "/images/products/original-3027.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3026,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/1.jpg",
+      "path": "/images/products/original-3026.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3004,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/139.jpg",
+      "path": "/images/products/original-3004.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3003,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/138.jpg",
+      "path": "/images/products/original-3003.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3002,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/137.jpg",
+      "path": "/images/products/original-3002.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3001,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/136.jpg",
+      "path": "/images/products/original-3001.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 3000,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/135.jpg",
+      "path": "/images/products/original-3000.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 2999,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/134.jpg",
+      "path": "/images/products/original-2999.jpg",
+      "role": "product original",
+      "alt": ""
+    },
+    {
+      "id": 2901,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/pic-5.jpg",
+      "path": "/images/store/2901.jpg",
+      "alt": "",
+      "width": 900,
+      "height": 395,
+      "sha256": "9f734fb5d23490da01a775b9d9702c6a5fe57b354b04da8f4cd6aa03b085b315",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2884,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Side-Banner-7.6x31-scaled.jpg",
+      "path": "/images/store/2884.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1011,
+      "sha256": "dc7c63e773937643c3a21191a9a0791ae85ae461fb3803742f8a96d2554f5a77",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2840,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/60.png",
+      "path": "/images/store/2840.png",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "sha256": "3caefd5640ce921de85b88a93636a4e7b7737fb0eb4fdc44b01f144be638e465",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2839,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/67.png",
+      "path": "/images/store/2839.png",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "sha256": "50d1e173d08ce1cb3d7fafeff438c5aecaf1600a1adf3fd37b595f7cfdf119ff",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2838,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/47.png",
+      "path": "/images/store/2838.png",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "sha256": "19140757bbeb41de76401d39764ea9d6ccde32468f9bab5ff078ee3973ee6fd0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2837,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/9.png",
+      "path": "/images/store/2837.png",
+      "alt": "",
+      "width": 64,
+      "height": 64,
+      "sha256": "26a07b4f1be781a58f5046c3bcc7f0810c7d0faafa7f99aca2853b98a868bcb0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2825,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/140.jpg",
+      "path": "/images/store/2825.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "04adf17a31570adaadee2f936691938380a34479573fc07008b5437403993163",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2824,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/67.jpg",
+      "path": "/images/store/2824.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "0be62c1030257226744fe13ff180b04d1de13ee4e3673c6919218d019dcf5167",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2823,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/41.jpg",
+      "path": "/images/store/2823.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "ebc30c09dc8c50f6e675461df8d3531caf5e037a67630dbacfc1d846b4d4fb77",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2822,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/25.jpg",
+      "path": "/images/store/2822.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "1c163941f649272a7d616870e49d4baa8492e0293f3a7f76ac58fe8e5ec603a9",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2821,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/15.jpg",
+      "path": "/images/store/2821.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "8187943c353c1bd6e8a96f6b935813db5b6a0853ee4a1d6f9a4e940263122d59",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2820,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/169.jpg",
+      "path": "/images/store/2820.jpg",
+      "alt": "",
+      "width": 1620,
+      "height": 1620,
+      "sha256": "b6bdd0b76a195305359dde24b43372a61ff83993d21ce418bcc61561603a3a75",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2805,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images4.png",
+      "path": "/images/store/2805.png",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "93a116e44f09975145bb0b92dfad7470d98c0d46dde49a7f92b9ad5700457c8c",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2804,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images5.png",
+      "path": "/images/store/2804.png",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "00a2e6f7d6cdc56c03dbd29a5253f23074a895453b7ab5eac763defd15cf4813",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2803,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images6.png",
+      "path": "/images/store/2803.png",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "2687ff19a1734a60d7e369ba0ff896c94fdc8ddb3794a1c49692629103215d18",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2802,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images7.png",
+      "path": "/images/store/2802.png",
+      "alt": "",
+      "width": 540,
+      "height": 540,
+      "sha256": "e9530dd47c0705b9d8e993c06bdde19c76476643d52a2254b4a37adff33b981a",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2774,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Art4.jpg",
+      "path": "/images/store/2774.jpg",
+      "alt": "",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "d8e33859fa0f95d4fb1c70b334a6b4e55787e706d27049b8bffdc56a16558c91",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2773,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Art5.jpg",
+      "path": "/images/store/2773.jpg",
+      "alt": "",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "0395256688b731d94e2a4867ba78a87fc018679daa8659da6e02146f1672a97f",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2772,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images.jpg",
+      "path": "/images/store/2772.jpg",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "1449c440cabb6dac519a75b6f3a1716131f0b9ef648a25d9bf303dbc8a97eea0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2771,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images1.jpg",
+      "path": "/images/store/2771.jpg",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "53654ac0133a083d317f2d4d43cd8111f81ae4278f84ecd1bc0afd60c5102556",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2763,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/pexels-cottonbro-4065170-scaled-1.jpg",
+      "path": "/images/store/2763.jpg",
+      "alt": "",
+      "width": 1643,
+      "height": 2560,
+      "sha256": "e980a5dafcd78a1df7471355f767bfcd223d76910464f42164e72928678df9fd",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2765,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/pexels-pixabay-97082-scaled-1.jpg",
+      "path": "/images/store/2765.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1707,
+      "sha256": "339053863d6027aabdede046777235cf7c105de973ba21632b9a51f93f790643",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2767,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/09/pexels-content-pixie-4103435-scaled-1.jpg",
+      "path": "/images/store/2767.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1707,
+      "sha256": "83886069adac577cabb1df0464f02a1953a8f1fc30eea346f765b9510b0da483",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2759,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/ShriJi-Art-Banner-scaled.jpg",
+      "path": "/images/store/2759.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1280,
+      "sha256": "8dc71bad276c0f5163ec01b50a03d3836501701b8f630b5ae1e5cfc6f1528234",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2757,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/Shri-Ji-Art-Banner-scaled.jpg",
+      "path": "/images/store/2757.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 1280,
+      "sha256": "5a25365bf6481d6596a5e5ae544af6fa21671d3768c4278c9f41549401fbe22d",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2753,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/three-vanilla-coated-cakes-apple-christmas-ornament-blue-1-scaled.jpg",
+      "path": "/images/store/2753.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "57a3c32727b0ea491fbc2988e645ca30e7b29749a4c64532484801810551d7e5",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2752,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/three-vanilla-coated-cakes-apple-christmas-ornament-blue-scaled.jpg",
+      "path": "/images/store/2752.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "0c9f3440b98b5aeec15b7d19726040ba8cd289954eda7d8869f1799c5f6f7d12",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2751,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/6-5-scaled.jpg",
+      "path": "/images/store/2751.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "8ba4cd9c7733d55bbe356a41c9b24727175217b74b213c8d78ceeecba6332989",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2743,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/6-4-scaled.jpg",
+      "path": "/images/store/2743.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "52a681a019eb0ba726e6649893de86619a7563ecc5b28e2492a63d20a0327468",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2742,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/6-3-scaled.jpg",
+      "path": "/images/store/2742.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "3c027cbb31494a4e301ba8abd22c02bd1b4444d06460af4fc26416158499758e",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2740,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/6-2-scaled.jpg",
+      "path": "/images/store/2740.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "7dcc28be42e42cb0a3b5d467c1528eacd7c631925709130c7320b82e6fe4d8b2",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2739,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/6-1-scaled.jpg",
+      "path": "/images/store/2739.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "f8afeda05952acd349149b4404cba1a7ca68373873dbd49b5d66409ae9e72b7a",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2688,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/2-scaled.jpg",
+      "path": "/images/store/2688.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "f8907ce992c2f95796194bcfdd0563e1d1cb462fa080d19d3cc3cf5884d99cba",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2687,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/1-scaled.jpg",
+      "path": "/images/store/2687.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "33a220663518395ed6d2ae3efbed64ac62ac9388dbbec2991e4e0a3df1d4731c",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2686,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/5-scaled.jpg",
+      "path": "/images/store/2686.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "e0589962e83cc9d760ae1cdb4ab0f3ad774ed538cbb392744ce718a625a20adb",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2685,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/4-scaled.jpg",
+      "path": "/images/store/2685.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "c11808d63fd35dc2d79f02d42465a1a7c9499ec6c2d20767e5c02c83a2cd543b",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2684,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/3-scaled.jpg",
+      "path": "/images/store/2684.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "ee262233f4b2ba015aae2071de55ab22d325af0e25b1a182ec18a53a98a39d7f",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2683,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/6-scaled.jpg",
+      "path": "/images/store/2683.jpg",
+      "alt": "",
+      "width": 2560,
+      "height": 2560,
+      "sha256": "02e3ad087c7bde19548edb37e4f34906aeceb7971c8399b25bd340105c2e4dd9",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2620,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images.png",
+      "path": "/images/store/2620.png",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "2d0aa284b1c5af01743b71edec5163bd4fed23b05d870e4bbab732330a3052cd",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2619,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images2.png",
+      "path": "/images/store/2619.png",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "99be0b3c69c71941bad4a741d726d3237b8e2e1cc833c492fa26d11f4cf1f9e5",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2618,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images3.png",
+      "path": "/images/store/2618.png",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "676725a80623657f3fac2afa36126ba89a4d261d2d95d99133706ec038f867a0",
+      "role": "public source library; not automatically used in storefront"
+    },
+    {
+      "id": 2616,
+      "source": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images1.png",
+      "path": "/images/store/2616.png",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "sha256": "5568ce02680c9751d873c194c1966b874fdceb517e987803f8ed381e723525f2",
+      "role": "public source library; not automatically used in storefront"
+    }
+  ],
+  "informationalPages": [
+    "https://shrijiart.com/",
+    "https://shrijiart.com/shop/",
+    "https://shrijiart.com/about-us/",
+    "https://shrijiart.com/contact-us/",
+    "https://shrijiart.com/bulk-orders/",
+    "https://shrijiart.com/gst-information/",
+    "https://shrijiart.com/cancellation-return-policy/",
+    "https://shrijiart.com/return-and-refund-policy/",
+    "https://shrijiart.com/terms-condition/",
+    "https://shrijiart.com/privacy-page/"
+  ],
+  "missing": [],
+  "limitations": [
+    "API headers report 422 images across five pages; those pages return 417 unique public records. Five advertised records are not exposed by the public response. No access controls were bypassed."
+  ]
+}
