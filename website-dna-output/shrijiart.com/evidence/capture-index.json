@@ -1,0 +1,2400 @@
+[
+  {
+    "name": "source-home",
+    "width": 1440,
+    "requested": "https://shrijiart.com/",
+    "final": "https://shrijiart.com/",
+    "status": 200,
+    "title": "Shri Ji Art",
+    "headings": [
+      "Discover Divine Elegance",
+      "Shop by Purpose",
+      "Explore Our Best Sellers",
+      "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+      "Ardhanarishvara Lord Shiva Hand Idol",
+      "Royal Elephant | Single",
+      "Elegant Standing Krishna Idoll",
+      "Luxury Black & Golden Barahsingha Deer Showpiece Pair | Decorative Resin Reindeer Figurines for Home Decor, Living Room, Office Table Decoration",
+      "Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+      "Lakshmi Ganesh Murti Idol",
+      "Cow with Baby Carved in Resin",
+      "Shop by Categories",
+      "Eminent Hanuman Ji Murti Blessing with Lord Balaji Bajrangbali Sankat Mochan Bhagwan Idol for Temple Car Dashboard Home Decor Statue Gift Hanuman(Murti) (Ashirwad Orange Hanuman Ji)",
+      "Meditation Hanuman Ji - Marble Dust",
+      "Marble dust Meditation Hanuman Ji",
+      "Marble dust Hanuman Ji Statue",
+      "Panchmukhi Hanuman Ji Idol",
+      "Divine Hanuman Ji Idol in Golden Finish",
+      "Feedback of Our Customers",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images1.png",
+        "alt": "",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images2.png",
+        "alt": "",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images.png",
+        "alt": "",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images3.png",
+        "alt": "",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.45-PM-768x1018.jpeg",
+        "alt": "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+        "width": 768,
+        "height": 1018
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.26-PM-768x1018.jpeg",
+        "alt": "Ardhanarishvara Lord Shiva Hand Idol",
+        "width": 768,
+        "height": 1018
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-768x768.jpeg",
+        "alt": "Royal Elephant | Single",
+        "width": 768,
+        "height": 768
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-1.59.52-PM-768x1024.jpeg",
+        "alt": "Elegant Standing Krishna Idoll",
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/06/deer-new-set-768x768.png",
+        "alt": "Luxury Black & Golden Barahsingha Deer Showpiece Pair | Decorative Resin Reindeer Figurines for Home Decor, Living Room, Office Table Decoration",
+        "width": 768,
+        "height": 768
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-09-08-at-1.54.12-PM-2-768x1152.jpeg",
+        "alt": "Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+        "width": 768,
+        "height": 1152
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.08-PM-768x597.jpeg",
+        "alt": "Lakshmi Ganesh Murti Idol",
+        "width": 768,
+        "height": 597
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product19-768x768.jpg",
+        "alt": "Cow with Baby Carved in Resin",
+        "width": 768,
+        "height": 768
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images5.png",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images4.png",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images7.png",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images6.png",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/07/Eminent-Hanuman-Ji-Murti-Blessing-with-Lord-Balaji-Bajrangbali-Sankat-Mochan-Bhagwan-Idol-for-Temple-Car-Dashboard-Home-Decor-Statue-Gift-HanumanMurti-Ashirwad-Orange-Hanuman-Ji-2-300x300.png",
+        "alt": "Click to see full view Eminent Hanuman Ji Murti Blessing with Lord Balaji Bajrangbali Sankat Mochan Bhagwan Idol for Temple Car Dashboard Home Decor Statue Gift Hanuman(Murti) (Ashirwad Orange Hanuman Ji)",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/185-300x300.jpg",
+        "alt": "Meditation Hanuman Ji - Marble Dust",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/177-300x300.jpg",
+        "alt": "Marble dust Meditation Hanuman Ji",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/169-1-300x300.jpg",
+        "alt": "Marble dust Hanuman Ji Statue",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image1-300x300.jpg",
+        "alt": "Panchmukhi Hanuman Ji Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/87-300x300.jpg",
+        "alt": "Divine Hanuman Ji Idol in Golden Finish",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept2.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept4.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept1.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.png",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept2.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept4.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept1.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.png",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept2.jpg",
+        "alt": "",
+        "width": 540,
+        "height": 540
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 1142,
+        "height": 225
+      }
+    ],
+    "fonts": [
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Playfair Display",
+      "Lato",
+      "Lato",
+      "Alata",
+      "Poppins",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      }
+    ]
+  },
+  {
+    "name": "source-shop",
+    "width": 1440,
+    "requested": "https://shrijiart.com/shop/",
+    "final": "https://shrijiart.com/shop/",
+    "status": 200,
+    "title": "Shop – Shri Ji Art",
+    "headings": [
+      "Shop Now",
+      "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+      "Laxmi Ganesh Idol – Antique Gold",
+      "Multicolour Laughing Buddha with Gold Coins Showpiece",
+      "Laughing Buddha Sitting on Luck Coins – Golden Antique",
+      "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+      "Durga Mata Idol – Maa Durga Statue for Home Temple",
+      "Ardhanarishvara Lord Shiva Hand Idol",
+      "Royal Elephant Set of 2",
+      "Royal Elephant | Single",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-300x300.jpeg",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1-300x300.jpeg",
+        "alt": "Laxmi Ganesh Idol – Antique Gold",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-300x300.jpeg",
+        "alt": "Multicolour Laughing Buddha with Gold Coins Showpiece",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1-300x300.jpeg",
+        "alt": "Laughing Buddha Sitting on Luck Coins - Golden Antique",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.45-PM-300x300.jpeg",
+        "alt": "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.31-PM-1-300x300.jpeg",
+        "alt": "Durga Mata Idol – Maa Durga Statue for Home Temple",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.26-PM-300x300.jpeg",
+        "alt": "Ardhanarishvara Lord Shiva Hand Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.58-PM-300x300.jpeg",
+        "alt": "Royal Elephant Set of 2",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-768x768.jpeg",
+        "alt": "Royal Elephant | Single",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 1142,
+        "height": 225
+      }
+    ],
+    "fonts": [
+      "Alata",
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Poppins",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "2",
+        "href": "https://shrijiart.com/shop/page/2/"
+      },
+      {
+        "text": "3",
+        "href": "https://shrijiart.com/shop/page/3/"
+      },
+      {
+        "text": "4",
+        "href": "https://shrijiart.com/shop/page/4/"
+      },
+      {
+        "text": "5",
+        "href": "https://shrijiart.com/shop/page/5/"
+      },
+      {
+        "text": "6",
+        "href": "https://shrijiart.com/shop/page/6/"
+      },
+      {
+        "text": "→",
+        "href": "https://shrijiart.com/shop/page/2/"
+      }
+    ]
+  },
+  {
+    "name": "source-elephant",
+    "width": 1440,
+    "requested": "https://shrijiart.com/product/royal-elephant-single/",
+    "final": "https://shrijiart.com/product/royal-elephant-single/",
+    "status": 200,
+    "title": "Royal Elephant | Single – Shri Ji Art",
+    "headings": [
+      "Royal Elephant | Single",
+      "Get it delivered in 4–7 days",
+      "Related Products",
+      "Polyresin Ganesha Ji",
+      "Laxmi Ganesh Idol",
+      "Multicolour Laughing Buddha",
+      "Laughing Buddha Sitting",
+      "Polyresin Ganesha Ji",
+      "Laxmi Ganesh Idol",
+      "Multicolour Laughing Buddha",
+      "Laughing Buddha Sitting",
+      "Polyresin Ganesha Ji",
+      "Laxmi Ganesh Idol",
+      "Multicolour Laughing Buddha",
+      "Laughing Buddha Sitting",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-1024x1024.jpeg",
+        "alt": "",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.57-PM-962x1024.jpeg",
+        "alt": "",
+        "width": 962,
+        "height": 1024
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-2-1024x988.jpeg",
+        "alt": "",
+        "width": 1024,
+        "height": 988
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-1024x1007.jpeg",
+        "alt": "",
+        "width": 1024,
+        "height": 1007
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.55-PM-1-1024x1019.jpeg",
+        "alt": "",
+        "width": 1024,
+        "height": 1019
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-1024x1024.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.57-PM-150x150.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-2-150x150.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-150x150.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.55-PM-1-1024x1019.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 149
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-300x300.jpeg",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1-300x225.jpeg",
+        "alt": "Laxmi Ganesh Idol – Antique Gold",
+        "width": 300,
+        "height": 225
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-300x289.jpeg",
+        "alt": "Multicolour Laughing Buddha with Gold Coins Showpiece",
+        "width": 300,
+        "height": 289
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1-225x300.jpeg",
+        "alt": "Laughing Buddha Sitting on Luck Coins - Golden Antique",
+        "width": 225,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-300x300.jpeg",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1-300x225.jpeg",
+        "alt": "Laxmi Ganesh Idol – Antique Gold",
+        "width": 300,
+        "height": 225
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-300x289.jpeg",
+        "alt": "Multicolour Laughing Buddha with Gold Coins Showpiece",
+        "width": 300,
+        "height": 289
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1-225x300.jpeg",
+        "alt": "Laughing Buddha Sitting on Luck Coins - Golden Antique",
+        "width": 225,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-300x300.jpeg",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1-300x225.jpeg",
+        "alt": "Laxmi Ganesh Idol – Antique Gold",
+        "width": 300,
+        "height": 225
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-300x289.jpeg",
+        "alt": "Multicolour Laughing Buddha with Gold Coins Showpiece",
+        "width": 300,
+        "height": 289
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1-225x300.jpeg",
+        "alt": "Laughing Buddha Sitting on Luck Coins - Golden Antique",
+        "width": 225,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 1142,
+        "height": 225
+      }
+    ],
+    "fonts": [
+      "Alata",
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Poppins",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit",
+      "swiper-icons",
+      "swiper-icons",
+      "Font Awesome 5 Free",
+      "Alata"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      }
+    ]
+  },
+  {
+    "name": "source-bulk",
+    "width": 1440,
+    "requested": "https://shrijiart.com/bulk-orders/",
+    "final": "https://shrijiart.com/bulk-orders/",
+    "status": 200,
+    "title": "Bulk Orders – Shri Ji Art",
+    "headings": [
+      "Bulk Orders",
+      "REQUEST A BULK QUOTE",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 1142,
+        "height": 225
+      }
+    ],
+    "fonts": [
+      "Alata",
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Poppins",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      }
+    ]
+  },
+  {
+    "name": "target-home-before",
+    "width": 1440,
+    "requested": "http://127.0.0.1:3000/",
+    "final": "http://127.0.0.1:3000/",
+    "status": 200,
+    "title": "Shriji Art | Art Rooted in Devotion",
+    "headings": [
+      "Art Rootedin Devotion",
+      "Explore Our Collections",
+      "Hanuman JiCollection",
+      "Our Best Sellers",
+      "Crafted with Purpose",
+      "Join the Shriji Art Family",
+      "Shop",
+      "Support",
+      "Company",
+      "Stay Connected"
+    ],
+    "images": [
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fhero%2Fkrishna-v2.webp&w=1920&q=75",
+        "alt": "Krishna sculpture in warm golden light",
+        "width": 1395,
+        "height": 634
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fspiritual-v3.webp&w=384&q=75",
+        "alt": "",
+        "width": 331,
+        "height": 414
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fhome-decor-v2.webp&w=384&q=75",
+        "alt": "",
+        "width": 331,
+        "height": 416
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fgifting-v2.webp&w=384&q=75",
+        "alt": "",
+        "width": 331,
+        "height": 358
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fcar-dashboard-v2.webp&w=384&q=75",
+        "alt": "",
+        "width": 331,
+        "height": 400
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fhero%2Fhanuman-v2.webp&w=1080&q=75",
+        "alt": "Hanuman sculpture overlooking a temple landscape",
+        "width": 936,
+        "height": 312
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3871-0.webp&w=384&q=75",
+        "alt": "Rising Horse",
+        "width": 331,
+        "height": 439
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3817-0.webp&w=384&q=75",
+        "alt": "Royal Elephant",
+        "width": 331,
+        "height": 331
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3796-0.webp&w=384&q=75",
+        "alt": "Standing Krishna",
+        "width": 331,
+        "height": 441
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3617-0.webp&w=384&q=75",
+        "alt": "Lakshmi Ganesh",
+        "width": 331,
+        "height": 257
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3385-0.webp&w=384&q=75",
+        "alt": "Meditation Hanuman Ji",
+        "width": 331,
+        "height": 331
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3239-0.webp&w=384&q=75",
+        "alt": "Divine Hanuman Ji",
+        "width": 331,
+        "height": 331
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3856-0.webp&w=384&q=75",
+        "alt": "Ardhanarishvara Shiva",
+        "width": 331,
+        "height": 439
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Feditorial%2Fhanuman-v2.webp&w=1080&q=75",
+        "alt": "Close-up of a Hanuman sculpture in golden light",
+        "width": 864,
+        "height": 486
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Feditorial%2Fnewsletter-v2.webp&w=640&q=75",
+        "alt": "A lotus lamp and flowers in warm light",
+        "width": 576,
+        "height": 263
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      }
+    ],
+    "fonts": [
+      "serif",
+      "serif",
+      "serif",
+      "sans",
+      "sans",
+      "sans Fallback",
+      "__nextjs-Geist"
+    ],
+    "body": {
+      "color": "rgb(33, 29, 22)",
+      "background": "rgb(243, 235, 221)",
+      "font": "sans, \"sans Fallback\", Arial, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Gifting",
+        "href": "http://127.0.0.1:3000/collections/gifting"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "http://127.0.0.1:3000/bulk-orders"
+      },
+      {
+        "text": "About",
+        "href": "http://127.0.0.1:3000/about"
+      }
+    ]
+  },
+  {
+    "name": "target-product-before",
+    "width": 1440,
+    "requested": "http://127.0.0.1:3000/products/polyresin-ganesha-ji-statue-18-cm-ganesh-idol",
+    "final": "http://127.0.0.1:3000/products/polyresin-ganesha-ji-statue-18-cm-ganesh-idol",
+    "status": 200,
+    "title": "Polyresin Ganesha Ji Statue | Shriji Art",
+    "headings": [
+      "Polyresin Ganesha Ji Statue",
+      "You May Also Like",
+      "Shop",
+      "Support",
+      "Company",
+      "Stay Connected"
+    ],
+    "images": [
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-0.webp&w=128&q=75",
+        "alt": "Polyresin Ganesha Ji Statue, angle 1",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-1.webp&w=128&q=75",
+        "alt": "Polyresin Ganesha Ji Statue, angle 2",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-0.webp&w=750&q=75",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol, view 1",
+        "width": 720,
+        "height": 720
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-0.webp&w=128&q=75",
+        "alt": "",
+        "width": 64,
+        "height": 64
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3871-0.webp&w=384&q=75",
+        "alt": "Rising Horse",
+        "width": 331,
+        "height": 439
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3817-0.webp&w=384&q=75",
+        "alt": "Royal Elephant",
+        "width": 331,
+        "height": 331
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3796-0.webp&w=384&q=75",
+        "alt": "Standing Krishna",
+        "width": 331,
+        "height": 441
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3617-0.webp&w=384&q=75",
+        "alt": "Lakshmi Ganesh",
+        "width": 331,
+        "height": 257
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3385-0.webp&w=384&q=75",
+        "alt": "Meditation Hanuman Ji",
+        "width": 331,
+        "height": 331
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3239-0.webp&w=384&q=75",
+        "alt": "Divine Hanuman Ji",
+        "width": 331,
+        "height": 331
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      }
+    ],
+    "fonts": [
+      "serif",
+      "serif",
+      "sans",
+      "sans",
+      "sans Fallback",
+      "__nextjs-Geist"
+    ],
+    "body": {
+      "color": "rgb(33, 29, 22)",
+      "background": "rgb(243, 235, 221)",
+      "font": "sans, \"sans Fallback\", Arial, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Gifting",
+        "href": "http://127.0.0.1:3000/collections/gifting"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "http://127.0.0.1:3000/bulk-orders"
+      },
+      {
+        "text": "About",
+        "href": "http://127.0.0.1:3000/about"
+      },
+      {
+        "text": "Home",
+        "href": "http://127.0.0.1:3000/"
+      },
+      {
+        "text": "Shop",
+        "href": "http://127.0.0.1:3000/shop"
+      },
+      {
+        "text": "Confirm delivery",
+        "href": "http://127.0.0.1:3000/shipping-policy"
+      },
+      {
+        "text": "Returns information",
+        "href": "http://127.0.0.1:3000/returns-policy"
+      },
+      {
+        "text": "Product assistance",
+        "href": "http://127.0.0.1:3000/contact"
+      }
+    ]
+  },
+  {
+    "name": "target-bulk-before",
+    "width": 1440,
+    "requested": "http://127.0.0.1:3000/bulk-orders",
+    "final": "http://127.0.0.1:3000/bulk-orders",
+    "status": 200,
+    "title": "Bulk & Custom Orders | Shriji Art",
+    "headings": [
+      "Bulk & Custom Orders",
+      "A personal conversation, from the first piece.",
+      "Tell us what you have in mind",
+      "Shop",
+      "Support",
+      "Company",
+      "Stay Connected"
+    ],
+    "images": [
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      }
+    ],
+    "fonts": [
+      "serif",
+      "sans",
+      "sans",
+      "sans Fallback",
+      "__nextjs-Geist"
+    ],
+    "body": {
+      "color": "rgb(33, 29, 22)",
+      "background": "rgb(243, 235, 221)",
+      "font": "sans, \"sans Fallback\", Arial, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Gifting",
+        "href": "http://127.0.0.1:3000/collections/gifting"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "http://127.0.0.1:3000/bulk-orders"
+      },
+      {
+        "text": "About",
+        "href": "http://127.0.0.1:3000/about"
+      },
+      {
+        "text": "Home",
+        "href": "http://127.0.0.1:3000/"
+      }
+    ]
+  },
+  {
+    "name": "source-home",
+    "width": 390,
+    "requested": "https://shrijiart.com/",
+    "final": "https://shrijiart.com/",
+    "status": 200,
+    "title": "Shri Ji Art",
+    "headings": [
+      "Discover Divine Elegance",
+      "Shop by Purpose",
+      "Explore Our Best Sellers",
+      "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+      "Ardhanarishvara Lord Shiva Hand Idol",
+      "Royal Elephant | Single",
+      "Elegant Standing Krishna Idoll",
+      "Luxury Black & Golden Barahsingha Deer Showpiece Pair | Decorative Resin Reindeer Figurines for Home Decor, Living Room, Office Table Decoration",
+      "Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+      "Lakshmi Ganesh Murti Idol",
+      "Cow with Baby Carved in Resin",
+      "Shop by Categories",
+      "Eminent Hanuman Ji Murti Blessing with Lord Balaji Bajrangbali Sankat Mochan Bhagwan Idol for Temple Car Dashboard Home Decor Statue Gift Hanuman(Murti) (Ashirwad Orange Hanuman Ji)",
+      "Meditation Hanuman Ji - Marble Dust",
+      "Marble dust Meditation Hanuman Ji",
+      "Marble dust Hanuman Ji Statue",
+      "Panchmukhi Hanuman Ji Idol",
+      "Divine Hanuman Ji Idol in Golden Finish",
+      "Feedback of Our Customers",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images1-600x600.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images2-600x600.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images-600x600.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/08/Shriji-Images3-600x600.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.45-PM-600x795.jpeg",
+        "alt": "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+        "width": 390,
+        "height": 516
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.26-PM-600x795.jpeg",
+        "alt": "Ardhanarishvara Lord Shiva Hand Idol",
+        "width": 390,
+        "height": 516
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-600x600.jpeg",
+        "alt": "Royal Elephant | Single",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-1.59.52-PM-600x800.jpeg",
+        "alt": "Elegant Standing Krishna Idoll",
+        "width": 390,
+        "height": 520
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/06/deer-new-set-600x600.png",
+        "alt": "Luxury Black & Golden Barahsingha Deer Showpiece Pair | Decorative Resin Reindeer Figurines for Home Decor, Living Room, Office Table Decoration",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-09-08-at-1.54.12-PM-2-600x900.jpeg",
+        "alt": "Ornate Blue Majestic Peacock Pedestal Statue with Jeweled Tail",
+        "width": 390,
+        "height": 585
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-09-21-at-10.19.08-PM-600x467.jpeg",
+        "alt": "Lakshmi Ganesh Murti Idol",
+        "width": 390,
+        "height": 303
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shri-Ji-Arts-Product19-600x600.jpg",
+        "alt": "Cow with Baby Carved in Resin",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images5.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images4.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images7.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Shriji-Images6.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/07/Eminent-Hanuman-Ji-Murti-Blessing-with-Lord-Balaji-Bajrangbali-Sankat-Mochan-Bhagwan-Idol-for-Temple-Car-Dashboard-Home-Decor-Statue-Gift-HanumanMurti-Ashirwad-Orange-Hanuman-Ji-2-300x300.png",
+        "alt": "Click to see full view Eminent Hanuman Ji Murti Blessing with Lord Balaji Bajrangbali Sankat Mochan Bhagwan Idol for Temple Car Dashboard Home Decor Statue Gift Hanuman(Murti) (Ashirwad Orange Hanuman Ji)",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/185-300x300.jpg",
+        "alt": "Meditation Hanuman Ji - Marble Dust",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/177-300x300.jpg",
+        "alt": "Marble dust Meditation Hanuman Ji",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/169-1-300x300.jpg",
+        "alt": "Marble dust Hanuman Ji Statue",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/ShriJi-Art-New-Image1-300x300.jpg",
+        "alt": "Panchmukhi Hanuman Ji Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/87-300x300.jpg",
+        "alt": "Divine Hanuman Ji Idol in Golden Finish",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept4.jpg",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept1.jpg",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.png",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept2.jpg",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept.jpg",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept4.jpg",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2025/09/Concept1.jpg",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 2285,
+        "height": 451
+      }
+    ],
+    "fonts": [
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Roboto",
+      "Playfair Display",
+      "Lato",
+      "Lato",
+      "Alata",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      }
+    ]
+  },
+  {
+    "name": "source-shop",
+    "width": 390,
+    "requested": "https://shrijiart.com/shop/",
+    "final": "https://shrijiart.com/shop/",
+    "status": 200,
+    "title": "Shop – Shri Ji Art",
+    "headings": [
+      "Shop Now",
+      "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+      "Laxmi Ganesh Idol – Antique Gold",
+      "Multicolour Laughing Buddha with Gold Coins Showpiece",
+      "Laughing Buddha Sitting on Luck Coins – Golden Antique",
+      "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+      "Durga Mata Idol – Maa Durga Statue for Home Temple",
+      "Ardhanarishvara Lord Shiva Hand Idol",
+      "Royal Elephant Set of 2",
+      "Royal Elephant | Single",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-300x300.jpeg",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1-300x300.jpeg",
+        "alt": "Laxmi Ganesh Idol – Antique Gold",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-300x300.jpeg",
+        "alt": "Multicolour Laughing Buddha with Gold Coins Showpiece",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1-300x300.jpeg",
+        "alt": "Laughing Buddha Sitting on Luck Coins - Golden Antique",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.45-PM-300x300.jpeg",
+        "alt": "Rising Horse Showpiece – Golden Horse Statue for Home & Office",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.31-PM-1-300x300.jpeg",
+        "alt": "Durga Mata Idol – Maa Durga Statue for Home Temple",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-10-at-9.27.26-PM-300x300.jpeg",
+        "alt": "Ardhanarishvara Lord Shiva Hand Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.58-PM-300x300.jpeg",
+        "alt": "Royal Elephant Set of 2",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-600x600.jpeg",
+        "alt": "Royal Elephant | Single",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 2285,
+        "height": 451
+      }
+    ],
+    "fonts": [
+      "Alata",
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "2",
+        "href": "https://shrijiart.com/shop/page/2/"
+      },
+      {
+        "text": "3",
+        "href": "https://shrijiart.com/shop/page/3/"
+      },
+      {
+        "text": "4",
+        "href": "https://shrijiart.com/shop/page/4/"
+      },
+      {
+        "text": "5",
+        "href": "https://shrijiart.com/shop/page/5/"
+      },
+      {
+        "text": "6",
+        "href": "https://shrijiart.com/shop/page/6/"
+      },
+      {
+        "text": "→",
+        "href": "https://shrijiart.com/shop/page/2/"
+      }
+    ]
+  },
+  {
+    "name": "source-elephant",
+    "width": 390,
+    "requested": "https://shrijiart.com/product/royal-elephant-single/",
+    "final": "https://shrijiart.com/product/royal-elephant-single/",
+    "status": 200,
+    "title": "Royal Elephant | Single – Shri Ji Art",
+    "headings": [
+      "Royal Elephant | Single",
+      "Get it delivered in 4–7 days",
+      "Related Products",
+      "Multicolour Laughing Buddha",
+      "Laughing Buddha Sitting",
+      "Polyresin Ganesha Ji",
+      "Laxmi Ganesh Idol",
+      "Multicolour Laughing Buddha",
+      "Laughing Buddha Sitting",
+      "Polyresin Ganesha Ji",
+      "Laxmi Ganesh Idol",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-600x600.jpeg",
+        "alt": "",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.57-PM-600x638.jpeg",
+        "alt": "",
+        "width": 390,
+        "height": 414
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-2-600x579.jpeg",
+        "alt": "",
+        "width": 390,
+        "height": 376
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-600x590.jpeg",
+        "alt": "",
+        "width": 390,
+        "height": 383
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.55-PM-1-600x597.jpeg",
+        "alt": "",
+        "width": 390,
+        "height": 388
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.53-PM-600x600.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.57-PM-150x150.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-2-150x150.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.56-PM-150x150.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-08-at-12.39.55-PM-1-600x597.jpeg",
+        "alt": "",
+        "width": 150,
+        "height": 149
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-300x289.jpeg",
+        "alt": "Multicolour Laughing Buddha with Gold Coins Showpiece",
+        "width": 300,
+        "height": 289
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1-225x300.jpeg",
+        "alt": "Laughing Buddha Sitting on Luck Coins - Golden Antique",
+        "width": 225,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-300x300.jpeg",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1-300x225.jpeg",
+        "alt": "Laxmi Ganesh Idol – Antique Gold",
+        "width": 300,
+        "height": 225
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-21-at-10.18.35-PM-300x289.jpeg",
+        "alt": "Multicolour Laughing Buddha with Gold Coins Showpiece",
+        "width": 300,
+        "height": 289
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-9.23.12-PM-1-225x300.jpeg",
+        "alt": "Laughing Buddha Sitting on Luck Coins - Golden Antique",
+        "width": 225,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-24-at-11.20.28-PM-300x300.jpeg",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-22-at-10.03.01-PM-1-300x225.jpeg",
+        "alt": "Laxmi Ganesh Idol – Antique Gold",
+        "width": 300,
+        "height": 225
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 2285,
+        "height": 451
+      }
+    ],
+    "fonts": [
+      "Alata",
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit",
+      "swiper-icons",
+      "swiper-icons",
+      "Font Awesome 5 Free",
+      "Alata"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      }
+    ]
+  },
+  {
+    "name": "source-bulk",
+    "width": 390,
+    "requested": "https://shrijiart.com/bulk-orders/",
+    "final": "https://shrijiart.com/bulk-orders/",
+    "status": 200,
+    "title": "Bulk Orders – Shri Ji Art",
+    "headings": [
+      "Bulk Orders",
+      "REQUEST A BULK QUOTE",
+      "Main Links",
+      "Categories",
+      "Policy Pages",
+      "Contacts Details"
+    ],
+    "images": [
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer1.png",
+        "alt": "",
+        "width": 1256,
+        "height": 445
+      },
+      {
+        "src": "https://shrijiart.com/wp-content/uploads/2023/09/Summer4.png",
+        "alt": "",
+        "width": 2285,
+        "height": 451
+      }
+    ],
+    "fonts": [
+      "Alata",
+      "Easy-Login",
+      "eicons",
+      "eicons",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Free",
+      "Roboto",
+      "Roboto",
+      "Poppins",
+      "Open Sans",
+      "Font Awesome 5 Free",
+      "Font Awesome 5 Brands",
+      "elementskit"
+    ],
+    "body": {
+      "color": "rgb(51, 65, 85)",
+      "background": "rgb(255, 255, 255)",
+      "font": "Arial, Helvetica, Verdana, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      },
+      {
+        "text": "Home",
+        "href": "https://shrijiart.com/"
+      },
+      {
+        "text": "Shop",
+        "href": "https://shrijiart.com/shop/"
+      },
+      {
+        "text": "All Product",
+        "href": "https://shrijiart.com/all-product/"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "https://shrijiart.com/bulk-orders/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://shrijiart.com/about-us/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://shrijiart.com/contact-us/"
+      }
+    ]
+  },
+  {
+    "name": "target-home-before",
+    "width": 390,
+    "requested": "http://127.0.0.1:3000/",
+    "final": "http://127.0.0.1:3000/",
+    "status": 200,
+    "title": "Shriji Art | Art Rooted in Devotion",
+    "headings": [
+      "Art Rootedin Devotion",
+      "Explore Our Collections",
+      "Hanuman JiCollection",
+      "Our Best Sellers",
+      "Crafted with Purpose",
+      "Join the Shriji Art Family",
+      "Shop",
+      "Support",
+      "Company",
+      "Stay Connected"
+    ],
+    "images": [
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fhero%2Fkrishna-v2.webp&w=640&q=75",
+        "alt": "Krishna sculpture in warm golden light",
+        "width": 468,
+        "height": 212
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fspiritual-v3.webp&w=256&q=75",
+        "alt": "",
+        "width": 175,
+        "height": 219
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fhome-decor-v2.webp&w=256&q=75",
+        "alt": "",
+        "width": 175,
+        "height": 220
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fgifting-v2.webp&w=256&q=75",
+        "alt": "",
+        "width": 175,
+        "height": 189
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fcollections%2Fcar-dashboard-v2.webp&w=256&q=75",
+        "alt": "",
+        "width": 175,
+        "height": 211
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fhero%2Fhanuman-v2.webp&w=640&q=75",
+        "alt": "Hanuman sculpture overlooking a temple landscape",
+        "width": 390,
+        "height": 129
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3871-0.webp&w=256&q=75",
+        "alt": "Rising Horse",
+        "width": 179,
+        "height": 237
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3817-0.webp&w=256&q=75",
+        "alt": "Royal Elephant",
+        "width": 179,
+        "height": 179
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3796-0.webp&w=256&q=75",
+        "alt": "Standing Krishna",
+        "width": 179,
+        "height": 238
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3617-0.webp&w=256&q=75",
+        "alt": "Lakshmi Ganesh",
+        "width": 179,
+        "height": 139
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3385-0.webp&w=256&q=75",
+        "alt": "Meditation Hanuman Ji",
+        "width": 179,
+        "height": 179
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3239-0.webp&w=256&q=75",
+        "alt": "Divine Hanuman Ji",
+        "width": 179,
+        "height": 179
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3856-0.webp&w=256&q=75",
+        "alt": "Ardhanarishvara Shiva",
+        "width": 179,
+        "height": 237
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Feditorial%2Fhanuman-v2.webp&w=640&q=75",
+        "alt": "Close-up of a Hanuman sculpture in golden light",
+        "width": 390,
+        "height": 219
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Feditorial%2Fnewsletter-v2.webp&w=256&q=75",
+        "alt": "A lotus lamp and flowers in warm light",
+        "width": 156,
+        "height": 71
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      }
+    ],
+    "fonts": [
+      "serif",
+      "serif",
+      "serif",
+      "sans",
+      "sans",
+      "sans Fallback",
+      "__nextjs-Geist"
+    ],
+    "body": {
+      "color": "rgb(33, 29, 22)",
+      "background": "rgb(243, 235, 221)",
+      "font": "sans, \"sans Fallback\", Arial, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Gifting",
+        "href": "http://127.0.0.1:3000/collections/gifting"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "http://127.0.0.1:3000/bulk-orders"
+      },
+      {
+        "text": "About",
+        "href": "http://127.0.0.1:3000/about"
+      }
+    ]
+  },
+  {
+    "name": "target-product-before",
+    "width": 390,
+    "requested": "http://127.0.0.1:3000/products/polyresin-ganesha-ji-statue-18-cm-ganesh-idol",
+    "final": "http://127.0.0.1:3000/products/polyresin-ganesha-ji-statue-18-cm-ganesh-idol",
+    "status": 200,
+    "title": "Polyresin Ganesha Ji Statue | Shriji Art",
+    "headings": [
+      "Polyresin Ganesha Ji Statue",
+      "You May Also Like",
+      "Shop",
+      "Support",
+      "Company",
+      "Stay Connected"
+    ],
+    "images": [
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-0.webp&w=128&q=75",
+        "alt": "Polyresin Ganesha Ji Statue, angle 1",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-1.webp&w=128&q=75",
+        "alt": "Polyresin Ganesha Ji Statue, angle 2",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-0.webp&w=640&q=75",
+        "alt": "Polyresin Ganesha Ji Statue | 18 cm Ganesh Idol, view 1",
+        "width": 390,
+        "height": 390
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3984-0.webp&w=128&q=75",
+        "alt": "",
+        "width": 64,
+        "height": 64
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3871-0.webp&w=256&q=75",
+        "alt": "Rising Horse",
+        "width": 179,
+        "height": 237
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3817-0.webp&w=256&q=75",
+        "alt": "Royal Elephant",
+        "width": 179,
+        "height": 179
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3796-0.webp&w=256&q=75",
+        "alt": "Standing Krishna",
+        "width": 179,
+        "height": 238
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3617-0.webp&w=256&q=75",
+        "alt": "Lakshmi Ganesh",
+        "width": 179,
+        "height": 139
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3385-0.webp&w=256&q=75",
+        "alt": "Meditation Hanuman Ji",
+        "width": 179,
+        "height": 179
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fproducts%2F3239-0.webp&w=256&q=75",
+        "alt": "Divine Hanuman Ji",
+        "width": 179,
+        "height": 179
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      }
+    ],
+    "fonts": [
+      "serif",
+      "serif",
+      "sans",
+      "sans",
+      "sans Fallback",
+      "__nextjs-Geist"
+    ],
+    "body": {
+      "color": "rgb(33, 29, 22)",
+      "background": "rgb(243, 235, 221)",
+      "font": "sans, \"sans Fallback\", Arial, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Gifting",
+        "href": "http://127.0.0.1:3000/collections/gifting"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "http://127.0.0.1:3000/bulk-orders"
+      },
+      {
+        "text": "About",
+        "href": "http://127.0.0.1:3000/about"
+      },
+      {
+        "text": "Home",
+        "href": "http://127.0.0.1:3000/"
+      },
+      {
+        "text": "Shop",
+        "href": "http://127.0.0.1:3000/shop"
+      },
+      {
+        "text": "Confirm delivery",
+        "href": "http://127.0.0.1:3000/shipping-policy"
+      },
+      {
+        "text": "Returns information",
+        "href": "http://127.0.0.1:3000/returns-policy"
+      },
+      {
+        "text": "Product assistance",
+        "href": "http://127.0.0.1:3000/contact"
+      }
+    ]
+  },
+  {
+    "name": "target-bulk-before",
+    "width": 390,
+    "requested": "http://127.0.0.1:3000/bulk-orders",
+    "final": "http://127.0.0.1:3000/bulk-orders",
+    "status": 200,
+    "title": "Bulk & Custom Orders | Shriji Art",
+    "headings": [
+      "Bulk & Custom Orders",
+      "A personal conversation, from the first piece.",
+      "Tell us what you have in mind",
+      "Shop",
+      "Support",
+      "Company",
+      "Stay Connected"
+    ],
+    "images": [
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      },
+      {
+        "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbrand%2Flogo.png&w=1920&q=75",
+        "alt": "",
+        "width": 1400,
+        "height": 497
+      }
+    ],
+    "fonts": [
+      "serif",
+      "sans",
+      "sans",
+      "sans Fallback",
+      "__nextjs-Geist"
+    ],
+    "body": {
+      "color": "rgb(33, 29, 22)",
+      "background": "rgb(243, 235, 221)",
+      "font": "sans, \"sans Fallback\", Arial, sans-serif"
+    },
+    "nav": [
+      {
+        "text": "Gifting",
+        "href": "http://127.0.0.1:3000/collections/gifting"
+      },
+      {
+        "text": "Bulk Orders",
+        "href": "http://127.0.0.1:3000/bulk-orders"
+      },
+      {
+        "text": "About",
+        "href": "http://127.0.0.1:3000/about"
+      },
+      {
+        "text": "Home",
+        "href": "http://127.0.0.1:3000/"
+      }
+    ]
+  }
+]

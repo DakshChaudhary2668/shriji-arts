@@ -38,3 +38,9 @@ Supply high-resolution original editorial art, final product variants/specificat
 ## Provider-free preview update
 
 The analytics popup is removed while no adapter is configured; optional attribution is also disabled and stale attribution is cleared. Preferences remain accessible from the footer. Any later analytics integration must introduce a purpose-specific opt-in/refusal flow, retain withdrawal and review/version existing consent before enabling a provider. Terms acceptance is separate. Bulk Orders currently prepares an email draft, with no submission endpoint. Search relevance, indexing and search APIs remain future backend work; none was started in this frontend pass.
+
+## 26 December frontend boundary
+
+The default public frontend now keeps unfinished account, checkout, confirmation and tracking flows behind accurate unavailable-service states. The former local mock journey is opt-in with NEXT_PUBLIC_COMMERCE_DEMO=true for development checks. The catalogue remains an imported local snapshot, not a live commerce integration. Enquiry/update forms prepare explicit email drafts.
+
+The owner approved the supplied Cash on Delivery, free delivery, seven-day easy-return and 4–7-day delivery labels during this pass; older source-policy discrepancies are recorded in frontend-readiness.md. Complete legal text, operational eligibility/refunds and server validation still need integration before real orders launch. No backend or payment integration was started.

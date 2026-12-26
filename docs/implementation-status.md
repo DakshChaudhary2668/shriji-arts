@@ -55,3 +55,9 @@ The newer user request removes numbered hero controls, separates the four collec
 ## Paras feedback frontend pass
 
 See [the iteration notes](paras-feedback-iterations.md) for product-photo framing, section order, Bulk Orders, factual pack/design labels, consent changes, policy conflicts, missing variant inputs and desktop/mobile verification. Hero and collection visuals, original product photos and the Hindi emblem are preserved. No backend work, software installation, commit or push was performed.
+
+## Current public frontend: complete catalogue refresh (26 December)
+
+The current customer-facing build supersedes historical demo-screen behavior described above. It imports all 50 source products and complete original galleries, uses real photo-led choices for separate pack/color/design listings, normalizes wordmark spacing, raises the Bulk Orders form, and publishes the owner-approved trust/promo labels. Unconnected account, checkout, confirmation and tracking services no longer pretend to complete customer tasks; mock journeys are explicitly opt-in.
+
+See [frontend-readiness.md](frontend-readiness.md) for actual verification, image limitations and remaining launch dependencies. The approved hero and Hindi emblem are preserved; only the three collection photos expressly requested in this pass were replaced.

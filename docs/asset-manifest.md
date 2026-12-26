@@ -51,3 +51,9 @@ The user replaced the custom SVG direction with generated images. Seven transpar
 ## Paras feedback: product presentation
 
 All 63 referenced local photographs across the 24-product snapshot resolve. Product photos were not edited or regenerated; shared square `contain` frames and padding normalize their presentation. Additional elephant pair / Lakshmi-Ganesh single or pair variants need approved SKU relationships, pack contents, prices, availability and corresponding originals. Existing gallery angles are not variation photos. See [the iteration record](paras-feedback-iterations.md).
+
+## 26 December complete source refresh
+
+The latest import supersedes the earlier 24-product/63-image snapshot: all 50 sitemap-confirmed products, 291 source gallery references, 283 unique product originals and 417 public image-library records are inventoried in [catalogue-assets.json](catalogue-assets.json) and [store-image-library.json](store-image-library.json). One same-pixel repeated Hanuman gallery reference is omitted from display; all originals remain archived. Five 500×500 Khatu Shyam images require larger source files for crisp enlarged views.
+
+The owner requested actual white Lakshmi, seven-horse and orange Hanuman photos in the three collection cards; the gift-box image, Krishna hero and Hindi emblem remain unchanged. No product was redrawn. [Frontend readiness](frontend-readiness.md) records current quality and policy authority.

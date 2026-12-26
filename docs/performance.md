@@ -24,3 +24,7 @@ The regenerated-asset production homepage was measured with the installed Lighth
 
 ## Homepage spacing and Lenis measurement
 Measured the final production homepage with the installed Lighthouse mobile simulation after the spacing and scrolling pass. Performance 99, Accessibility 96, Best Practices 100, SEO 100. LCP 1.9 s, CLS 0, TBT 10 ms. Raw reports: `test-results/lighthouse-homepage-spacing.report.json` and `.html`. Local lab data only; no field INP or real-device measurement.
+
+## 26 December complete-catalogue frontend
+
+Local mobile Lighthouse against the final production build at `http://127.0.0.1:3006/` (Chrome 159): Performance 99, Accessibility 100, Best Practices 100, SEO 100; LCP 1.9s, CLS 0, TBT 10ms. The raw report is local at `test-results/store-refresh/lighthouse.json`, timestamp 2026-12-26T08:21:01.795Z. This run follows the complete 50-product/original-image import and fixes for reveal-text contrast and trademarked accessible labels. It is a local lab run; deployed conditions, INP and physical-device/field results remain unmeasured.
