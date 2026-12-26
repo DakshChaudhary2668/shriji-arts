@@ -6,8 +6,8 @@ import { useRouter } from "next/navigation";
 import {
   Maximize2,
   Truck,
-  Headphones,
   RotateCcw,
+  Banknote,
   ArrowLeft,
   ArrowRight,
 } from "lucide-react";
@@ -15,6 +15,8 @@ import type { Product, Variant } from "@/types/commerce";
 import { formatMoney } from "@/lib/commerce";
 import { useCommerce } from "@/stores/commerce";
 import { track } from "@/lib/analytics";
+import { productChoices } from "@/data/product-options";
+import { purchasePromises, deliveryPromise } from "@/config/store";
 import { Dialog } from "./dialog";
 import {
   QuantitySelector,
@@ -82,6 +84,7 @@ export function ProductGallery({
           >
             <Image
               src={src}
+              quality={90}
               alt={`${product.shortName}, angle ${i + 1}`}
               width={100}
               height={110}
@@ -102,6 +105,7 @@ export function ProductGallery({
         <Image
           key={product.images[selected]}
           src={product.images[selected]}
+          quality={90}
           fill
           alt={`${product.name}, view ${selected + 1}`}
           sizes="(max-width: 800px) 100vw, 50vw"
@@ -143,6 +147,7 @@ export function ProductGallery({
         <div className="fullscreen-image">
           <Image
             src={product.images[selected]}
+            quality={90}
             alt={product.name}
             fill
             sizes="90vw"
@@ -173,6 +178,7 @@ export function ProductPurchase({
 }) {
   const [quantity, setQuantity] = useState(1);
   const variantId = variant.id;
+  const choices = productChoices(product.id);
   const [delivery, setDelivery] = useState("");
   const add = useCommerce((s) => s.add);
   const router = useRouter();
@@ -192,38 +198,54 @@ export function ProductPurchase({
       <p className="purchase-description">
         {product.description.split(/(?<=[.!?])\s/)[0]}
       </p>
-      <fieldset className="variant-selector photo-variants">
-        <legend>{product.optionLabel || "Product option"}</legend>
-        {product.variants.map((v) => (
-          <label key={v.id}>
-            <input
-              type="radio"
-              name="variant"
-              value={v.id}
-              checked={variantId === v.id}
-              onChange={() => onVariantChange(v.id)}
-            />
-            <span>
-              <Image
-                src={v.image || product.images[0]}
-                alt=""
-                width={60}
-                height={60}
+      {product.variants.length > 1 && (
+        <fieldset className="variant-selector photo-variants">
+          <legend>{product.optionLabel || "Product option"}</legend>
+          {product.variants.map((v) => (
+            <label key={v.id}>
+              <input
+                type="radio"
+                name="variant"
+                value={v.id}
+                checked={variantId === v.id}
+                onChange={() => onVariantChange(v.id)}
               />
-              {v.label}
-            </span>
-          </label>
-        ))}
-      </fieldset>
-      {product.variants.length === 1 && (
-        <p className="option-note">
-          The pictured {product.optionLabel === "Pack" ? "pack" : "design"} is
-          the only listed option.{" "}
-          <Link href="/bulk-orders" className="text-link">
-            Ask about another configuration
-          </Link>
-          .
-        </p>
+              <span>
+                <Image
+                  src={v.image || product.images[0]}
+                  alt=""
+                  width={60}
+                  height={60}
+                />
+                {v.label}
+              </span>
+            </label>
+          ))}
+        </fieldset>
+      )}
+      {choices && (
+        <nav className="product-choices" aria-label={choices.label}>
+          <h2>{choices.label}</h2>
+          <div>
+            {choices.options.map(({ product: choice, label }) => (
+              <Link
+                key={choice.id}
+                href={`/products/${choice.slug}`}
+                aria-current={choice.id === product.id ? "page" : undefined}
+                scroll={false}
+              >
+                <Image src={choice.images[0]} width={72} height={72} alt="" />
+                <span>
+                  {label}
+                  <small>
+                    {formatMoney(choice.price)}
+                    {!choice.available && " · Unavailable"}
+                  </small>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </nav>
       )}
       <div className="purchase-quantity">
         <label>Quantity</label>
@@ -244,20 +266,25 @@ export function ProductPurchase({
           Buy Now
         </button>
       </div>
-      <nav className="purchase-assurance" aria-label="Shopping information">
-        <Link href="/shipping-policy">
-          <Truck size={25} aria-hidden="true" />
-          <span>Confirm delivery</span>
-        </Link>
-        <Link href="/returns-policy">
-          <RotateCcw size={25} aria-hidden="true" />
-          <span>Returns information</span>
-        </Link>
-        <Link href="/contact">
-          <Headphones size={25} aria-hidden="true" />
-          <span>Product assistance</span>
-        </Link>
-      </nav>
+      <div className="purchase-promises">
+        <nav className="purchase-assurance" aria-label="Shopping information">
+          {purchasePromises.map((promise) => {
+            const Icon =
+              promise.icon === "payment"
+                ? Banknote
+                : promise.icon === "returns"
+                  ? RotateCcw
+                  : Truck;
+            return (
+              <Link key={promise.label} href={promise.href}>
+                <Icon size={25} aria-hidden="true" />
+                <span>{promise.label}</span>
+              </Link>
+            );
+          })}
+        </nav>
+        <p className="delivery-promise">{deliveryPromise}</p>
+      </div>
       <form
         className="pincode-form"
         onSubmit={(e) => {
@@ -265,12 +292,12 @@ export function ProductPurchase({
           const pin = String(new FormData(e.currentTarget).get("pincode"));
           setDelivery(
             /^[1-9]\d{5}$/.test(pin)
-              ? "Pincode format verified. Delivery availability and dates will be confirmed by our shipping partner."
+              ? "This pincode has a valid format. Contact us to confirm service to your address."
               : "Please enter a valid 6-digit Indian pincode.",
           );
         }}
       >
-        <label htmlFor="pincode">Check delivery to your pincode</label>
+        <label htmlFor="pincode">Delivery pincode</label>
         <div className="input-action">
           <input
             id="pincode"
@@ -282,7 +309,7 @@ export function ProductPurchase({
             required
           />
           <button className="button button--secondary" type="submit">
-            Check
+            Check format
           </button>
         </div>
         <p className="form-status" role="status">
@@ -290,8 +317,7 @@ export function ProductPurchase({
         </p>
       </form>
       <p className="muted">
-        Price verified from the Shriji Art catalogue. Shipping and returns terms
-        are pending confirmation.{" "}
+        Need help with this piece?{" "}
         <Link href="/contact" className="text-link">
           Ask us about this piece
         </Link>
@@ -360,13 +386,24 @@ export function ProductTabs({
           tabIndex={0}
         >
           {i === 0 ? (
-            <p>{product.description}</p>
+            <div className="product-detail-copy">
+              {(product.detailParagraphs?.length
+                ? product.detailParagraphs
+                : product.descriptionParagraphs?.length
+                  ? product.descriptionParagraphs
+                  : [product.description]
+              ).map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
           ) : i === 1 ? (
             <dl>
-              <div>
-                <dt>{product.optionLabel || "Product option"}</dt>
-                <dd>{variant.label}</dd>
-              </div>
+              {variant.label !== "Standard" && (
+                <div>
+                  <dt>{product.optionLabel || "Product option"}</dt>
+                  <dd>{variant.label}</dd>
+                </div>
+              )}
               <div>
                 <dt>Material</dt>
                 <dd>{product.material || "Please contact us to confirm"}</dd>
@@ -377,21 +414,29 @@ export function ProductTabs({
               </div>
               <div>
                 <dt>Product reference</dt>
-                <dd>SA-{product.id}</dd>
+                <dd>{product.sku || `SA-${product.id}`}</dd>
               </div>
             </dl>
           ) : i === 2 ? (
-            <p>
-              Product-specific care guidance is awaiting confirmation.{" "}
-              <Link className="text-link" href="/contact">
-                Contact Shriji Art
-              </Link>{" "}
-              before using cleaners, water or polishing products on your piece.
-            </p>
+            product.care?.length ? (
+              <ul>
+                {product.care.map((instruction) => (
+                  <li key={instruction}>{instruction}</li>
+                ))}
+              </ul>
+            ) : (
+              <p>
+                For care advice specific to this piece,{" "}
+                <Link className="text-link" href="/contact">
+                  Contact Shriji Art
+                </Link>{" "}
+                before using cleaners, water or polishing products.
+              </p>
+            )
           ) : (
             <p>
-              Delivery estimates and approved return terms will be provided
-              before live checkout launches. Read our{" "}
+              {deliveryPromise}. Cash on Delivery, free delivery and 7-day
+              returns. Read our{" "}
               <Link className="text-link" href="/shipping-policy">
                 shipping information
               </Link>{" "}

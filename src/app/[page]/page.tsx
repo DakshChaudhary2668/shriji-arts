@@ -65,9 +65,6 @@ export default async function SupportPage({
         </div>
       ) : (
         <article className="legal-content">
-          <p className="demo-notice">
-            Placeholder / Awaiting approved policy content
-          </p>
           {p.sections?.map((s) => (
             <section key={s.heading}>
               <h2>{s.heading}</h2>

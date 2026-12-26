@@ -198,7 +198,7 @@ try {
     });
     await page
       .locator("header")
-      .getByRole("link", { name: "Shri Ji Art home", exact: true })
+      .getByRole("link", { name: "Shri Ji Art™ home", exact: true })
       .click();
     await page.waitForURL("**/");
     report.checks.push(

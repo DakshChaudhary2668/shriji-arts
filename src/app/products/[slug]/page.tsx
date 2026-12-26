@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { products } from "@/data/catalogue";
+import { relatedProducts } from "@/data/product-options";
 import { catalogueService } from "@/lib/api/catalogue";
 import { Breadcrumbs } from "@/components/ui";
 import { ProductDetails } from "@/components/product-detail";
@@ -53,12 +54,9 @@ export default async function ProductPage({
                 </>
               }
             >
-              {products
-                .filter((x) => x.id !== p.id)
-                .slice(0, 6)
-                .map((x) => (
-                  <ProductCard product={x} compact key={x.id} />
-                ))}
+              {relatedProducts(p).map((x) => (
+                <ProductCard product={x} compact key={x.id} />
+              ))}
             </ProductCarousel>
           }
         />
@@ -72,7 +70,7 @@ export default async function ProductPage({
           name: p.name,
           description: p.description,
           image: p.images.map((i) => siteUrl + i),
-          sku: p.id,
+          sku: p.sku || p.id,
           brand: { "@type": "Brand", name: "Shriji Art" },
           offers: {
             "@type": "Offer",

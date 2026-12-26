@@ -2,6 +2,10 @@ import { chromium } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
+if (process.env.TEST_DEMO !== "true") {
+  await import("./storefront-qa.mjs");
+  process.exit(0);
+}
 const base = process.env.TEST_BASE_URL || "http://127.0.0.1:3000";
 const browser = await chromium.launch({
   headless: true,
@@ -169,7 +173,7 @@ try {
   await page.getByRole("button", { name: "Apply", exact: true }).click();
   assert.ok(
     (await page.locator(".coupon [role=status]").innerText()).includes(
-      "No coupon offers",
+      "can’t validate coupon codes",
     ),
   );
   await go("/checkout");

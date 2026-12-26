@@ -9,7 +9,11 @@ export function Newsletter({ footer = false }: { footer?: boolean }) {
       onSubmit={(e) => {
         e.preventDefault();
         setMessage(
-          "Subscriptions are not connected yet. Please email shrijiart108@gmail.com to stay in touch.",
+          "Your email app will open with a request for Shriji Art updates. Review and send it there.",
+        );
+        const email = String(new FormData(e.currentTarget).get("email") || "");
+        window.location.assign(
+          `mailto:shrijiart108@gmail.com?subject=${encodeURIComponent("Request Shriji Art updates")}&body=${encodeURIComponent(`Please contact me about Shriji Art updates.\nEmail: ${email}`)}`,
         );
       }}
     >
@@ -26,14 +30,14 @@ export function Newsletter({ footer = false }: { footer?: boolean }) {
           name="email"
           type="email"
           autoComplete="email"
-          placeholder="Enter your email address"
+          placeholder="Email for an updates enquiry"
           required
           aria-describedby={
             footer ? "footer-newsletter-status" : "newsletter-status"
           }
         />
         <button
-          aria-label="Subscribe to Shriji Art updates"
+          aria-label="Prepare email to request Shriji Art updates"
           className="icon-button"
           type="submit"
         >
@@ -45,7 +49,7 @@ export function Newsletter({ footer = false }: { footer?: boolean }) {
         id={footer ? "footer-newsletter-status" : "newsletter-status"}
         role="status"
       >
-        {message}
+        {message || "Opens your email app. Send your request there."}
       </p>
     </form>
   );

@@ -7,7 +7,10 @@ export function BrandLogo() {
         <Image src="/images/brand/logo.png" alt="" width={1400} height={497} />
       </span>
       <span className="brand-wordmark">
-        Shri&ensp;Ji Art<sup>™</sup>
+        <span className="brand-word">Shri</span>{" "}
+        <span className="brand-word">Ji</span>{" "}
+        <span className="brand-word">Art</span>
+        <sup>™</sup>
       </span>
     </span>
   );

@@ -5,13 +5,16 @@ import { ProductCard } from "@/components/products";
 import { products } from "@/data/catalogue";
 import { pageMetadata } from "@/lib/seo";
 import { PageLoading } from "@/components/page-loading";
+import { commerceDemoEnabled } from "@/config/store";
+import { ServiceAvailability } from "@/components/service-availability";
 export const metadata = pageMetadata(
-  "Demo Order Confirmation",
-  "Your Shriji Art preview order confirmation.",
+  "Order Information",
+  "Get help with your Shriji Art order.",
   "/order/success",
   true,
 );
 export default function Success() {
+  if (!commerceDemoEnabled) return <ServiceAvailability kind="order" />;
   return (
     <>
       <Suspense fallback={<PageLoading />}>

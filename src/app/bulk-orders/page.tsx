@@ -18,14 +18,6 @@ export default function BulkOrdersPage() {
         title="Bulk & Custom Orders"
         description="Meaningful pieces, chosen for your occasion."
       />
-      <div className="bulk-actions">
-        <a className="button" href="#bulk-enquiry">
-          Start an enquiry
-        </a>
-        <Link className="text-link" href="/shop">
-          Browse pieces
-        </Link>
-      </div>
       <div className="bulk-layout">
         <section
           className="bulk-introduction"

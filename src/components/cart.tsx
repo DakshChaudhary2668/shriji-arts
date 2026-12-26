@@ -10,6 +10,7 @@ import { track } from "@/lib/analytics";
 import { QuantitySelector } from "./commerce-controls";
 import { EmptyState } from "./ui";
 import type { CartLine } from "@/types/commerce";
+import { commerceDemoEnabled } from "@/config/store";
 export function Coupon() {
   const [message, setMessage] = useState("");
   return (
@@ -26,7 +27,7 @@ export function Coupon() {
         onSubmit={(e) => {
           e.preventDefault();
           setMessage(
-            "No coupon offers are configured for this preview. Your verified product prices stay unchanged.",
+            "We can’t validate coupon codes here yet. Contact us before placing your order.",
           );
         }}
       >
@@ -85,7 +86,7 @@ export function OrderSummary({
           ))}
         </div>
       )}
-      {showItems && <Coupon />}
+      {showItems && commerceDemoEnabled && <Coupon />}
       <dl className="money-lines">
         <div>
           <dt>Subtotal ({items.reduce((n, i) => n + i.quantity, 0)} items)</dt>
@@ -93,7 +94,7 @@ export function OrderSummary({
         </div>
         <div>
           <dt>Shipping</dt>
-          <dd>Confirmed at launch</dd>
+          <dd>Free Delivery</dd>
         </div>
         <div className="grand-total">
           <dt>Product total</dt>
@@ -104,8 +105,12 @@ export function OrderSummary({
       <p className="summary-note">
         <ShieldCheck size={28} />
         <span>
-          Development checkout
-          <small>No payment is collected in this preview.</small>
+          Your bag is saved on this device
+          <small>
+            {commerceDemoEnabled
+              ? "No payment is collected in this demo."
+              : "Contact us or visit our existing store to place your order."}
+          </small>
         </span>
       </p>
     </aside>
@@ -174,7 +179,7 @@ export function CartPage() {
               );
             })}
           </div>
-          <Coupon />
+          {commerceDemoEnabled && <Coupon />}
           <Link href="/shop" className="continue-shopping">
             <ArrowLeft size={19} />
             Continue Shopping
@@ -195,7 +200,7 @@ export function CartPage() {
               )
             }
           >
-            Proceed to Checkout
+            {commerceDemoEnabled ? "Proceed to Checkout" : "Arrange your order"}
             <ArrowRight size={18} />
           </Link>
         </OrderSummary>

@@ -22,6 +22,7 @@ export function ProductCard({
         >
           <Image
             src={product.images[0]}
+            quality={90}
             alt={product.shortName}
             fill
             sizes="(max-width: 700px) 46vw, (max-width: 1100px) 27vw, 23vw"
@@ -31,7 +32,7 @@ export function ProductCard({
       </div>
       <div className="product-card-info">
         <Link href={`/products/${product.slug}`}>
-          <h3>{product.shortName}</h3>
+          <h3 title={product.name}>{product.shortName}</h3>
         </Link>
         <div className="product-card-bottom">
           <strong>{formatMoney(product.price)}</strong>

@@ -179,26 +179,20 @@ try {
     );
 
     await visit(page, productPath("3817"));
-    const option = page.getByRole("radio", {
-      name: "Single piece",
-      exact: true,
-    });
-    assert.equal(await option.isChecked(), true);
+    const option = page
+      .getByRole("navigation", { name: "Pack size" })
+      .getByRole("link", { name: /Single piece/ });
+    assert.equal(await option.getAttribute("aria-current"), "page");
     await option.focus();
     assert.equal(
-      await option.evaluate(
-        (el) => getComputedStyle(el.nextElementSibling).outlineStyle,
-      ),
+      await option.evaluate((el) => getComputedStyle(el).outlineStyle),
       "solid",
     );
-    assert.equal(
-      await page.locator(".photo-variants img").getAttribute("alt"),
-      "",
-    );
+    assert.equal(await option.locator("img").getAttribute("alt"), "");
     await page.getByRole("button", { name: "Next image", exact: true }).click();
     assert.match(
       await page.locator(".gallery-pagination").innerText(),
-      /2 \/ 4/,
+      /2 \/ 5/,
     );
     await page
       .getByRole("button", { name: "Open fullscreen product image" })
@@ -223,22 +217,28 @@ try {
     assert.deepEqual(stored, [
       { productId: "3817", variantId: "standard", quantity: 2 },
     ]);
-    await visit(page, productPath("3680"));
+    await visit(page, productPath("3823"));
     assert.equal(
       await page
-        .getByRole("radio", { name: "Set of two", exact: true })
-        .isChecked(),
-      true,
+        .getByRole("navigation", { name: "Pack size" })
+        .getByRole("link", { name: /Set of two/ })
+        .getAttribute("aria-current"),
+      "page",
     );
     await visit(page, productPath("3617"));
-    assert.equal(await page.getByRole("radio").count(), 1);
-    assert.equal(
-      await page.getByRole("radio", { name: "Shown design" }).isChecked(),
-      true,
+    assert.equal(await page.getByRole("radio").count(), 0);
+    assert.equal(await page.locator(".product-choices a").count(), 3);
+    assert.match(
+      await page.locator(".purchase-promises").innerText(),
+      /Cash on Delivery/,
     );
-    assert.doesNotMatch(
-      await page.locator(".product-information").innerText(),
-      /7.day|Free Delivery|Cash on Delivery|4–7/,
+    assert.match(
+      await page.locator(".purchase-promises").innerText(),
+      /7-day easy returns/,
+    );
+    assert.match(
+      await page.locator(".purchase-promises").innerText(),
+      /4–7 days/,
     );
     report.flows.push(
       `${width}px real pack/design images, keyboard focus, gallery, cart quantity and persistence`,

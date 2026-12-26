@@ -2,7 +2,7 @@ import { Hero } from "@/components/hero";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Flower2, Diamond, Leaf } from "lucide-react";
-import { collections } from "@/data/catalogue";
+import { collections, bestsellerIds } from "@/data/catalogue";
 import { catalogueService } from "@/lib/api/catalogue";
 import { ButtonLink } from "@/components/ui";
 import { ProductCard } from "@/components/products";
@@ -34,12 +34,15 @@ export default async function Home() {
               href={`/collections/${c.slug}`}
               key={c.slug}
             >
-              <div className="collection-card-media">
+              <div
+                className={`collection-card-media ${c.productPhoto ? "collection-card-media--product" : ""}`}
+              >
                 <Image
                   src={c.image}
+                  quality={c.productPhoto ? 90 : 75}
                   fill
                   sizes="(max-width: 1000px) 45vw, 23vw"
-                  alt=""
+                  alt={c.imageAlt}
                 />
               </div>
               <div className="collection-card-caption">
@@ -91,9 +94,11 @@ export default async function Home() {
           </>
         }
       >
-        {[...products.slice(0, 4), ...products.slice(4, 7)].map((p) => (
-          <ProductCard product={p} compact key={p.id} />
-        ))}
+        {bestsellerIds
+          .map((id) => products.find((product) => product.id === id)!)
+          .map((p) => (
+            <ProductCard product={p} compact key={p.id} />
+          ))}
       </ProductCarousel>
       <section className="purpose container">
         <div className="purpose-copy" data-home-reveal>

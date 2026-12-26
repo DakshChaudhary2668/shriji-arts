@@ -1,4 +1,6 @@
 "use client";
+import { commerceDemoEnabled } from "@/config/store";
+import { ServiceAvailability } from "./service-availability";
 import Link from "next/link";
 import { useState } from "react";
 import { z } from "zod";
@@ -12,6 +14,7 @@ export function AuthForm({
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [show, setShow] = useState(false);
+  if (!commerceDemoEnabled) return <ServiceAvailability kind="account" />;
   return (
     <div className="auth-page container">
       <section className="auth-panel">

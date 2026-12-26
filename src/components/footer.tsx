@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Link href="/" aria-label="Shri Ji Art home">
+          <Link href="/" aria-label="Shri Ji Art™ home">
             <BrandLogo />
           </Link>
           <p>Idols and décor that bring a little meaning to everyday spaces.</p>
@@ -74,7 +74,7 @@ export function Footer() {
             </span>
             <span>
               <ShieldCheck size={26} />
-              Guest checkout
+              Cash on Delivery
             </span>
           </div>
         </div>

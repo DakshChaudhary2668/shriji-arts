@@ -2,9 +2,11 @@ import Link from "next/link";
 import { AccountSidebar } from "@/components/account";
 import { Breadcrumbs, TrustStrip } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
+import { commerceDemoEnabled } from "@/config/store";
+import { ServiceAvailability } from "@/components/service-availability";
 export const metadata = pageMetadata(
   "My Account",
-  "Manage your Shriji Art preview profile, wishlist, addresses and demo orders.",
+  "Get help with your Shriji Art account and orders.",
   "/account",
   true,
 );
@@ -13,6 +15,7 @@ export default function AccountLayout({
 }: {
   children: React.ReactNode;
 }) {
+  if (!commerceDemoEnabled) return <ServiceAvailability kind="account" />;
   return (
     <>
       <section className="collection-hero account-hero">

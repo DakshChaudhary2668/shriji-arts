@@ -64,7 +64,7 @@ export function Header() {
             <Flower2 size={18} aria-hidden="true" /> Authentic handcrafted art
           </span>
           <Link href="/shipping-policy">
-            <Truck size={18} aria-hidden="true" /> Shipping & delivery
+            <Truck size={18} aria-hidden="true" /> Free shipping &amp; 7-day easy returns
           </Link>
           <span>
             <Headphones size={18} aria-hidden="true" /> Personal assistance
@@ -83,7 +83,7 @@ export function Header() {
           >
             <Menu size={25} />
           </button>
-          <Link href="/" aria-label="Shri Ji Art home" className="brand">
+          <Link href="/" aria-label="Shri Ji Art™ home" className="brand">
             <BrandLogo />
           </Link>
           <nav
@@ -296,8 +296,7 @@ export function Header() {
               <strong>{formatMoney(subtotalOf(cart))}</strong>
             </div>
             <p className="muted">
-              Shipping is confirmed at checkout. This storefront uses a demo
-              checkout.
+              Free delivery. Your bag is saved on this device.
             </p>
             <Link
               href="/cart"

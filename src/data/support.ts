@@ -22,12 +22,12 @@ export const supportPages: Record<
         body: "Confirmed material information is shown on the product page when available. If dimensions or materials are not listed, please contact Shriji Art with the product reference before purchasing.",
       },
       {
-        heading: "Can I place an order on this preview?",
-        body: "You can explore the full shopping journey and create a clearly labelled demo order. No real order or payment is created.",
+        heading: "How can I place an order?",
+        body: "Save your preferred pieces in your bag. Online checkout on this website is not available yet; contact Shriji Art or shop on the existing store at shrijiart.com.",
       },
       {
         heading: "Where can I ask about shipping or returns?",
-        body: "Approved shipping and returns terms are pending. Contact shrijiart108@gmail.com or +91 88105 44623 to confirm the terms for an actual purchase.",
+        body: "Cash on Delivery, free delivery, 7-day easy returns and delivery in 4–7 days are available. Contact shrijiart108@gmail.com or +91 88105 44623 for help with your order.",
       },
       {
         heading: "Do you accept gifting or bulk enquiries?",
@@ -35,11 +35,11 @@ export const supportPages: Record<
       },
       {
         heading: "Where are my bag and wishlist saved?",
-        body: "Your shopping bag and wishlist are saved in this browser’s local storage. They are not synced to an account during this frontend phase.",
+        body: "Your shopping bag and wishlist are saved in this browser’s local storage. They stay on this device and are not synced to an account.",
       },
       {
         heading: "How do I track an existing order?",
-        body: "The tracking page shows local demo orders only. For an order placed on the existing store, please contact Shriji Art directly.",
+        body: "Contact Shriji Art with your order reference for delivery updates. Online tracking on this website is not available yet.",
       },
     ],
   },
@@ -50,69 +50,66 @@ export const supportPages: Record<
   },
   "shipping-policy": {
     title: "Shipping & Delivery",
-    description:
-      "Approved delivery information will appear here before live checkout launches.",
+    description: "Free delivery. Get it delivered in 4–7 days.",
     type: "legal",
     sections: [
       {
-        heading: "Policy content awaiting approval",
-        body: "Shipping coverage, charges, dispatch times, delivery estimates and courier handling have not yet been supplied for this new storefront. The existing website advertises free shipping on orders over ₹499; eligibility and the complete terms must be confirmed before launch.",
+        heading: "Delivery and payment",
+        body: "Free Delivery and Cash on Delivery are available. Get it delivered in 4–7 days.",
       },
       {
-        heading: "Need information about a real order?",
-        body: "Please contact Shriji Art at shrijiart108@gmail.com or +91 88105 44623. No shipment is created by this preview.",
+        heading: "Help with your delivery",
+        body: "For delivery to a particular address or an update on your order, contact Shriji Art at shrijiart108@gmail.com or +91 88105 44623 with your order reference.",
       },
     ],
   },
   "returns-policy": {
     title: "Returns & Refunds",
     description:
-      "Clear terms matter. This policy is awaiting approved content.",
+      "7-day easy returns. Speak with our team for help with your purchase.",
     type: "legal",
     sections: [
       {
-        heading: "Policy content awaiting approval",
-        body: "Return eligibility, cancellation rules, damaged-item procedures, time limits, return postage and refund timelines have not yet been approved. Illustrative return claims from the design presentation are not used as a store policy.",
+        heading: "7-day easy returns",
+        body: "Shriji Art offers 7-day easy returns. Contact our team with your order reference to request a return and receive the instructions for your order.",
       },
       {
-        heading: "Speak with Shriji Art",
-        body: "For a purchase made on the existing store, please contact shrijiart108@gmail.com or +91 88105 44623 to confirm the applicable terms.",
+        heading: "Return assistance",
+        body: "Email shrijiart108@gmail.com or call +91 88105 44623. The team will guide you through return handling and refund information for your purchase.",
       },
     ],
   },
   "privacy-policy": {
     title: "Privacy & Preferences",
-    description:
-      "Approved privacy policy content is required before production launch.",
+    description: "How your saved preferences work on this website.",
     type: "legal",
     sections: [
       {
-        heading: "Policy content awaiting approval",
-        body: "The final privacy policy must describe the legal entity, data handling, processing purposes, retention, customer rights, third parties and contact procedures. This placeholder is not an approved legal policy.",
+        heading: "Privacy information",
+        body: "For questions about your personal information, contact Shriji Art at shrijiart108@gmail.com. A complete legal privacy policy is being finalized; the information below describes current website behavior.",
       },
       {
-        heading: "What this preview stores",
-        body: "Your bag, wishlist, optional demo profile, demo addresses and demo orders are stored locally in this browser. No authentication, payment or analytics provider is connected. Optional analytics and attribution collection are off while no analytics provider is configured. Avoid using real personal information in the demo.",
+        heading: "What this website stores",
+        body: "Your bag and wishlist are saved in this browser. Enquiry forms prepare a draft in your email app; they do not submit information automatically. Optional analytics is off. Account access and payment collection are unavailable on this website.",
       },
       {
         heading: "Your preferences",
-        body: "You can withdraw any previously saved analytics preference below. Analytics opt-in is unavailable until a provider and its consent flow are configured. Terms acceptance does not grant analytics consent. Browser settings can clear locally saved demo data.",
+        body: "You can withdraw a saved analytics preference below. Accepting terms does not grant analytics consent. Your browser settings can clear your saved bag and wishlist.",
       },
     ],
   },
   terms: {
     title: "Terms & Conditions",
-    description:
-      "The terms for this storefront are awaiting review and approval.",
+    description: "Information about shopping with Shriji Art.",
     type: "legal",
     sections: [
       {
-        heading: "Terms awaiting approval",
-        body: "The business identity, conditions of sale, pricing terms, order acceptance, intellectual property, liability, disputes and jurisdiction must be provided by Shriji Art and reviewed before launch. This page does not establish commercial terms.",
+        heading: "Terms of purchase",
+        body: "Complete terms of purchase are being finalized. Please contact Shriji Art before placing an order if you have questions about pricing, delivery, returns or the terms applying to your purchase.",
       },
       {
-        heading: "Development preview",
-        body: "Orders created here are demos stored on your device. They do not create a sales contract, collect payment or trigger fulfilment.",
+        heading: "Orders and enquiries",
+        body: "Saving items in your bag or preparing an enquiry does not place an order. Orders and payment must be arranged through Shriji Art or the existing store until online checkout is available here.",
       },
     ],
   },

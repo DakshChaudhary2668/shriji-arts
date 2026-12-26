@@ -33,8 +33,8 @@ export function BulkEnquiry() {
     >
       <h2 id="bulk-enquiry-title">Tell us what you have in mind</h2>
       <p id="bulk-form-help">
-        This form prepares an email draft. Send it from your email app; nothing
-        is submitted automatically.
+        Share your preferred pieces, quantity and occasion. We’ll help you
+        explore the possibilities.
       </p>
       <div className="bulk-form-row">
         <div className="field">
@@ -120,6 +120,9 @@ export function BulkEnquiry() {
       >
         <Mail size={18} aria-hidden="true" /> Prepare enquiry email
       </button>
+      <p className="muted">
+        Opens a draft in your email app for you to review and send.
+      </p>
       <p role="status" className="form-status">
         {prepared
           ? "Email draft requested. Review and send it in your email app. If no app opens, email shrijiart108@gmail.com directly."

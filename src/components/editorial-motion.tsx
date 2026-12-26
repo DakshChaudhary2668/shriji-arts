@@ -125,7 +125,7 @@ export function EditorialMotion() {
                       item,
                       {
                         y: home ? (desktop ? 24 : 12) : 16,
-                        opacity: home ? 0.55 : 0.8,
+                        opacity: 1,
                       },
                       {
                         y: 0,

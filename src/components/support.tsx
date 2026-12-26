@@ -6,6 +6,8 @@ import { z } from "zod";
 import { useCommerce } from "@/stores/commerce";
 import { hasAnalyticsAdapter, setAnalyticsConsent } from "@/lib/analytics";
 import { OrderTimeline, OrderReceipt } from "./order";
+import { commerceDemoEnabled } from "@/config/store";
+import { ServiceAvailability } from "./service-availability";
 export function ContactForm() {
   const [error, setError] = useState("");
   return (
@@ -89,6 +91,7 @@ export function TrackOrder() {
   const orders = useCommerce((s) => s.orders);
   const hydrated = useCommerce((s) => s.hydrated);
   const order = orders.find((o) => o.id === searched.trim().toUpperCase());
+  if (!commerceDemoEnabled) return <ServiceAvailability kind="tracking" />;
   return (
     <div className="tracking-page">
       <form
@@ -151,9 +154,8 @@ export function PrivacyControls() {
   return (
     <div className="privacy-controls">
       <p>
-        No live analytics provider is configured in this preview. Your bag and
-        wishlist still use browser-local storage. Optional analytics stays off;
-        accepting terms does not grant analytics consent.
+        Optional analytics is off. Your bag and wishlist are saved in this
+        browser. Analytics consent is separate from accepting terms.
       </p>
       <button
         className="button button--secondary"
@@ -172,16 +174,14 @@ export function PrivacyControls() {
         aria-describedby="analytics-availability"
         onClick={() => {
           setAnalyticsConsent("granted");
-          setMessage(
-            "Optional analytics enabled. No live tracking provider is configured in this preview.",
-          );
+          setMessage("Optional analytics preference saved.");
         }}
       >
         Allow Optional Analytics
       </button>
       <p id="analytics-availability" className="muted">
-        Analytics opt-in will become available only when a provider and its
-        consent flow are configured.
+        Optional analytics is currently unavailable. You can withdraw a
+        previously saved preference at any time.
       </p>
       <p role="status">{message}</p>
     </div>
